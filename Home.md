@@ -1,13 +1,10 @@
 <!DOCTYPE html>
 <html>
-<title>TSEs report creator</title>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
-<style>
-	body,h1,h2,h3,h4,h5,h6 {font-family: "Montserrat", sans-serif}	
-</style>	
+
 <body>
  <img src="http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png"/> <!--style="width:10%"-->
  
@@ -80,7 +77,7 @@
 	<p>In addition, it will be required to detail the results of all the analysis run on the samples related to positive and inconclusive cases.</p>
     <h3>Random genotyping data</h3>  
     <p>For small ruminants (sheep and goats), the tool allows also the reporting of random genotyping information.</p>
-	<h2><img src="..\icons\help.png">Help</h2>
+	<h2><img src="https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/help.png"/>Help</h2>
     <p>In each form of the tool, clicking on the icon it is possible to display an help explaining the data needed for the current form. The different pages of the help are also available from the <a href="main.html">help main page.</a></p>
     <h2>Initialization</h2>
     <p>At the first run you will be asked to fill in two forms:</p>
