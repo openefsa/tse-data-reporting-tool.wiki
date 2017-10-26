@@ -10,7 +10,7 @@
  
 <!-- Page Content -->
 <div class="w3-main w3-padding-large" style="margin-left:10%">
-   <p>Go to <a href="main.html">help main page.</a></p>
+   <p>Go to <a href="MainPage">help main page.</a></p>
    <!-- Header -->
   <header class="w3-container w3-center" style="padding:12px 16px" id="home">
     <h1 class="w3-jumbo"><b>TSEs report creator</b></h1>    
