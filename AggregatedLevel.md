@@ -24,7 +24,7 @@
    <div id="reportCreate">
        <h2>Creation of a monthly report</h2> 
        <p>A new report can be created within the tool by clicking the <b>File > New report</b> button. This will open a new window, which allows selecting the needed report information, 
-	   that are, the report year and month. Note that the report country is automatically filled with the one selected in the tool preferences (see <a href="preferencesHelp.html">TSEs preferences</a> for further details).</p>
+	   that are, the report year and month. Note that the report country is automatically filled with the one selected in the tool preferences (see <a href="Preferences">TSEs preferences</a> for further details).</p>
        <p>Once the report information are filled in, the <b>Create</b> button of the window will be enabled. Press this button to create the new required report into your local machine. 
 	   Note that the tool will now automatically check if the report already exists in DCF, therefore an internet connection is required to perform this step. In case of already existing report, 
 	   the application will raise a warning, suggesting which actions are needed to solve the encountered issue.</p>
