@@ -30,10 +30,10 @@
    
    <div>
        <h2 id="reportOpen">Opening a monthly report</h2>
-       <p>A report needs to be opened in order to edit or see its contents with the tool. In particular, this can be done by clicking the <b>File > Open report</b> button, which allows opening a report by selecting it from the list of all the local reports present in your machine. More precisely, once the desired report is selected, just press the <b>Open</b> button placed below the reports list to effectively open the report in the tool. Opening a report will display its aggregated data (if present) into the main table, and it will enable the user interface and its related buttons based on the report status.</p>
-       <h2 id="reportClose">Closing a monthly report</h2>
-       <p>An opened report can be closed by clicking the <b>File > Close report</b> button, which is enabled only if a report is currently opened. 
-            This action will remove all the report information from the user interface.</p>
+       <p>A report needs to be opened in order to edit or see its contents with the tool. In particular, this can be done by clicking the <b>File > Open report</b> button, which allows 
+	   opening a report by selecting it from the list of all the local reports present in your machine. More precisely, once the desired report is selected, just press the <b>Open</b> button 
+	   placed below the reports list to effectively open the report in the tool. 
+	   Opening a report will display its aggregated data (if present) into the main table, and it will enable the user interface and its related buttons based on the report status.</p>
        <h2 id="reportClose">Closing a monthly report</h2>
        <p>An opened report can be closed by clicking the <b>File > Close report</b> button, which is enabled only if a report is currently opened. This action will remove all the report information from the user interface.</p>
    </div>
