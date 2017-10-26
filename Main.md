@@ -14,7 +14,7 @@
     <h1 class="w3-jumbo"><b>Help</b></h1>    
   </header>  
     <h2>Summary</h2>
-    <p><a href="startupHelp.html">TSEs report creator</a></p>
-	<p><a href="aggregated_level.html">TSEs monitoring data (aggregated level)</a></p>
+    <p><a href="Home">TSEs report creator</a></p>
+	<p><a href="AggregatedLevel">TSEs monitoring data (aggregated level)</a></p>
 </body>
 </html>
