@@ -18,10 +18,10 @@
 	   <div>
 		<h2>Downloading the installer</h2>
 		<p>The first thing needed to install the tool is to download it into your local machine. In particular, the application installer can be downloaded by clicking 
-		<a href="https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.0.0/EFSA-TSE-data-submission-tool-updater.zip">here</a>.
+		<a href="https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.0.0/EFSA-TSE-data-submission-tool-installer.zip">here</a>.
 		This will open your internet browser and the download will automatically start immediately after.
 		Otherwise if you did not manage to open the browser in this way, just copy in the URL bar of your internet browser the following link and press enter:</p>
-		<p align="center"><a href="https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.0.0/EFSA-TSE-data-submission-tool-updater.zip">https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.0.0/EFSA-TSE-data-submission-tool-updater.zip</a></p>
+		<p align="center"><a href="https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.0.0/EFSA-TSE-data-submission-tool-installer.zip">https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.0.0/EFSA-TSE-data-submission-tool-installer.zip</a></p>
 		<p>Sometimes it could happen that the browser asks where to save the file instead of saving it directly. In this case, just save it wherever you want (e.g. in the download folder) and continue with the next step.</p>
 	   </div>
 	   <div>
