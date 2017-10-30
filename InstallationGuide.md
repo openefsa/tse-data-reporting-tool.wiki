@@ -36,7 +36,7 @@
 		<p>In the ‘TSE data reporting tool’ folder created in the previous step, double click the <b>launch</b> file to launch the installer. This will automatically install the latest release of the
 		TSE application in your local machine. In particular, a progress bar will appear showing the installation progresses. At the end of the process the TSE application will be automatically started
 		and a help manual will be opened in your default browser to guide you in using the application.</p>
-		<p>Note that the tool will ask your preferences and settings. For more information, check <a href="Preferences">Preferences</a> and <a href="Settings">Settings</a></p>
+		<p>Note that the tool will ask your preferences and settings. For more information, check the <a href="Preferences">Preferences</a> and <a href="Settings">Settings</a> help.</p>
 	   </div>
    </header>
 </div>
