@@ -38,6 +38,7 @@
 		The installer will open a progress bar showing the installation progresses and at the end of the process the TSE application will be automatically started. Moreover,
 		a help manual will be opened in your default browser to guide you in using the application.</p>
 		<p>Note that the tool will ask your preferences and settings. For more information, check the <a href="Preferences">Preferences</a> and <a href="Settings">Settings</a> help.</p>
+		<p>Note also that the application needs to be always launched from the installer.</p>
 	   </div>
    </header>
 </div>
