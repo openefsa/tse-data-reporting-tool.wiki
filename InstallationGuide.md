@@ -22,8 +22,9 @@
 	   </div>
 	   <div>
 		<h2>Extracting the installer</h2>
-		<p>The file downloaded in the previous step is a .zip file. Please unzip it (you can use any tool handling .zip files, such as WinZip, 7-Zip or WinRAR) in the folder you want to use for storing the TSE data submission tool. For example you can create a <b>‘C:\EFSA’</b> folder and extract files in there.</p>
-		<p>The file extraction will create the folder named <b>‘TSE data reporting tool’</b>. Open this folder to see the installer files.</p>
+		<p>Please create a local folder to store the TSE data submission tool. For example you can create a <b>‘C:\EFSA’</b> folder.</p>
+		<p>The file downloaded in the previous step is a .zip file. To unzip it you can use any tool handling .zip files (such as WinZip, 7-Zip or WinRAR). Extract the files in the created folder.</p>
+		<p>The file extraction will create a sub-folder named <b>‘TSE data reporting tool’</b>. Open this folder to see the installer files.</p>
 	   </div>
 	   <div>
 		<h2>Launching the installer</h2>
@@ -31,7 +32,7 @@
 		TSE application in your local machine, hence make sure to have an available internet connection before starting the installer.
 		The installer will open a progress bar showing the installation progresses and at the end of the process the TSE application will be automatically started. Moreover, a help manual will be opened in your default browser to guide you in using the application.</p>
 		<p>Note that the tool will ask you, at first run, to fill in the preferences and settings. For more information, check the <a href="Preferences">Preferences</a> and <a href="Settings">Settings</a> help pages.</p>
-		<p>Note also that the application needs to be always launched from the installer (<b>launchApp</b> file) in order to allow the system to check for updates.</p>
+		<p>Note that the application shall always be launched from the installer (<b>launchApp</b> file) in order to allow the system to check for updates.</p>
 	   </div>
    </header>
 </div>
