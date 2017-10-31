@@ -10,12 +10,13 @@
  
 <!-- Page Content -->
 <div class="w3-main w3-padding-large" style="margin-left:10%">
-   <p>Go to <a href="Main">help main page.</a></p>
    <!-- Header -->
   <header class="w3-container w3-center" style="padding:12px 16px" id="home">
-    <h1 class="w3-jumbo"><b>TSEs report creator</b></h1>    
+    <h1 class="w3-jumbo"><b>TSE data reporting tool</b></h1>    
   </header>  
-    <h4>The TSEs report creator tool allows the reporting of surveillance data on Bovine Spongiform Encephalopathy (BSE) in bovine animals, Scrapie and genotyping in small ruminants (sheep and goats) and Chronic Wasting Disease (CWD) in cervids. The tool allows the automatic submission of data into the EFSA <a href="https://dcf.efsa.europa.eu/dcf-war/dc">Data Collection Framework (DCF)</a>. To be able to submit data to DCF you need to be registered as data provider for the TSEs data collection. If are not registered please send an email to <a href="mailto:zoonoses_support@efsa.europa.eu?subject=Request%20to%20access%20to%20DCF%20for%20TSEs%20data%20collection&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20give%20me%20access%20as%20data%20provider%20to%20the%20TSEs%20data%20collection?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,">Zoonoses Support</a>. If your password expired please follow this <a href="https://sciencenet.efsa.europa.eu/sumt/pages/lostPassword.jsp">link.</a></h4>
+    <h4>The TSE data reporting tool allows:</h4>
+<h4>* To report the surveillance data on TSEs: Bovine Spongiform Encephalopathy (BSE) in bovine animals, Scrapie in small ruminants (sheep and goats), genotyping in sheep and Chronic Wasting Disease (CWD) in cervids.</h4>
+<h4>* The automatized  submission of these surveillance data into the EFSA <a href="https://dcf.efsa.europa.eu/dcf-war/dc">Data Collection Framework (DCF)</a>. In order to be able to submit your data into DCF you need to be registered as a data provider for the TSE data collection. If you are not registered as a data provider for the TSE data collection please send an email to <a href="mailto:zoonoses_support@efsa.europa.eu?subject=Request%20to%20access%20to%20DCF%20for%20TSE%20data%20collection&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20give%20me%20access%20as%20data%20provider%20to%20the%20TSEs%20data%20collection?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,">Zoonoses Support</a>. If you need to reset your password please follow this <a href="https://sciencenet.efsa.europa.eu/sumt/pages/lostPassword.jsp">link.</a></h4>
     <h2>Content of a monthly report</h2>
     <p>Each monthly report shall contain all the data related to samples taken within a certain month (and supposed to be analyzed and evaluated within the same month).</p>
 	<h3>Aggregated level data</h3>    
