@@ -10,7 +10,7 @@ The download should automatically start. If not, please copy the URL in your int
 The installer will allow you to check, at every run, if a new release of the tool is available and, in case, you will be prompted for automatic updates.
 
 ## Extracting the installer
-Unzip the downloaded file (you can use any tool handling .zip files such as WinZip, 7-Zip or WinRAR) and extract the files in the target folder.
+Unzip the downloaded file (you can use any tool handling .zip files such as WinZip, [7-Zip](http://www.7-zip.org/download.html) or WinRAR) and extract the files in the target folder.
 
 The file extraction will create a sub-folder named _**EFSA TSE data submission tool**_ containing also the launchApp.bat file .
 
@@ -19,7 +19,7 @@ Double click the _**launchApp**_ file to launch the installer. This will automat
 
 You will see a progress bar showing the installation progress. At the end of the process the tool will be automatically started. Moreover, the home page of this wiki will be opened in your default browser to guide you in using the application.
 
-Note that you will be required, at first run, to fill in the [preferences](Preferences) and [settings](Settings) forms.
+You will be required, at first run, to fill in the [preferences](Preferences) and [settings](Settings) forms.
 For more information, check the related help pages.
 
 Note that the application shall always be launched from the _**launchApp**_ file in order to allow the system to check for updates.
