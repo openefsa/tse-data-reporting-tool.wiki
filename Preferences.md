@@ -40,4 +40,4 @@ Select the discriminatory test more commonly used for CWD in the reporting count
 ## Save the preferences
 ![Preferences](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/preferences2.png)
 * Once completed the input, the _**Data check**_ field changes to _**Locally validated**_.
-* Click _**Save **_ to save the preferences.
+* Click _**Save**_ to save the preferences.
