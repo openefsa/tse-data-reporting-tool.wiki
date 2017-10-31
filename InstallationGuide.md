@@ -17,28 +17,21 @@
        <h1 class="w3-jumbo"><b>Installation Guide</b></h1>
 	   <div>
 		<h2>Downloading the installer</h2>
-		<p>The first thing needed to install the tool is to download it into your local machine. In particular, the application installer can be downloaded by clicking 
-		<a href="https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.0.0/EFSA-TSE-data-submission-tool-installer.zip">here</a>.
-		This will open your internet browser and the download will automatically start immediately after.
-		Otherwise if you did not manage to open the browser in this way, just copy in the URL bar of your internet browser the following link and press enter:</p>
-		<p align="center"><a href="https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.0.0/EFSA-TSE-data-submission-tool-installer.zip">https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.0.0/EFSA-TSE-data-submission-tool-installer.zip</a></p>
-		<p>Sometimes it could happen that the browser asks where to save the file instead of saving it directly. In this case, just save it wherever you want (e.g. in the download folder) and continue with the next step.</p>
+		<p>To install the tool, please download the installer. The installer will allow you to retrieve the latest available release everytime you run the application. The installer can be downloaded by clicking <a href="https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.0.0/EFSA-TSE-data-submission-tool-installer.zip">here</a>.</p>
+		<p>The download should automatically start. If not, please copy the URL in your internet browser and press enter: https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.0.0/EFSA-TSE-data-submission-tool-installer.zip</p>
 	   </div>
 	   <div>
 		<h2>Extracting the installer</h2>
-		<p>The file downloaded in the previous step is a .zip file, and thus it needs to be <b>extracted</b> in order to be used correctly. 
-		You can use your preferred unzipper tool to extract the .zip file, such as 7-Zip or WinRAR. Note that the extracted files can be placed anywhere in your laptop.
-		However, for non-advanced user it is suggested to extract the .zip file in the <b>‘C:\EFSA’</b> folder (note that you need to create the EFSA folder in the C: drive first).</p>
+		<p>The file downloaded in the previous step is a .zip file. Please unzip it (you can use any tool handling .zip files, such as WinZip, 7-Zip or WinRAR) in the folder you want to use for storing the TSE data submission tool. For example you can create a <b>‘C:\EFSA’</b> folder and extract files in there.</p>
 		<p>The file extraction will create the folder named <b>‘TSE data reporting tool’</b>. Open this folder to see the installer files.</p>
 	   </div>
 	   <div>
 		<h2>Launching the installer</h2>
 		<p>In the ‘TSE data reporting tool’ folder created in the previous step, double click the <b>launchApp</b> file to launch the installer. This will automatically install the latest release of the
 		TSE application in your local machine, hence make sure to have an available internet connection before starting the installer.
-		The installer will open a progress bar showing the installation progresses and at the end of the process the TSE application will be automatically started. Moreover,
-		a help manual will be opened in your default browser to guide you in using the application.</p>
-		<p>Note that the tool will ask your preferences and settings. For more information, check the <a href="Preferences">Preferences</a> and <a href="Settings">Settings</a> help.</p>
-		<p>Note also that the application needs to be always launched from the installer (<b>launchApp</b> file).</p>
+		The installer will open a progress bar showing the installation progresses and at the end of the process the TSE application will be automatically started. Moreover, a help manual will be opened in your default browser to guide you in using the application.</p>
+		<p>Note that the tool will ask you, at first run, to fill in the preferences and settings. For more information, check the <a href="Preferences">Preferences</a> and <a href="Settings">Settings</a> help pages.</p>
+		<p>Note also that the application needs to be always launched from the installer (<b>launchApp</b> file) in order to allow the system to check for updates.</p>
 	   </div>
    </header>
 </div>
