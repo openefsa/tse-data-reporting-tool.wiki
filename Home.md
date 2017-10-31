@@ -16,23 +16,22 @@
   </header>  
     <h4>The TSE data reporting tool allows:</h4>
 <h4>* To report the surveillance data on TSEs: Bovine Spongiform Encephalopathy (BSE) in bovine animals, Scrapie in small ruminants (sheep and goats), genotyping in sheep and Chronic Wasting Disease (CWD) in cervids.</h4>
-<h4>* The automatized  submission of these surveillance data into the EFSA <a href="https://dcf.efsa.europa.eu/dcf-war/dc">Data Collection Framework (DCF)</a>. In order to be able to submit your data into DCF you need to be registered as a data provider for the TSE data collection. If you are not registered as a data provider for the TSE data collection please send an email to <a href="mailto:zoonoses_support@efsa.europa.eu?subject=Request%20to%20access%20to%20DCF%20for%20TSE%20data%20collection&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20give%20me%20access%20as%20data%20provider%20to%20the%20TSEs%20data%20collection?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,">Zoonoses Support</a>. If you need to reset your password please follow this <a href="https://sciencenet.efsa.europa.eu/sumt/pages/lostPassword.jsp">link.</a></h4>
+<h4>* The automatized  submission of these surveillance data into the EFSA <a href="https://dcf.efsa.europa.eu/dcf-war/dc">Data Collection Framework (DCF)</a>. In order to be able to submit your data into DCF you need to be registered as a data provider for the TSE data collection. If you are not registered as a data provider for the TSE data collection please send an email to <a href="mailto:zoonoses_support@efsa.europa.eu?subject=Request%20to%20access%20to%20DCF%20for%20TSE%20data%20collection&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20give%20me%20access%20as%20data%20provider%20to%20the%20TSE%20data%20collection?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,">Zoonoses Support</a>. If you are already registered and you forgot your password please follow this <a href="https://sciencenet.efsa.europa.eu/sumt/pages/lostPassword.jsp">link</a> to obtain a new one.</h4>
     <h2>Content of a monthly report</h2>
-    <p>Each monthly report shall contain all the data related to samples taken within a certain month (and supposed to be analyzed and evaluated within the same month).</p>
-	<h3>Aggregated level data</h3>    
+    <p>Each monthly report shall contain all the data related to samples taken within a certain month (both aggregated level data and individual level data).</p>
+<p>Data shall be included in the report related to the month in which the samples are collected/sampled even if the samples are reported/tested later.</p>
+<p>To avoid double reporting it is recommended to report only final results. Example: if a country has at the end of April 2016 all results available for the samples collected in February 2016 then these data need to be included in the February monthly report.</p>
+<p>If a case is referred to the EURL and the related sample/samples is/are sent to the EURL for further discriminatory testing, the case can already be included in the monthly report to EFSA without konwing the final result of the analyses performed by the EURL. In this case, the data provider is required to send to EFSA the evaluation performed at country level and, if it is not possible to assess the type of TSE, the case should be tagged as <b>inconclusive</b>. Once received the final results from the EURL, the country shall update the related monthly report. For this reason, a monthly report cannot be considered completed until it contains one or more inconclusive cases. EFSA will periodically ask Member States to update reports containing inconclusive cases.</p>
+<h3>Aggregated level data</h3>    
     <p>Aggregated data (Number of positive cases, Number of negative samples, Number of inconclusive cases, Number of samples not suitable for testing) shall be summarized for a same combination of the following information:</p>
 	<table>
 	   <tr>
 		  <td>Species:</td>
 		  <td>Animal species</td>
-	   </tr>
-	   <tr>
-		  <td>Part:</td>
-		  <td>Sampled part of the animal</td>
-	   </tr>
+	   </tr>	 
 	   <tr>
 		  <td>Prod:</td>
-		  <td>Type of production</td>
+		  <td>Type of production ()</td>
 	   </tr>
 	   <tr>
 		  <td>Age:</td>
