@@ -3,7 +3,7 @@
 # User settings form
 
 ## Fill in the form
-![Preferences](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/settings.png)
+![Settings](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/settings.png)
 
 Please fill in all the required information (all elements are mandatory):
 * **_Username_**
@@ -17,18 +17,19 @@ Insert the password of your EFSA account. If you forgot your password please fol
 Insert the DCF organisation code assigned to your organisation. If you do not know the DCF organisation code, write an email to [Zoonoses Support](mailto:zoonoses_support@efsa.europa.eu?subject=Request%20of%20DCF%20organisation%20code&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20let%20me%20know%20which%20is%20the%20DCF%20organisation%20code%20assigned%20to%20my%20organisation?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,).
 
 ## Test the connection to DCF
-![Preferences](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/settings2.png)
+![Settings](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/settings2.png)
 * Once completed the input, the _**Data check**_ field changes to _**Locally validated**_.
 * Right click on _**Locally validated**_ and select _**Test connection**_.
 
-![Preferences](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/settings3.png)
+![Settings](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/settings3.png)
 
-* If the inserted credentials are correct you will get the message **_Test succesfully completed_**.
+* If the inserted credentials are correct you will get the message **_Test succesfully completed_** and, after few minutes, you will receive a notification in your inbox like the one below.
 
-![Preferences](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/settingsOk.png)
+![Settings](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/settingsOk.png)
+![Settings](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/settingsOk2.png)
 
 * If the inserted credentials are not correct you will get an error message. In this case please check and retry.
 
-![Preferences](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/settingsErr.png)
+![Settings](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/settingsErr.png)
 
 
