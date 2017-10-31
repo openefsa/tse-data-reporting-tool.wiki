@@ -12,7 +12,7 @@ The installer will allow you to check, at every run, if a new release of the too
 ## Extracting the installer
 Unzip the downloaded file (you can use any tool handling .zip files such as WinZip, [7-Zip](http://www.7-zip.org/download.html) or WinRAR) and extract the files in the target folder.
 
-The file extraction will create a sub-folder named _**EFSA TSE data submission tool**_ containing also the launchApp.bat file .
+The file extraction will create a sub-folder named _**EFSA TSE data submission tool**_ containing also the launchApp.bat file.
 
 ## Launching the application
 Double click the _**launchApp**_ file to launch the installer. This will automatically install the latest release of the TSE data submission tool in your local machine, hence make sure to have an available internet connection before launching the application.
