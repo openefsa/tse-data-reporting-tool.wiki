@@ -32,4 +32,4 @@ Insert the DCF organisation code assigned to your organisation. If you do not kn
 
 ![Settings](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/settingsErr.png)
 
-
+* Click _**Save **_ to save the preferences.
