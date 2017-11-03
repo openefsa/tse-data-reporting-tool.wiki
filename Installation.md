@@ -9,7 +9,7 @@ The download should automatically start. If not, please copy the URL in your int
 
 The installer will allow you to check, at every run, if a new release of the tool is available and, in case, you will be prompted for automatic updates.
 
-_**Notes for EFSA internal users only:**_ 
+### _Notes for EFSA internal users only:_
 * create a folder _**D:\PortableApps**_ and install the tool in there;
 * to avoid issues with proxy settings, disconnect from the physical internal network (unplug the [ethernet cable](https://cdn.techterms.com/img/lg/ethernet_42.jpg) from your laptop) and use the Wi-Fi connection (both EFSA-ENTERPRISE and EFSA connections allow the download from GitHub).
 
