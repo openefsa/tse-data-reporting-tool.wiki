@@ -1,7 +1,7 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
 # Custom Proxy Configuration
-The proxy configuration allows setting a customized proxy address which will be used by the TSE application to open internet connections. Note that by default the TSE tool tries to configure the proxy address automatically, therefore the proxy configuration may be not required to launch properly the application.
+The proxy configuration allows setting a customized proxy address which will be used by the TSE data reporting tool to open internet connections. Note that by default the TSE tool tries to configure the proxy address automatically, therefore the proxy configuration may be not required to launch properly the application.
 If the application is not able to detect your proxy, you will receive a connection error, even if your machine is correctly connected to internet. In this case a manual proxy configuration is needed.
 
 ## Manual Configuration
