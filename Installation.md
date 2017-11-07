@@ -22,7 +22,7 @@ The installer will allow you to check, at every run, if a new release of the too
 ## Extracting the installer
 Unzip the downloaded file (you can use any tool handling .zip files such as WinZip, [7-Zip](http://www.7-zip.org/download.html) or WinRAR) and extract the files in the target folder.
 
-The file extraction will create a sub-folder named _**EFSA-TSE-data-submission-tool-installer-win64**_ (or _**EFSA-TSE-data-submission-tool-installer-win32**_ depending the downloaded version). The folder contain also the launcher executable file.
+The file extraction will create a sub-folder named _**EFSA-TSE-data-submission-tool-installer-win-64**_ (or _**EFSA-TSE-data-submission-tool-installer-win-32**_ depending the downloaded version). The folder contain also the launcher executable file.
 
 ## Launching the application
 Double click the _**launcher**_ file to start the installation. This will automatically check on GitHub the latest available release of the TSE data submission tool and will download it into your local machine, hence make sure to have an available internet connection before launching the application. If a connection error occurs with an available internet connection, please check the application proxy configuration [here](ProxyConfiguration).
