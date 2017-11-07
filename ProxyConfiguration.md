@@ -14,4 +14,4 @@ The final configuration should appear as the following:
     \<entry key="Proxy.HostName"\>_**your.proxy.hostname**_\</entry\>     
     \<entry key="Proxy.Port"\>_**yourport**_\</entry\>     
 
-Now the proxy is configured and the application can be launched (see [Installation](Installation), Launching the application Section).
+Once the proxy is configured, and the application can be launched (see [Installation](Installation), Launching the application Section).
