@@ -25,7 +25,7 @@ Unzip the downloaded file (you can use any tool handling .zip files such as WinZ
 The file extraction will create a sub-folder named _**EFSA-TSE-data-submission-tool-installer-win64**_ (or _**EFSA-TSE-data-submission-tool-installer-win32**_ depending the downloaded version). The folder contain also the launcher executable file.
 
 ## Launching the application
-Double click the _**launcher**_ file to start the installation. This will automatically check on GitHub the latest available release of the TSE data submission tool and will download it into your local machine, hence make sure to have an available internet connection before launching the application.
+Double click the _**launcher**_ file to start the installation. This will automatically check on GitHub the latest available release of the TSE data submission tool and will download it into your local machine, hence make sure to have an available internet connection before launching the application. If a connection error occurred even if an internet connection is available, please check the proxy configuration [here](ProxyConfiguration).
 
 You will see a progress bar showing the installation progress. At the end of the process the tool will be automatically started. Moreover, the home page of this wiki will be opened in your default browser to guide you in using the application.
 
