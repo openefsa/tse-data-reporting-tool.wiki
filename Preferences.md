@@ -29,13 +29,13 @@ Select the confirmatory test more commonly used for SCRAPIE in the reporting cou
 Select the confirmatory test more commonly used for CWD in the reporting country. In case the confirmatory test is not performed (i.e., in case the discriminatory test is performed directly after the rapid test) please leave this field blank.
 * **_Discriminatory BSE_**
 
-Select the discriminatory test more commonly used for BSE in the reporting country. If the country do not generally perform discriminatory testing (i.e., no cases or positive samples sent abroad for discrimnatory testing) please simply pick one.
+Select the discriminatory test more commonly used for BSE in the reporting country. 
 * **_Discriminatory SCRAPIE_**
 
-Select the discriminatory test more commonly used for SCRAPIE in the reporting country. If the country do not generally perform discriminatory testing (i.e., no cases or positive samples sent abroad for discrimnatory testing) please simply pick one.
+Select the discriminatory test more commonly used for SCRAPIE in the reporting country.
 * **_Discriminatory CWD_**
 
-Select the discriminatory test more commonly used for CWD in the reporting country. If the country do not generally perform discriminatory testing (i.e., no CWD reporting, no cases or positive samples sent abroad for discrimnatory testing) please simply pick one.
+Select the discriminatory test more commonly used for CWD in the reporting country. If the country do not generally perform sample testing for CWD please simply pick one.
 
 ## Save the preferences
 ![Preferences](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/preferences2.png)
