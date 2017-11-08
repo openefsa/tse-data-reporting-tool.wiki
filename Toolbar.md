@@ -22,7 +22,9 @@ If any of these actions is performed, then it is needed to manually refresh the 
 ## ![](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/displayAck-icon.png) Displaying a monthly report acknowledgement
 
 ## ![](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/submit-icon.png) Submitting a monthly report
-The submit button allows submitting a report into the EFSA Data Warehouse. In particular, this can be done only if the report to submit is in status 'Valid' or 'Valid with warnings'. Note that the TSE data reporting tool does not automatically update the status of the report on your local machine, therefore, you must manually refresh its status inside the TSE tool (see 'Refreshing a monthly report status' Section), in order to finalize the submission procedure.
+The submit button allows submitting a report into the EFSA data warehouse. In particular, this can be done only if the report to submit is in status 'Valid' or 'Valid with warnings'. Note that the TSE data reporting tool does not automatically update the status of the report on your local machine, therefore, you must manually refresh its status inside the TSE tool (see 'Refreshing a monthly report status' Section), in order to finalize the submission procedure.
+
+At the end of the submission procedure, the report will get the 'Accepted DWH' status, meaning that it was successfully inserted into the EFSA data warehouse.
 
 ## ![](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/reject-icon.png) Rejecting a monthly report
 The reject button allows rejecting a report which was sent to the DCF and successfully processed receiving as status 'Valid' or 'Valid with warnings'. Note that the TSE data reporting tool does not automatically update the status of the report on your local machine, therefore, you must manually refresh its status inside the TSE tool (see 'Refreshing a monthly report status' Section), in order to finalize the rejection procedure.
