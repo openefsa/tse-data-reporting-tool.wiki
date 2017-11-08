@@ -17,6 +17,8 @@ The refresh status button allows updating the status of the report opened in the
 * rejecting a report, the DCF will assign the status 'Rejected' to the report
 * submitting a report, the DCF will assign the status 'Submitted' to the report
 
+If any of these actions is performed, then it is needed to manually refresh the report status until the new status is retrieved.
+
 ## ![](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/displayAck-icon.png) Displaying a monthly report acknowledgement
 
 ## ![](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/submit-icon.png) Submitting a monthly report
