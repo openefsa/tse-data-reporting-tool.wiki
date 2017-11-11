@@ -6,7 +6,12 @@
 ## Bovines (without confirmatory testing)
 ![BSEn](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/BSEn.png)
 ## Small ruminants (with confirmatory testing)
+![SCRAPIEy](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/SCRAPIEy.png)
 ## Small ruminants (without confirmatory testing)
+![SCRAPIEn](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/SCRAPIEn.png)
 ## Cervids (with confirmatory testing)
+![CWDy](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/CWDy.png)
 ## Cervids (without confirmatory testing)
-
+![CWDn](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/CWDn.png)
+## Cervids (overall evaluation of the 2 samples)
+![CWDevaluation](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/CWDevaluation.png)
