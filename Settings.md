@@ -32,4 +32,6 @@ Insert the DCF organisation code assigned to your organisation. If you do not kn
 
 ![Settings](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/settingsErr.png)
 
+* If you get Error 600 and you are able to correctly log into the EFSA Data Collection Framework ([DCF](https://dcf.efsa.europa.eu/dcf-war/dc)) please check the proxy configuration also for the application. 
+
 * Click _**Save**_ to save the user settings.
