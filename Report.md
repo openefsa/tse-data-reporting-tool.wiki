@@ -3,7 +3,7 @@
 # TSE Report
 
 ## Creation of a monthly report 
-A new report can be created within the tool by selectng _**New report**_ from the _**File**_menu. This will open a new window, which allows selecting the needed report information, that are, the report year and month. Note that the report country is automatically filled with the one selected in the tool [preferences](Preferences).
+A new report can be created within the tool by selecting _**New report**_ from the _**File**_ menu. This will open a new window, which allows selecting the needed report information, that are, the report year and month. Note that the report country is automatically filled with the one selected in the tool [preferences](Preferences).
 
 Once the report information are filled in, the _**Create**_ button of the window will be enabled. Press this button to create the new report locally.
 Note that the tool will now automatically check if the report already exists in DCF, therefore an internet connection is required to perform this step. In case a report for the same month already exists, the application will raise a warning, suggesting actions needed to solve the issue.
