@@ -18,8 +18,8 @@ Insert the DCF organisation code assigned to your organisation. If you do not kn
 
 ## Test the connection to DCF
 ![Settings](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/settings2.png)
-* Once completed the input, the _**Data check**_ field changes to _**Locally validated**_.
-* Right click on _**Locally validated**_ and select _**Test connection**_.
+* Once completed the input, the _**Data check**_ field changes to _**OK**_.
+* Right click on _**OK**_ and select _**Test connection**_.
 
 ![Settings](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/settings3.png)
 
