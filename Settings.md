@@ -34,4 +34,6 @@ Insert the DCF organisation code assigned to your organisation. If you do not kn
 
 * If you get Error 600 and you are able to correctly log into the EFSA Data Collection Framework ([DCF](https://dcf.efsa.europa.eu/dcf-war/dc)) please check the proxy configuration also for the application. 
 
+The proxy host name and port for the application can be set in the EFSA-TSE-data-submission-tool-installer-win-64\ _**app**_ \config\proxyConfig.xml file (EFSA-TSE-data-submission-tool-installer-win-32\ _**app**_ \config\proxyConfig.xml for 32-bit versions).  For details about possible settings see [this page]().
+
 * Click _**Save**_ to save the user settings.
