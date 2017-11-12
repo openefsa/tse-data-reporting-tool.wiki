@@ -4,7 +4,7 @@
 The TSE data reporting tool allows performing several actions on reports, which are easily usable by pressing the related buttons placed above the aggregated data table inside the Toolbar box.
 
 ## ![](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/edit-icon.png) Start editing a monthly report
-
+<!--You can edit a report only if its status is 'Draft'.-->
 ## ![](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/send-icon.png) Sending a monthly report
 A monthly report can be sent to DCF directly from the TSE data reporting tool, without using the DCF web interface. This makes the send process much easier and less error prone.
 Once the report is successfully sent to DCF, its status becomes 'Uploaded'. This status indicates that the report will be processed by DCF. Note that it is not possible to change the report contents until it is completely processed.   
