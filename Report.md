@@ -8,7 +8,7 @@ A new report can be created within the tool by selecting _**New report**_ from t
 Once the report information are filled in, the _**Create**_ button of the window will be enabled. Press this button to create the new report locally.
 Note that the tool will now automatically check if the report already exists in DCF, therefore an internet connection is required to perform this step. In case a report for the same month already exists, the application will raise a warning, suggesting actions needed to solve the issue.
 
-When a new report is created, it is **not** automatically opened.
+When a new report is created, it is _**NOT**_ automatically opened.
 
 ## Opening a monthly report
 To open a report, select _**Open report**_ from the _**File**_ menu.
@@ -22,6 +22,12 @@ The buttons in the main [toolbar](toolbar) are enabled or not based on the repor
 To close the opened report select _**Close report**_ from the _**File**_ menu.
 
 ## Copying aggregated data from another monthly report
+The tool allows to copy the different combinations of a previous report. The opened report will be completely overwritten, by the imported data (this operation is normally executed at the beginning when a new report is created an opened).
+* Open the report in which you want to import aggregated data.
+* Select _**Import aggregated data**_ from the _**File**_ menu.
+* The tool will show the list of reports locally available.
+* Select the report to be downloaded and click on **_Import_**.
+
 ## Downloading a monthly report from DCF
 The tool allows to download a monthly report previously uploaded on DCF and not stored locally (as an example because  the report was uploaded by a colleague using a different PC or because you installed the tool on a new PC).
 * In case a report is opened, close it.
@@ -31,4 +37,4 @@ The tool allows to download a monthly report previously uploaded on DCF and not 
 * Once the desired report is selected just press the _**Download**_ button placed below the reports list.
 * Note that if a copy of the selected report is already stored in your PC, the tool will ask you a confirmation for overwriting it with the downloaded one, since the tool cannot store twice the same report.
 
-When a report is downloaded, it is **not** automatically opened.
+When a report is downloaded, it is _**NOT**_ automatically opened.
