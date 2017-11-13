@@ -54,6 +54,11 @@ It is the Id univocally assigned to the animal at country level. If the Animal I
 * Herd ID	
 
 It is the Id univocally assigned to the flock/herd at country level. If the Herd ID is considered to be confidential, an alternative ID can be provided by the country, stated that the data provider owns a mapping table of these alternative IDs respect to the original Herd IDs (i.e., it is responsibility of the MS to provide information which can be traced).
+
+* _**Herd status**_
+
+Status of the herd (_infected / not infected_). It is mandatory for small ruminants (cannot be provided for other animals).
+
 	
 * Holding ID	
 
