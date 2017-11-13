@@ -41,15 +41,19 @@ It is the type of the test executed.
 
 * _**Test**_
 
+It is the test executed.
+
 * _**Test Result**_
+
+It is the result of the test.
+
 * _**Year of analysis**_
 
-* _**Allele 1**_
+It is the year of execution of the test.
 
-Mandatory
+* _**Allele 1**_ and _**Allele 2**_
 
-* _**Allele 2**_
-
+These fields store the description of the allele. Mandatory for genotyping.
 
 ## Going back to the main page
 Once completed the data editing, simply close the forms clicking on the X in the top right corner of the windows.
