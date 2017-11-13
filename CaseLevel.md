@@ -82,11 +82,11 @@ It is mandatory for all _Positive_ and _Inconclusive_ cases.
 
 * _**Year of birth**_
 
-It is mandatory for all _Positive_ and _Inconclusive_ cases, in case the animal was farmed (it is not required for semi-domesticated or wild animals). 
+It is mandatory for all _Positive_ and _Inconclusive_ cases, in case the animal was farmed (it is not required for wild animals). 
 
 * _**Month of birth**_
 
-It is mandatory for all _Positive_ and _Inconclusive_ cases, in case the animal was farmed (it is not required for semi-domesticated or wild animals). 
+It is mandatory for all _Positive_ and _Inconclusive_ cases, in case the animal was farmed (it is not required for wild animals). 
 
 * Born in the flock	
 
