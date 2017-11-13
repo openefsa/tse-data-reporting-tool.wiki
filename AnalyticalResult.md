@@ -26,14 +26,30 @@ On the top of the form, the tool shows the information related to the sample.
 The user can delete records by selecting them and by right clicking on the selection choosing _**Delete records**_.
 To add new records click on the _**New row**_ button.
 
+It is possible also to add rows for samples which have been assessed as _Negative_.
 
-Year of analysis
-Test Result
-Allele 1
-Allele 2
-Test type
-Test
-res ID
+Please fill in all the required information (elements in _**bold and italic**_ are mandatory or mandatory under ceratin conditions).
+If it is not possible to find desired values in the selectable dropdown lists, please contact zoonoses_support@efsa.europa.eu.
+
+* _**res ID**_
+
+It is the _**result ID**_ and it is automatically assigned by the tool but it is editable. It shall contain the Id univocally assigned to the test at country level, if available.
+
+* _**Test type**_
+
+It is the type of the test executed.
+
+* _**Test**_
+
+* _**Test Result**_
+* _**Year of analysis**_
+
+* _**Allele 1**_
+
+Mandatory
+
+* _**Allele 2**_
+
 
 ## Going back to the main page
 Once completed the data editing, simply close the forms clicking on the X in the top right corner of the windows.
