@@ -6,6 +6,27 @@ The TSE data reporting tool allows performing several actions on reports, simply
 ## Start editing a monthly report
 It is possible to edit a report only if its status is _Draft_. To edit a report which is in a different status, click on ![](images/edit-icon.png) _**Edit**_.
 
+## Validating a monthly report
+The next step after creating a report is to validate it. In particular, it is not possible to send the report to DCF if it is not locally validated (i.e. within the TSE data submission tool).
+You can validate a report by clicking the ![](images/checkReport-icon.png) _**Check**_ button while the report status is _Draft_. This performs several data checks on the report and, in case of errors, it shows the following warning:
+
+![](images/CheckReport1.png)
+
+In this case, your default internet browser will be opened, in order to show the list of detected issues, as shown in the following picture:
+
+![](images/CheckReportErrors.png)
+
+If instead the validation is passed, then the following pop up will appear and the report status will be changed to _Locally validated_.
+
+![](images/CheckReportOk.png)
+
+A _Locally validated_ report can then be sent to DCF (see 'Sending a monthly report section').
+
+If you need to make further editing after the validation, press the ![](images/edit-icon.png) _**Edit**_ button (see 'Start editing a monthly report' section). However, note that this action will disable the
+![](images/send-icon.png) _**Send**_ button until the report will be validated again.
+
+Note that the validation of the TSE data submission tool is **not a replacement** of the DCF one. For this reason, it is possible that a locally validated report could still get errors from DCF.
+
 ## Sending a monthly report
 A monthly report can be sent to DCF directly from the TSE data reporting tool, without using the DCF web interface. This makes the send process much easier and quick. To upload a report, just click on ![](images/send-icon.png) _**Send**_.
 Once the report has been sent to DCF, its status becomes 'Uploaded'. This status indicates that the report will be processed by DCF. Note that it is not possible to change the report content until it is completely processed.   

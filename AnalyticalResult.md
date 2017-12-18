@@ -6,12 +6,12 @@
 
 ![CasesLevel](images/CasesLevel.png)
 
-After completing a row in the [case/sample data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/CaseLevel) form, by filling in all the mandatory fields, the _Data check_ column shows _**Add tests details**_.
+After completing a row in the [case/sample data](CaseLevel) form, by filling in all the mandatory fields, the _Data check_ column shows _**Add tests details**_.
 Right click on that cell and select _**Open analitycal results form**_.
 
 ![AutoInitResults](images/AutoInitResults.png)
 
-The tool will automatically creates a row for each tests which migth have been executed, according to the [testing schemes](https://github.com/openefsa/TSE-data-reporting-tool/wiki/TSETestingSchemes).
+The tool will automatically creates a row for each tests which migth have been executed, according to the [testing schemes](TSETestingSchemes).
 
 ![AutoInitResults2](images/AutoInitResults2.png)
 

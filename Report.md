@@ -3,10 +3,12 @@
 # TSE Report
 
 ## Creation of a monthly report 
-A new report can be created within the tool by selecting _**New report**_ from the _**File**_ menu. This will open a new window, which allows selecting the needed report information, that are, the report year and month. Note that the report country is automatically filled with the one selected in the tool [preferences](Preferences).
+A new report can be created within the tool by selecting _**New report**_ from the _**File**_ menu. This will open a new window, which allows selecting the needed report information, that are, the report year and month. 
+Note that the report country is automatically filled with the one selected in the tool [preferences](Preferences).
 
 Once the report information are filled in, the _**Create**_ button of the window will be enabled. Press this button to create the new report locally.
-Note that the tool will now automatically check if the report already exists in DCF, therefore an internet connection is required to perform this step. In case a report for the same month already exists, the application will raise a warning, suggesting actions needed to solve the issue.
+Note that the tool will now automatically check if the report already exists in DCF, therefore an internet connection is required to perform this step. 
+In case a report for the same month already exists, the application will raise a warning, suggesting actions needed to solve the issue.
 
 When a new report is created, it is _**NOT**_ automatically opened.
 
@@ -16,13 +18,14 @@ To open a report, select _**Open report**_ from the _**File**_ menu.
 * Once the desired report is selected, press the _**Open**_ button. 
 
 The first form shown after a report is opened is related to the [aggregated level data](AggregatedLevel).
-The buttons in the main [toolbar](toolbar) are enabled or not based on the report status.
+The buttons in the main [toolbar](Toolbar) are enabled or not based on the report status.
 
 ## Closing a monthly report
 To close the opened report select _**Close report**_ from the _**File**_ menu.
 
 ## Copying aggregated data from another monthly report
-The tool allows to copy the different combinations of a previous report. The opened report will be completely overwritten, by the imported data (this operation is normally executed at the beginning when a new report is created an opened).
+The tool allows to copy the different combinations of a previous report. The opened report will be completely overwritten, by the imported data (this operation is normally executed at the beginning 
+when a new report is created an opened).
 * Open the report in which you want to import aggregated data.
 * Select _**Import aggregated data**_ from the _**File**_ menu.
 * The tool will show the list of reports locally available.
