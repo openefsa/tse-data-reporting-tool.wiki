@@ -18,7 +18,7 @@ At the first run you will be asked to fill in two forms:
 
 ## Help
 
-![Help logo](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/help.png)
+![Help logo](images/help.png)
 
 In each form of the tool, clicking on the icon it is possible to display an help explaining how to fill in needed data. The different pages of the help are also available in this wiki.
 

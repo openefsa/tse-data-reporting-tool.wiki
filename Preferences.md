@@ -3,7 +3,7 @@
 # Preferences form
 
 ## Fill in the form
-![Preferences](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/preferences.png)
+![Preferences](images/preferences.png)
 
 Please fill in all the required information (elements in _**bold and italic**_ are mandatory):
 * **_Country_**
@@ -38,6 +38,6 @@ Select the discriminatory test more commonly used for SCRAPIE in the reporting c
 Select the discriminatory test more commonly used for CWD in the reporting country. If the country do not generally perform sample testing for CWD please simply pick one.
 
 ## Save the preferences
-![Preferences](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/preferences2.png)
+![Preferences](images/preferences2.png)
 * Once completed the input, the _**Data check**_ field changes to _**OK**_.
 * Click _**Save**_ to save the preferences.

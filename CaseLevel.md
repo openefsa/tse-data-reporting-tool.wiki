@@ -4,19 +4,19 @@
 
 ## Opening the sample/case form
 
-![AggregatedData3](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/AggregatedLevel3.png)
+![AggregatedData3](images/AggregatedLevel3.png)
 
-After completing a row in the [Aggregated data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/AggregatedLevel) form, by filling in all the mandatory fields, the _Data check_ column shows _**Add cases details**_.
+After completing a row in the [Aggregated data](AggregatedLevel) form, by filling in all the mandatory fields, the _Data check_ column shows _**Add cases details**_.
 Right click on that cell and select _**Open case/sample form**_.
 
-![AutoInitCases](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/AutoInitCases.png)
+![AutoInitCases](images/AutoInitCases.png)
 
 The tool will automatically creates a row for each _Positive_ case and one row for each _Inconclusive_ case.
 For cervids 2 rows are created for each case, based on the assumption that both obex and medial retropharyngeal lymph nodes have been tested. 
 
 On the top of the form, the tool shows the information related to the context.
 
-![ContextInfo](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/ContextInfo.png)
+![ContextInfo](images/ContextInfo.png)
 
 ## Editing cases/samples information
 
@@ -30,7 +30,7 @@ If it is not possible to find desired values in the selectable dropdown lists, p
 
 * _**Case assessment**_	
 
-It is the final evaluation of the case after discriminatory testing. In case the discriminatory testing has not been performed (as an example because the MS referred the sample to the NRL of a different country or to the EURL) or, according to the [testing schemes](https://github.com/openefsa/TSE-data-reporting-tool/wiki/TSETestingSchemes) a precise typing is pending further analyses from EURL, the evaluation might be _**Inconclusive**_.
+It is the final evaluation of the case after discriminatory testing. In case the discriminatory testing has not been performed (as an example because the MS referred the sample to the NRL of a different country or to the EURL) or, according to the [testing schemes](TSETestingSchemes) a precise typing is pending further analyses from EURL, the evaluation might be _**Inconclusive**_.
 
 Please note that once received the final results, the country shall update the related monthly report. For this reason, a monthly report cannot be considered in its final version until it contains one or more inconclusive cases. EFSA will periodically ask Member States to update reports containing inconclusive cases.
 
