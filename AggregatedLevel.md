@@ -3,17 +3,17 @@
 # Aggregated data form
 
 ## Opening a report
-To create/open a report follow instructions provided [here](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Report).
+To create/open a report follow instructions provided [here](Report).
 
 ## Editing a report
-![AggregatedData](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/AggregatedLevel.png)
+![AggregatedData](images/AggregatedLevel.png)
 To be able to edit a report, please ensure it is in _**Draft**_ status. To change the status of a report, please refer to the [toolbar guide](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Toolbar).
 
 The form contains all the summarized information, aggregated for the sampling month (to which the monthly report refers) and for  the different contexts. A **_context _** is defined as the combination of Animal species, Type of production, Age class, Target group, Type of the first executed test, First test executed.
 
 To create a new record, click on the _**New row**_ button after selecting the type of disease under investigation/monitoring (_**BSE**_ for bovines, _**Scrapie**_ for small ruminants and _**CWD**_ for cervids).
 
-![New Record](https://github.com/openefsa/TSE-data-reporting-tool/blob/master/icons/AggregatedLevel2.png)
+![New Record](images/AggregatedLevel2.png)
 
 Please fill in all the required information (elements in _**bold and italic**_ are mandatory).
 If it is not possible to find desired values in the selectable dropdown lists, please contact zoonoses_support@efsa.europa.eu.
