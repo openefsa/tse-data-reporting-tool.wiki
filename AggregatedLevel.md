@@ -45,12 +45,12 @@ This is field cannot be specified for random genotyping data.
 
 * _**Positive**_
 
-Insert the _Number of Positive Cases_ that have been detected analyzing samples taken in the month the report refers to.
+Insert the _Number of Positive Cases_ that have been detected analysing samples taken in the month the report refers to.
 This is field cannot be specified for random genotyping data.
 
 * _**Inconclusive**_
 
-Insert the _Number of Inconclusive Cases_ that have been detected analyzing samples taken in the month the report refers to.
+Insert the _Number of Inconclusive Cases_ that have been detected analysing samples taken in the month the report refers to.
 This is field cannot be specified for random genotyping data.
 
 * Tested
