@@ -22,6 +22,6 @@ The download should automatically start. Save the zip file whereever you prefer.
 
 Now, open the folder where you have installed the TSE data submission tool (for example, **_C:\EFSA\EFSA-TSE-data-submission-tool-installer-win-64_** or _**C:\EFSA\EFSA-TSE-data-submission-tool-installer-win-32**_ depending on the downloaded version) and unzip/extract the just downloaded .zip file here (you can use any tool handling .zip files such as WinZip, [7-Zip](http://www.7-zip.org/download.html) or WinRAR).
 
-You will be asked to decide whether the already existing _**launcher**_ (or _**launcher.exe**_) file should be replaced or not. Select the **_Copy and Replace_** option.
+You will be asked to decide if the already existing _**launcher**_ (or _**launcher.exe**_) file should be replaced or not. Select the **_Copy and Replace_** option.
 
 **Done!** The application is now up to date and is now able to download the latest versions of the TSE data submission tool.
