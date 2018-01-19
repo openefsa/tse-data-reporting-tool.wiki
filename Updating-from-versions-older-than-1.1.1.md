@@ -26,4 +26,4 @@ You will be asked to decide if the already existing _**launcher**_ (or _**launch
 
 ![Version example](images/launcherUpdateReplacement.png)
 
-**Done!** The application is now up to date and is now able to download the latest versions of the TSE data submission tool.
+**Done!** The application is now up to date and is now able to download the latest versions of the TSE data submission tool. You can run the tool by double clicking the _**launcher**_ (or _**launcher.exe**_) file.
