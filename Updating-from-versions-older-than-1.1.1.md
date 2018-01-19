@@ -4,11 +4,11 @@
 # Updating old versions of the TSE data submission tool
 
 ## Do I need this?
-This procedure is only required if you have installed in your laptop an old version of the application, that is _**a version older than 1.1.1**_ (for example, 1.0.4, 1.1.0, 1.0.8). You can check the version of your application in the title of the main user interface, as shown by the following image:
+This procedure is only required if you have installed in your machine an old version of the application, that is _**a version older than 1.1.1**_ (for example, 1.0.4, 1.1.0, 1.0.8). You can check the version of your application in the title of the main user interface, as shown by the following image:
 
 
 
-If instead you have a version more recent than 1.1.1, then you can ignore this documentation page.
+If instead you have a more recent version than 1.1.1, then you can ignore this documentation page.
 
 ## How to update my version of the TSE data submission tool?
 Due to incompatibility reasons, old versions of the application cannot download the newer versions of the tool automatically. Therefore, it is needed to manually update the software.
