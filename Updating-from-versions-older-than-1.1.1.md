@@ -6,7 +6,7 @@
 ## Do I need this?
 This procedure is only required if you have installed in your machine an old version of the application, that is _**a version older than 1.1.1**_ (for example, 1.0.4, 1.1.0, 1.0.8). You can check the version of your application in the title of the main user interface, as shown by the following image:
 
-
+![Version example](images/launcherUpdateNeeded.png)
 
 If instead you have a more recent version than 1.1.1, then you can ignore this documentation page.
 
