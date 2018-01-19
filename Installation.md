@@ -5,8 +5,8 @@
 ## Downloading the installer
 1. Create a local folder to store the TSE data submission tool. For example you can create a _**C:\EFSA**_ folder.
 2. Download the installer by selecting the appropriate version for your operating system (if your system is running Windows 10 use the 64-bit version, if not, to check whether your computer is running a 32-bit OS or 64-bit, please read this [guide from Microsoft](https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64) - the tool is currently available only for Windows platforms.):
-* [64-bit version](https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.0.4/EFSA-TSE-data-submission-tool-installer-win-64bit.zip)
-* [32-bit version](https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.0.4/EFSA-TSE-data-submission-tool-installer-win-32bit.zip)
+* [64-bit version](https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.1.1/EFSA-TSE-data-submission-tool-installer-win-64bit.zip)
+* [32-bit version](https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.1.1/EFSA-TSE-data-submission-tool-installer-win-32bit.zip)
 
 3. The download should automatically start. Save the zip file in the target folder.
 
