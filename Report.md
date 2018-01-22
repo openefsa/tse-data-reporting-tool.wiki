@@ -35,7 +35,9 @@ when a new report is created an opened).
 The tool allows to download a monthly report previously uploaded on DCF and not stored locally (as an example because  the report was uploaded by a colleague using a different PC or because you installed the tool on a new PC).
 * In case a report is opened, close it.
 * Select _**Download report**_ from the _**File**_ menu.
-* The tool will show the list of available reports in DCF.
+* The tool will show the list of TSE data collections which are related to your account
+* Select the data collection related to the year of the report you want to download and press the _**Open datasets**_ button.
+* The tool will show the list of your available reports of the selected data collection in DCF.
 * Select the report to be downloaded.
 * Once the desired report is selected just press the _**Download**_ button placed below the reports list.
 * Note that if a copy of the selected report is already stored in your PC, the tool will ask you a confirmation for overwriting it with the downloaded one, since the tool cannot store twice the same report.
