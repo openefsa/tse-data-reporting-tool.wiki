@@ -38,9 +38,10 @@ The e-mail has an acknowledgement attached to it. Open it with your default inte
 A different message means that the test connection failed. In that case, please contact [Zoonoses Support](mailto:zoonoses_support@efsa.europa.eu?subject=Request%20to%20access%20to%20DCF%20for%20TSE%20data%20collection&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20give%20me%20access%20as%20data%20provider%20to%20the%20TSE%20data%20collection?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,)
 attaching the acknowledgement file received with the notification e-mail.
 
-* If the inserted credentials are not correct you will get an error message. In this case please check and retry.
+* If the inserted credentials are not correct you will get one of the following error messages. In this case please check and retry.
 
-![Settings](images/settingsErr.png)
+![Settings](images/settingsWrongUsername.png)
+![Settings](images/settingsWrongPassword.png)
 
 * If you get Error 600 but you are able to correctly log into the EFSA Data Collection Framework ([DCF](https://dcf.efsa.europa.eu/dcf-war/dc)) please check the proxy configuration also for the application. 
 
