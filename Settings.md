@@ -23,7 +23,7 @@ Insert the DCF organisation code assigned to your organisation. If you do not kn
 ## Test the connection to DCF
 ![Settings](images/settings2.png)
 * Once completed the input, the _**Data check**_ field changes to _**OK**_.
-* Right click on _**OK**_ and select _**Test connection**_.
+* Click on the _**Test connection**_ button.
 
 ![Settings](images/settings3.png)
 
