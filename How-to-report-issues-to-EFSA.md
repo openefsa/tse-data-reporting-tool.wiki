@@ -17,4 +17,4 @@ When you have finished, press the button _**Submit new issue**_.
 ## Reporting issues by e-mail
 Several errors are already caught directly by the TSE data reporting tool, which will open your default e-mail client application (e.g. Outlook) for sending an e-mail to EFSA. The template of the e-mail already includes the application version and automatically attaches the related log. It is possible to edit the e-mail if you want.
 
-For any other type of issue, click [here](mailto:zoonoses_support@efsa.europa.eu?subject=Tse%20data%20reporting%20tool%20issue&body=Dear%20Zoonoses%20Support,%0D%0AI%20encountered%20an%20issue%20with%20tthe%20tool.%0D%0AApplication%20version:%0D%0AIssue%20description:%0D%0A%0D%0ABest%20regards,) to report with a custom e-mail the encountered problem.
+For any other type of issue, click [here](mailto:zoonoses_support@efsa.europa.eu?subject=Tse%20data%20reporting%20tool%20issue&body=Dear%20Zoonoses%20Support,%0D%0AI%20encountered%20the%20following%20issue%20with%20the%20application.%0D%0AApplication%20version:%0D%0AIssue%20description:%0D%0A%0D%0ABest%20regards,) to report with a custom e-mail the encountered problem.
