@@ -4,6 +4,8 @@
 
 1. Access the following [link](https://iam.efsa.europa.eu/identity) and click on **_Forgot password?_**;
 
+![Forgot Password?](images/forgot.png)
+
 2. Fill in your EFSA user id and then click on the button **_Next_** on the top right of the screen;
 
 3. If you receive an error and a message asking you to contact the system administrator please write to [EFSA Service Desk](mailto:servicedesk@efsa.europa.eu);
