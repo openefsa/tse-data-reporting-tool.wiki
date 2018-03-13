@@ -18,7 +18,7 @@
 
 ![2nd_step](images/2nd_step.png)
 
-5. Insert the new password and then click on the button **_Save_** on the top right of the screen;
+5. Enter twice the new password (following the password policy) and then click on the button **_Save_** on the top right of the screen;
 
 ![passwords](images/passwords.png)
 
