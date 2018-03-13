@@ -20,6 +20,8 @@
 
 5. Insert the new password and then click on the button **_Save_** on the top right of the screen;
 
+![passwords](images/passwords.png)
+
 6. If you put any wrong answer at step 4, please be aware that you will not be able to save the new password and you should contact [EFSA Service Desk](mailto:servicedesk@efsa.europa.eu).
 
 ![error_passwords](images/error_passwords.png)
