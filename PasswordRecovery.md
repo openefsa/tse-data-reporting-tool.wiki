@@ -8,10 +8,18 @@
 
 2. Fill in your EFSA user id and then click on the button **_Next_** on the top right of the screen;
 
-3. If you receive an error and a message asking you to contact the system administrator please write to [EFSA Service Desk](mailto:servicedesk@efsa.europa.eu);
+![1st_step](images/1st_step.png)
+
+3. If you receive an error like in the image below, please contact [EFSA Service Desk](mailto:servicedesk@efsa.europa.eu);
+
+![missingreset](images/error_missingreset.png)
 
 4. If, instead, you are required to answer the challenge questions please fill in the form and then click on the button **_Next_** on the top right of the screen;
+
+![2nd_step](images/2nd_step.png)
 
 5. Insert the new password and then click on the button **_Save_** on the top right of the screen;
 
 6. If you put any wrong answer at step 4, please be aware that you will not be able to save the new password and you should contact [EFSA Service Desk](mailto:servicedesk@efsa.europa.eu).
+
+![error_passwords](images/error_passwords.png)
