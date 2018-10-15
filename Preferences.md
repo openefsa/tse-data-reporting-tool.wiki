@@ -4,7 +4,7 @@
 
 ![Preferences](images/preferences.png)
 
-Please fill in all the required information (elements in _**bold and italic**_ are mandatory):
+Please fill in all the required information (elements in _**bold**_ are mandatory):
 
 * **_Country_**, select the reporting/sampling country
 
@@ -14,11 +14,11 @@ Please fill in all the required information (elements in _**bold and italic**_ a
 
 * **_Screening CWD_**, select the rapid/screening test more commonly used for CWD in the reporting country. If the country do not generally perform sample testing for CWD please simply pick one
 
-* Confirmatory BSE, select the confirmatory test more commonly used for BSE in the reporting country. In case the confirmatory test is not performed (i.e., in case the discriminatory test is performed directly after the rapid test) please leave this field blank
+* _Confirmatory BSE_, select the confirmatory test more commonly used for BSE in the reporting country. In case the confirmatory test is not performed (i.e., in case the discriminatory test is performed directly after the rapid test) please leave this field blank
 
-* Confirmatory SCRAPIE, select the confirmatory test more commonly used for SCRAPIE in the reporting country. In case the confirmatory test is not performed (i.e., in case the discriminatory test is performed directly after the rapid test) please leave this field blank
+* _Confirmatory SCRAPIE_, select the confirmatory test more commonly used for SCRAPIE in the reporting country. In case the confirmatory test is not performed (i.e., in case the discriminatory test is performed directly after the rapid test) please leave this field blank
 
-* Confirmatory CWD, select the confirmatory test more commonly used for CWD in the reporting country. In case the confirmatory test is not performed (i.e., in case the discriminatory test is performed directly after the rapid test) please leave this field blank
+* _Confirmatory CWD_, select the confirmatory test more commonly used for CWD in the reporting country. In case the confirmatory test is not performed (i.e., in case the discriminatory test is performed directly after the rapid test) please leave this field blank
 
 * **_Discriminatory BSE_**, select the discriminatory test more commonly used for BSE in the reporting country
 
@@ -28,6 +28,6 @@ Please fill in all the required information (elements in _**bold and italic**_ a
 
 ## Save the preferences
 
-Once all the fields are filled (at least the mandatory ones), the _**Data check**_ column change its message to _**OK**_ with the green color. Continue the first configuration process by clicking the _**Save**_ button situated at the bottom of the window so to save the preferences.
+Once all the fields are filled (at least the mandatory ones), the **_Data check_** column change its message to **_OK_** with the green color. Continue the first configuration process by clicking the _**Save**_ button situated at the bottom of the window so to save the preferences.
 
 ![Preferences](images/preferences2.png)
