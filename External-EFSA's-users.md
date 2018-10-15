@@ -18,11 +18,11 @@
    * 2 folders named _**config**_ and _**jre1.8.0.152**_ (_**jre1.8.0.111**_ if you installed the 64-bit version)
    * 1 executable file _**launcher**_ (or _**launcher.exe**_).
 
-   ![](images/install2.PNG)
+   ![](images/install2.png)
 
 5. Double click on the 'launcher.exe' file to start the installation. This will automatically check on GitHub for the latest official release of the EFSA TSE and will download it into your local computer, hence make sure to have an available internet connection before launching the application. Once complete, the program will automatically open (allow up to 5 minutes for this depending on the operating system) the main page will look as following: 
 
-   ![](images/install3.PNG)
+   ![](images/install3.png)
 
 If you can see the main page correctly without having received any error, then continue the guide with the [first software configuration]().
 
