@@ -2,8 +2,6 @@
 
 # **UNDER DEVELOPMENT!**
 
-![](images/Work_In_Progress.png)
-
 The TSE data reporting tool is an open source Java based software developed internally by the Data Unit in EFSA. The tool is compatible with Windows OS and it is referred mainly for members and observes of the scientific Network who want to perform Zoonoses monitoring. In particular the tool is specialized for the reporting of surveillance data like:
 * Bovine Spongiform Encephalopathy (BSE) in bovine animals
 * Scrapie in small ruminants (sheep and goats)
@@ -18,3 +16,4 @@ _If you are not registered as a data provider for the TSE data collection please
 
 _If you are already registered and you forgot your password please follow the [password recovery guide](PasswordRecovery)._
 
+![](images/Work_In_Progress.png)
