@@ -4,8 +4,8 @@
   * _For EFSA internal users only_: To avoid issues with antivirus create a folder in the following path _D:\PortableApps_ and install the tool in this location.
 
 * **Installer**: Download the appropriate TSE zip file for your operating system.
-  * [**32-bit Operating system**](https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.1.1/EFSA-TSE-data-submission-tool-onlyapp-win-32bit.zip)
-  * [**64-bit Operating system**](https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.1.1/EFSA-TSE-data-submission-tool-onlyapp-win-64bit.zip)
+  * [**TSE for 32-bit operating system**](https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.1.1/EFSA-TSE-data-submission-tool-onlyapp-win-32bit.zip)
+  * [**TSE for 64-bit operating system**](https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.1.1/EFSA-TSE-data-submission-tool-onlyapp-win-64bit.zip)
 
 * **File extraction program**: Required to extract the content of the TSE software (e.g. 7zip, WinRAR etc.).
 
