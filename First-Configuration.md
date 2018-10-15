@@ -10,4 +10,4 @@ By clicking on the ‘Test the connection’ button you request the software to 
 
 ![](images/fi1.png)
 
-In this case you are ready to login in the application [Login w/ DCF account](https://github.com/openefsa/catalogue-browser/wiki/DCFLogin) otherwise  please, follow the instruction provided by the section [Proxy Configuration](ProxyConfiguration).
+In this case you are ready to use the application otherwise  please, follow the instruction provided by the section [Proxy Configuration](ProxyConfiguration).
