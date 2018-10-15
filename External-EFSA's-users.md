@@ -24,7 +24,7 @@
 
    ![](images/install3.png)
 
-If you can see the main page correctly without having received any error, then continue the guide with the [first software configuration]().
+   If you can see the main page correctly without having received any error, then continue this guide by following the [First Configuration](First-Configuration) section.
 
 6. If the following error message appears after launching the application then you do not have
 admin rights to your computer. You can either try to install the software in the D drive as
