@@ -3,7 +3,7 @@
 ## Installation process for external EFSA's users
 1. Create a local folder to store the EFSA TSE. For example you can create a _**C:\EFSA**_ folder.
 
-   ![](images/install1.PNG)
+   ![](images/install1.png)
 
 2. Download the installer by selecting the appropriate version for your operating system. Check whether your computer is running a 32-bit OS or 64-bit by following the [guide from Microsoft](https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64):
    * [TSE 32bit](https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.1.1/EFSA-TSE-data-submission-tool-installer-win-32bit.zip)
