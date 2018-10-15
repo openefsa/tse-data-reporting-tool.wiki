@@ -1,5 +1,3 @@
-# Help
-
 ![Help logo](images/help.png)
 
 In each form of the tool, clicking on the icon it is possible to display an help explaining how to fill in needed data. The different pages of the help are also available in this wiki.
