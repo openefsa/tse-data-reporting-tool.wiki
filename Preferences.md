@@ -8,9 +8,9 @@ Please fill in all the required information (elements in _**bold and italic**_ a
 
 * **_Country_**, select the reporting/sampling country
 
-* **_Screening BSE_**, select the rapid/screening test more commonly used for BSE in the reporting country.
+* **_Screening BSE_**, select the rapid/screening test more commonly used for BSE in the reporting country
 
-* **_Screening SCRAPIE_**, select the rapid/screening test more commonly used for SCRAPIE in the reporting country.
+* **_Screening SCRAPIE_**, select the rapid/screening test more commonly used for SCRAPIE in the reporting country
 
 * **_Screening CWD_**, select the rapid/screening test more commonly used for CWD in the reporting country. If the country do not generally perform sample testing for CWD please simply pick one
 
