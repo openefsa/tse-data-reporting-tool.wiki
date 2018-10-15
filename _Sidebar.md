@@ -10,10 +10,6 @@
   * [Settings](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Settings)
   * [Proxy Configuration](https://github.com/openefsa/TSE-data-reporting-tool/wiki/ProxyConfiguration)
 * Main Functions
-  * []()
-  * []()
-  * []()
-* []()
 * [Latest changes](https://github.com/openefsa/TSE-data-reporting-tool/wiki/How-to-update-versions-of-the-tool-older-than-1.1.1)
 * [Help](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Help)
   * [Password Recovery](https://github.com/openefsa/TSE-data-reporting-tool/wiki/PasswordRecovery)
