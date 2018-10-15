@@ -1,8 +1,7 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-# Preferences form
+## Fill the preferences
 
-## Fill in the form
 ![Preferences](images/preferences.png)
 
 Please fill in all the required information (elements in _**bold and italic**_ are mandatory):
