@@ -13,8 +13,8 @@
   * []()
 * []()
 * [Latest changes](https://github.com/openefsa/TSE-data-reporting-tool/wiki/How-to-update-versions-of-the-tool-older-than-1.1.1)
-* [Help]()
+* [Help](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Help)
   * [Password Recovery](https://github.com/openefsa/TSE-data-reporting-tool/wiki/PasswordRecovery)
   * [Report Issues](https://github.com/openefsa/TSE-data-reporting-tool/wiki/How-to-report-issues-to-EFSA)
   * [Testing Schemes](https://github.com/openefsa/TSE-data-reporting-tool/wiki/TSETestingSchemes)
-* [FAQ]()
+* FAQ
