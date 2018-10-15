@@ -5,38 +5,30 @@
 ![Preferences](images/preferences.png)
 
 Please fill in all the required information (elements in _**bold and italic**_ are mandatory):
-* **_Country_**
 
-Select the reporting/sampling country.
-* **_Screening BSE_**
+* **_Country_**, select the reporting/sampling country
 
-Select the rapid/screening test more commonly used for BSE in the reporting country.
-* **_Screening SCRAPIE_**
+* **_Screening BSE_**, select the rapid/screening test more commonly used for BSE in the reporting country.
 
-Select the rapid/screening test more commonly used for SCRAPIE in the reporting country.
-* **_Screening CWD_**
+* **_Screening SCRAPIE_**, select the rapid/screening test more commonly used for SCRAPIE in the reporting country.
 
-Select the rapid/screening test more commonly used for CWD in the reporting country. If the country do not generally perform sample testing for CWD please simply pick one.
-* Confirmatory BSE
+* **_Screening CWD_**, select the rapid/screening test more commonly used for CWD in the reporting country. If the country do not generally perform sample testing for CWD please simply pick one
 
-Select the confirmatory test more commonly used for BSE in the reporting country. In case the confirmatory test is not performed (i.e., in case the discriminatory test is performed directly after the rapid test) please leave this field blank.
-* Confirmatory SCRAPIE
+* Confirmatory BSE, select the confirmatory test more commonly used for BSE in the reporting country. In case the confirmatory test is not performed (i.e., in case the discriminatory test is performed directly after the rapid test) please leave this field blank
 
-Select the confirmatory test more commonly used for SCRAPIE in the reporting country. In case the confirmatory test is not performed (i.e., in case the discriminatory test is performed directly after the rapid test) please leave this field blank.
-* Confirmatory CWD
+* Confirmatory SCRAPIE, select the confirmatory test more commonly used for SCRAPIE in the reporting country. In case the confirmatory test is not performed (i.e., in case the discriminatory test is performed directly after the rapid test) please leave this field blank
 
-Select the confirmatory test more commonly used for CWD in the reporting country. In case the confirmatory test is not performed (i.e., in case the discriminatory test is performed directly after the rapid test) please leave this field blank.
-* **_Discriminatory BSE_**
+* Confirmatory CWD, select the confirmatory test more commonly used for CWD in the reporting country. In case the confirmatory test is not performed (i.e., in case the discriminatory test is performed directly after the rapid test) please leave this field blank
 
-Select the discriminatory test more commonly used for BSE in the reporting country. 
-* **_Discriminatory SCRAPIE_**
+* **_Discriminatory BSE_**, select the discriminatory test more commonly used for BSE in the reporting country
 
-Select the discriminatory test more commonly used for SCRAPIE in the reporting country.
-* **_Discriminatory CWD_**
+* **_Discriminatory SCRAPIE_**, select the discriminatory test more commonly used for SCRAPIE in the reporting country
 
-Select the discriminatory test more commonly used for CWD in the reporting country. If the country do not generally perform sample testing for CWD please simply pick one.
+* **_Discriminatory CWD_**, select the discriminatory test more commonly used for CWD in the reporting country. If the country do not generally perform sample testing for CWD please simply pick one.
 
 ## Save the preferences
+
 ![Preferences](images/preferences2.png)
-* Once completed the input, the _**Data check**_ field changes to _**OK**_.
+
+* Once completed the input, the _**Data check**_ field changes to _**OK**_
 * Click _**Save**_ to save the preferences.
