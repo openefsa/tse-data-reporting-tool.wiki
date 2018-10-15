@@ -2,9 +2,19 @@
 
 # TSE data reporting tool
 
-The TSE data reporting tool is a Java client running on Windows and allowing:
-* To report the surveillance data on TSEs: Bovine Spongiform Encephalopathy (BSE) in bovine animals, Scrapie in small ruminants (sheep and goats), genotyping in sheep and Chronic Wasting Disease (CWD) in cervids.</h4>
-* The automatized submission of these surveillance data into the EFSA Data Collection Framework ([DCF](https://dcf.efsa.europa.eu/dcf-war/dc)). In order to be able to submit your data into DCF you need to be registered as a data provider for the TSE data collection. If you are not registered as a data provider for the TSE data collection please send an email to [Zoonoses Support](mailto:zoonoses_support@efsa.europa.eu?subject=Request%20to%20access%20to%20DCF%20for%20TSE%20data%20collection&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20give%20me%20access%20as%20data%20provider%20to%20the%20TSE%20data%20collection?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,). If you are already registered and you forgot your password please follow the [password recovery guide](PasswordRecovery).
+The TSE data reporting tool is an open source Java based software developed internally by the Data Unit in EFSA. The tool is compatible with Windows OS and it is referred mainly for members and observes of the scientific Network who want to perform Zoonoses monitoring. In particular the tool is specialized for the reporting of surveillance data like:
+* Bovine Spongiform Encephalopathy (BSE) in bovine animals
+* Scrapie in small ruminants (sheep and goats)
+* Genotyping in sheep 
+* Chronic Wasting Disease (CWD) in cervids.
+
+With an user-friendly interface, the tool allows the insertion of scientific data provided by the MS. These can be then automatically uploaded into the Data collection Framework ([DCF](https://dcf.efsa.europa.eu/dcf-war/dc)) of EFSA.
+
+_Please note that, in order to be able to submit the data to the EFSA's Data Collection, a single TSE data provider account for the DCF is required._
+
+_If you are not registered as a data provider for the TSE data collection please send an email to **zoonoses_support@efsa.europa.eu**._ 
+
+_If you are already registered and you forgot your password please follow the [password recovery guide](PasswordRecovery)._
 
 
 ## Tool installation and configuration
