@@ -6,9 +6,9 @@
   * [External EFSA's users](https://github.com/openefsa/TSE-data-reporting-tool/wiki/External-EFSA's-users)
   * [Internal EFSA's users](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Internal-EFSA's-users)
 * [First Configuration](https://github.com/openefsa/TSE-data-reporting-tool/wiki/First-Configuration)
-  * [Proxy Configuration](https://github.com/openefsa/TSE-data-reporting-tool/wiki/ProxyConfiguration)
   * [Preferences](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Preferences)
   * [Settings](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Settings)
+  * [Proxy Configuration](https://github.com/openefsa/TSE-data-reporting-tool/wiki/ProxyConfiguration)
 * Main Functions
   * []()
   * []()
