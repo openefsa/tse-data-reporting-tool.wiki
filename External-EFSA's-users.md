@@ -20,7 +20,7 @@
 
    ![](images/install2.png)
 
-5. Double click on the 'launcher.exe' file to start the installation. This will automatically check on GitHub for the latest official release of the EFSA TSE and will download it into your local computer, hence make sure to have an available internet connection before launching the application. Once complete, the program will automatically open (allow up to 5 minutes for this depending on the operating system) the main page will look as following: 
+5. Double click on the 'launcher.exe' file to start the installation. This will automatically check on GitHub for the latest official release of the EFSA TSE and will download it into your local computer, hence make sure to have an available internet connection before launching the application. Once complete, the program will automatically open (allow up to 5 minutes for this depending on the operating system) the main page together with the 'settings' window as shown below: 
 
    ![](images/install3.png)
 
