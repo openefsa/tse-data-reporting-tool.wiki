@@ -28,7 +28,6 @@ Please fill in all the required information (elements in _**bold and italic**_ a
 
 ## Save the preferences
 
-![Preferences](images/preferences2.png)
+Once all the fields are filled (at least the mandatory ones), the _**Data check**_ column change its message to _**OK**_ with the green color. Continue the first configuration process by clicking the _**Save**_ button situated at the bottom of the window so to save the preferences.
 
-* Once completed the input, the _**Data check**_ field changes to _**OK**_
-* Click _**Save**_ to save the preferences.
+![Preferences](images/preferences2.png)
