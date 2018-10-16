@@ -1,7 +1,5 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-# Analytical results form
-
 ## Opening the Analitycal results form
 
 ![CasesLevel](images/CasesLevel.png)
