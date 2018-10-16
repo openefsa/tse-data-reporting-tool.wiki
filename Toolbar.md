@@ -1,6 +1,5 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-# Main page toolbar
 The TSE data reporting tool allows performing several actions on reports, simply by pressing the related buttons placed above the aggregated data table inside the Toolbar box. Buttons are enabled only when the status of the report allows the required action.
 
 ## Start editing a monthly report
