@@ -6,7 +6,7 @@
 
 <table>
   <tr>
-    <th style="width:50%">Previous</th>
+    <th width="50%">Previous</th>
     <th>Next</th>
   </tr>
 </table>
