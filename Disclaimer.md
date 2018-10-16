@@ -4,4 +4,13 @@
 
 ### There are inherent dangers in the use of any software, and you are solely responsible for determining whether the EFSA TSE is compatible with your equipment and other software installed on your computer. You are also solely responsible for the protection and backup of your data, and EFSA will not be liable for any damages you may suffer in connection with using, modifying, or distributing the EFSA TSE. 
 
- 
+<table>
+  <tr>
+    <th style="width:50%">Previous</th>
+    <th>Next</th>
+  </tr>
+</table>
+<p>
+   <a href="https://github.com/openefsa/TSE-data-reporting-tool/wiki/Home">Previous Page</a>
+   <a float="right" href="https://github.com/openefsa/TSE-data-reporting-tool/wiki/Disclaimer">Next Page</a>
+</p>
