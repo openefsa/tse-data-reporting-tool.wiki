@@ -1,8 +1,5 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-
-# How to update versions of the tool older than 1.1.1
-
 ## Do I need this?
 This procedure is required only if the version currently installed on your machine is _**older than 1.1.1**_ (for example, 1.0.4, 1.1.0, 1.0.8). You can check the version of the tool in the title of the main user interface, as shown by the following image:
 
