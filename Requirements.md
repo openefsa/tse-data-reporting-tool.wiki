@@ -15,5 +15,5 @@
    <a href="Installation" align="right">Next</a>
 </p>
 <p align="right">
-   <a href="Requirements">Previous</a>
+   <a href="Disclaimer">Previous</a>
 </p>
