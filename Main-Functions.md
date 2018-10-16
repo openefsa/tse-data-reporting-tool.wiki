@@ -14,4 +14,20 @@ More specifically the user should:
 * **Aggregate the data based on the context**
 * **Verify the availability for each individual data level**.
 
+## Data Collection
+In this stage the data is ready to be collected and given in input to the TSE tool.
 
+### Report Creation
+Here all the data which defines the report must be inserted into the various field in order to continue with the data collection process. Once the fields have been filled it is possible to create and open the specific report created.
+
+### Input Data
+In this stage are present many levels in which it is possible to insert the various data related to selected report.
+* **Level 1**, insertion of all the aggregated/tested data
+* **Level 2**, insertion of case data (at Samples detail)
+* **Level 3**, entry of test results 
+
+### Validation Report
+In this step all the data is inserted into the TSE and hence the tool allows to perform a validation process before the submission to the Data Collection Framework. Please note that various warning messages will guide the user during this process.
+
+## Data Amendment
+In this process all the data has been checked and ready so to be submitted to the Data Collection Framework.
