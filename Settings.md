@@ -58,3 +58,10 @@ If you do not manage to see the acknowledgment, make sure you are using the inte
 The proxy host name and port for the application can be set in the _EFSA-TSE-data-submission-tool-installer-win-64_ \ _**app**_ _\config\proxyConfig.xml_ file ( _EFSA-TSE-data-submission-tool-installer-win-32_ \ _**app**_ _\config\proxyConfig.xml_ for 32-bit versions).  For details about possible settings see [this page](ProxyConfiguration).
 
 * Click _**Save**_ to save the user settings.
+
+<p align="right">
+   <a href="ProxyConfiguration" align="right">Next</a>
+</p>
+<p align="right">
+   <a href="Preferences">Previous</a>
+</p>
