@@ -46,10 +46,31 @@ The sum of the aggregated parameters is the total number of tested animals; then
 
 As an example, the outcome of the query will look like the one bellow.
 
-_Please note that a summary of raw data which looks one the one below would facilitate the data entry at level 1 for BSE._
+_Please note that a summary of raw data which looks one the one below would facilitate the data entry at level 1 for Scrapie._
 
 ![](images/level1_Scarpie.png)
 
 ### CWD (cervids) data
+In order to complete level 1 for CWD, countries need to aggregate (by querying their respective databases) the following parameters for sheep and goats:  
+* Number of negative tested animals
+* number of positive tested animals
+* number of tested animals as inconclusive
+* number of samples that could not be tested during screening (quality insufficient). 
+
+The sum of the aggregated parameters is the total number of tested animals; then the query needs to ’group by’ every tested animal according the following variables: 
+* Country
+* sampling year
+* sampling month
+* species (sheep or goat)
+* age class
+* husbandry system (semi-domesticated, wild, farmed)
+* primary sampling Unit (PSUId)
+* sex
+* target group 
+* analytical method.
+
+As an example, the outcome of the query will look like the one bellow.
+
+_Please note that a summary of raw data which looks one the one below would facilitate the data entry at level 1 for CWD._
 
 ![](images/level1_CWD.png)
