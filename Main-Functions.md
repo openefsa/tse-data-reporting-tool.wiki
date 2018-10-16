@@ -5,7 +5,7 @@ In the figure below are shown all the main steps which should be follow from the
 ![](images/TSEDiagram.png)
 
 ## TSE Installation Process
-Follow the installation process explained in this [section](Installation) for further information.
+Follow the instructions explained in the [Installation](Installation) section for further information.
 
 ## Data Preparation
 Once done with the installation of the TSE submission tool into the personal computer, it is important to know which information to collect before the submission into the TSE. All the data related to BSE, Scrapie or CWD should be firstly collected separately at each level and then  extracted in order to facilitate the entry into the tool.
