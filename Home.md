@@ -19,4 +19,6 @@ _If you are already registered and you forgot your password please follow the [p
 
 ![](images/Work_In_Progress.png)
 
-<p align="right"> [Next Page](Disclaimer) </p>
+<p align="right">
+   <a href="https://github.com/openefsa/TSE-data-reporting-tool/wiki/Disclaimer">Next Page</a>
+</p>
