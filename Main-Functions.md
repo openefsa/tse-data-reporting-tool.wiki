@@ -1,6 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-In the figure below are shown all the main steps which should be follow from the MS in order to correctly submit transmissible spongiform encephalopathies data to the Data Collection Framework.
+In the figure below are shown all the main steps which should be follow from the MS in order to correctly install the TSE tool and then submit transmissible spongiform encephalopathies data from the TSE to the Data Collection Framework.
 
 ![](images/TSEDiagram.png)
 
