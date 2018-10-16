@@ -6,19 +6,16 @@ The proxy configuration allows setting a customized proxy address which will be 
 Once the proxy is configured, the application can be launched (see [Installation](Installation), Launching the application Section).
 
 ## Manual Configuration
-The proxy host name and port can be set in the _**EFSA-TSE-data-submission-tool-installer-win-64\config\proxyConfig.xml**_ file, which is contained in the directory where the application was installed (_**EFSA-TSE-data-submission-tool-installer-win-32\config\proxyConfig.xml**_ for 32-bit versions).  
-This file contains the 3 entries in .xml format. In particular:
+The proxy host name and port can be set in the _**EFSA-TSE-data-submission-tool-installer-win-64\config\proxyConfig.xml**_ file, which is contained in the directory where the application was installed (_**EFSA-TSE-data-submission-tool-installer-win-32\config\proxyConfig.xml**_ for 32-bit versions). This file contains the 3 entries in .xml format. In particular:
 * set the _**Proxy.Mode**_ property to MANUAL
 * put inside the _**Proxy.HostName**_ property the host name or the IP address of your proxy
 * put inside the _**Proxy.Port**_ property the port which is listened by your proxy (in most of the cases this is 8080)
 
 The final configuration should appear as the following:
 
-`<entry key="Proxy.Mode">MANUAL</entry>`
-
-`<entry key="Proxy.HostName">your.proxy.hostname</entry>`
-
-`<entry key="Proxy.Port">yourport</entry>`
+    <entry key="Proxy.Mode">MANUAL</entry>
+    <entry key="Proxy.HostName">your.proxy.hostname</entry>
+    <entry key="Proxy.Port">yourport</entry>
 
 ## Automatic Configuration
 It is also possible to set the _**Proxy.Mode**_ property to AUTO. In this case other settings will be ignored and the tool will try to identify proxy settings automatically.
