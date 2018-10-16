@@ -11,6 +11,7 @@
   * [Proxy Configuration](https://github.com/openefsa/TSE-data-reporting-tool/wiki/ProxyConfiguration)
 * Main Functions
   * [TSE Report](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Report)
+  * [Individual Data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/IndividualData)
 * [Submit Data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Toolbar)
 * [Latest changes](https://github.com/openefsa/TSE-data-reporting-tool/wiki/How-to-update-versions-of-the-tool-older-than-1.1.1)
 * [Help](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Help)
