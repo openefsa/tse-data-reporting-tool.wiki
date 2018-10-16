@@ -9,7 +9,7 @@
   * [Preferences](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Preferences)
   * [Settings](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Settings)
   * [Proxy Configuration](https://github.com/openefsa/TSE-data-reporting-tool/wiki/ProxyConfiguration)
-* Main Functions
+* [Main Functions](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Main-Functions)
   * [TSE Report](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Report)
   * [Individual Data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/IndividualData)
   * [Genotyping Data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/GenotypingData)
