@@ -1,0 +1,29 @@
+Before allowing the submission of the data within the TSE submission tool, it is important to understand what kind of information need to be collected for BSE, Scrapie or CWD. These data must be collected separately at each level and hence then extracted in order to facilitate the analysis performed by the tool.
+
+## Level 1
+Here are listed the information to be collected for each group of disease in the **level 1**:
+
+### BSE (cattle) data
+In order to complete level 1 for BSE, countries need to aggregate (by querying their respective databases) the following parameters:  
+* Number of negative tested animals
+* number of positive tested animals
+* number of inconclusive tested animals 
+* number of samples not suitable for testing
+* the sum of these is the total number of tested animals. 
+
+The query needs to be ’group by’ every tested animal: 
+* Country
+* Sampling year
+* Sampling month
+* Species
+* Age class
+* Target group 
+* Analytical method.
+
+As an example, the outcome of the query could look like the one bellow.
+Please note that a summary of raw data which looks one the one below would facilitate the data entry at level 1 for BSE.
+
+
+### Scrapie (sheep and goats) data
+
+### CWD(cervids) data
