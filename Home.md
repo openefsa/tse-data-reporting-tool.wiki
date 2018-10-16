@@ -19,4 +19,4 @@ _If you are already registered and you forgot your password please follow the [p
 
 ![](images/Work_In_Progress.png)
 
-<p align="right"> Next Page </p>
+<p align="right"> [Next Page](Disclaimer) </p>
