@@ -12,5 +12,6 @@ In this step it is important to know which information to collect before the sub
 
 More specifically the user should:
 * **Aggregate the data based on the context**
-* **Verify the availability for each individual data level**
+* **Verify the availability for each individual data level**.
+
 
