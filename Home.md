@@ -11,3 +11,9 @@ The TSE data reporting tool is an open source Java based software developed inte
 With an user-friendly interface, the tool allows the insertion of scientific data provided by the MS. These can be then automatically uploaded into the Data collection Framework ([DCF](https://dcf.efsa.europa.eu/dcf-war/dc)) of EFSA.
 
 ![](images/Work_In_Progress.png)
+
+_Please note that, in order to be able to submit the data to the EFSA's Data Collection, a single TSE data provider account for the DCF is required._
+
+_If you are not registered as a data provider for the TSE data collection please send an email to **zoonoses_support@efsa.europa.eu**._ 
+
+_If you are already registered and you forgot your password please follow the [password recovery guide](PasswordRecovery)._
