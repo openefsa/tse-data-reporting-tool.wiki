@@ -25,6 +25,7 @@ The query needs to be ’group by’ every tested animal:
 As an example, the outcome of the query could look like the one bellow.
 Please note that a summary of raw data which looks one the one below would facilitate the data entry at level 1 for BSE.
 
+![](images/level1_BSE.png)
 
 ### Scrapie (sheep and goats) data
 
