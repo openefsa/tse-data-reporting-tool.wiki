@@ -36,5 +36,5 @@ Once all the fields are filled (at least the mandatory ones), the **_Data check_
    <a href="Settings" align="right">Next</a>
 </p>
 <p align="right">
-   <a href="Preferences">Previous</a>
+   <a href="First-Configuration">Previous</a>
 </p>
