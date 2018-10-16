@@ -14,6 +14,7 @@
   * [Individual Data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/IndividualData)
   * [Genotyping Data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/GenotypingData)
   * [Aggregated Data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/AggregatedLevel)
+  * [Sample/Case Data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/CaseLevel)
 * [Submit Data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Toolbar)
 * [Latest changes](https://github.com/openefsa/TSE-data-reporting-tool/wiki/How-to-update-versions-of-the-tool-older-than-1.1.1)
 * [Help](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Help)
