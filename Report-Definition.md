@@ -11,8 +11,8 @@ Each report contains all the data related to samples taken within a certain mont
 The minimum data a report can contain are aggregated data when the results for all entries are negative. In order to avoid double reporting it is recommended to create a report when final results are available for a particular surveillance stream: BSE, scrapie or CWD. For example, if Croatia has at the end of October 2018 all results available for the samples collected in July 2018, they must be included in the July report pre-set as “2018 – July – Croatia”.
 
 <p align="right">
-   <a href="Report-Creation" align="right">Next</a>
+   <a href="Report-Management" align="right">Next</a>
 </p>
 <p align="right">
-   <a href="Report-Management">Previous</a>
+   <a href="Report-Creation">Previous</a>
 </p>
