@@ -13,11 +13,11 @@ _Please note that it is possible to check if the password was typed correctly by
 
 ![Settings](images/settings4.png)
 
-## Test Connection
+Once completed the input, the _**Data check**_ field changes to _**OK**_.
 
 ![Settings](images/settings2.png)
 
-Once completed the input, the _**Data check**_ field changes to _**OK**_. Click on the _**Test connection**_ button.
+_Please note that for being sure that the connection has been properly configured by the tool it is suggested to click on the _**Test connection**_ button._
 
 ![Settings](images/settings3.png)
 
@@ -33,8 +33,7 @@ The e-mail has an acknowledgement attached to it. Open it with your default inte
 
 ![Settings](images/testConnectionOk.png)
 
-A different message means that the test connection failed. In that case, please contact [Zoonoses Support](mailto:zoonoses_support@efsa.europa.eu?subject=Request%20to%20access%20to%20DCF%20for%20TSE%20data%20collection&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20give%20me%20access%20as%20data%20provider%20to%20the%20TSE%20data%20collection?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,)
-attaching the acknowledgement file received with the notification e-mail.
+A different message means that the test connection failed. In that case, please contact [Zoonoses Support](mailto:zoonoses_support@efsa.europa.eu?subject=Request%20to%20access%20to%20DCF%20for%20TSE%20data%20collection&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20give%20me%20access%20as%20data%20provider%20to%20the%20TSE%20data%20collection?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,) attaching the acknowledgement file received with the notification e-mail.
 
 If you do not manage to see the acknowledgment, make sure you are using the internet explorer browser. If the problem persists, then open the acknowledgment .xml file with a text editor application as [Notepad++](https://notepad-plus-plus.org/download/v7.5.4.html), and search in it (CTRL+F) the .xml node named _**opResLog**_. If the text content of this node is _**"The ‘Insert’ opType requires to provide a not empty dataset element. The system cannot perform the operation on the data collection TSE.TEST."**_ then the test connection was successfully completed.
 
@@ -42,12 +41,12 @@ If you do not manage to see the acknowledgment, make sure you are using the inte
 
 If a different message is shown, please contact [Zoonoses Support](mailto:zoonoses_support@efsa.europa.eu?subject=Request%20to%20access%20to%20DCF%20for%20TSE%20data%20collection&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20give%20me%20access%20as%20data%20provider%20to%20the%20TSE%20data%20collection?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,) attaching the acknowledgement file received with the notification e-mail.
 
-* If the inserted credentials are not correct you will get one of the following error messages. In this case please check and retry.
+If the inserted credentials are not correct you will get one of the following error messages. In this case please check and retry.
 
 ![Settings](images/settingsWrongUsername.png)
 ![Settings](images/settingsWrongPassword.png)
 
-* If you get Error 600 but you are able to correctly log into the EFSA Data Collection Framework ([DCF](https://dcf.efsa.europa.eu/dcf-war/dc)) please check the proxy configuration also for the application. 
+If you get Error 600 but you are able to correctly log into the EFSA Data Collection Framework ([DCF](https://dcf.efsa.europa.eu/dcf-war/dc)) please check the proxy configuration also for the application. 
 
 The proxy host name and port for the application can be set in the _EFSA-TSE-data-submission-tool-installer-win-64_ \ _**app**_ _\config\proxyConfig.xml_ file ( _EFSA-TSE-data-submission-tool-installer-win-32_ \ _**app**_ _\config\proxyConfig.xml_ for 32-bit versions).  For details about possible settings see [this page](ProxyConfiguration).
 
