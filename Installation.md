@@ -1,7 +1,7 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
 ## Requirements
-* **File extraction program**: Required to extract the content of the TSE software (e.g. 7zip, WinRAR etc.).
+* **File extraction program**: Required to extract the content of the TSE software (e.g. [7-Zip](http://www.7-zip.org/download.html), WinRAR etc.).
 
 * **Internet connection**: Required to allow the software to scan for updates and to connect with the database.
 
