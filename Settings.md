@@ -4,11 +4,12 @@
 Please fill in all the required information (all elements are mandatory):
 * **_Username_**
 * **_Password_**
+* **_Organization Code_**
 
 ![Settings](images/settings.png)
 
 Insert the password of your EFSA account. If you forgot your password please follow this [link](https://sciencenet.efsa.europa.eu/sumt/pages/lostPassword.jsp) to obtain a new one.
-You can check if the password is correct by keeping pressed the _**Show password**_ button.
+You can check if the password typed is correct by keeping pressed the _**Show password**_ button.
 
 ![Settings](images/settings4.png)
 
