@@ -14,5 +14,5 @@ The minimum data a report can contain are aggregated data when the results for a
    <a href="Report-Management" align="right">Next</a>
 </p>
 <p align="right">
-   <a href="Report-Creation">Previous</a>
+   <a href="First-Configuration">Previous</a>
 </p>
