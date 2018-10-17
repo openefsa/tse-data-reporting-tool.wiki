@@ -1,14 +1,13 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
 After having inserted all the required fields for the TSE preferences, as shown in the previous section ([Preferences]()), a new window will be shown in which are required the user's information.
-
-![Settings](images/settings.png)
-
 Please note that in this window all the fields are mandatory.
 
 * **_Username_** insert the username of your EFSA account
 * **_Password_**, insert the password of your EFSA account. If you forgot the password please follow this [link](https://sciencenet.efsa.europa.eu/sumt/pages/lostPassword.jsp) to obtain a new one.
 * **_Organization Code_**
+
+![Settings](images/settings.png)
 
 _Please note that it is possible to check if the password was typed correctly by keeping pressed the _**Show password**_ button as shown below._
 
