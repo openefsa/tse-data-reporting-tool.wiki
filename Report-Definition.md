@@ -1,5 +1,7 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
+![](images/4-create.svg)
+
 A report is a compilation of testing data that can be submitted to the EFSA’s Data Collection Framework using the TSE data reporting tool for a particular country, year and month. The data included in the report are related to the month in which the samples are collected/sampled even if the samples are tested and results available at a later month. In addition these data may include all TSE surveillance information, regardless the species or the type of data. For example, there are no separate reports for BSE and scrapie of Croatia in July 2018. This is one of the major differences with the previous pdf-based submission monthly reports.
  
 Each report contains all the data related to samples taken within a certain month which are:
