@@ -13,7 +13,7 @@ Each report contains all the data related to samples taken within a certain mont
 The minimum data a report can contain are aggregated data when the results for all entries are negative. In order to avoid double reporting it is recommended to create a report when final results are available for a particular surveillance stream: BSE, scrapie or CWD. For example, if Croatia has at the end of October 2018 all results available for the samples collected in July 2018, they must be included in the July report pre-set as “2018 – July – Croatia”.
 
 # Report Creation
-
+## Create a report
 A new report can be created within the tool by selecting the _**New report**_ option from the _**File**_ drop-down list situated at the top-left corner of the main page of the tool. This will open a new window, which allows selecting the needed report information, that are, the report year and month. 
 
 _Please note that the report country is automatically filled with the one selected in the tool [preferences](Preferences)._
@@ -27,7 +27,6 @@ In case a report for the same month already exists, the application will raise a
 When a new report is created, it is _**NOT**_ automatically opened.
 
 ## Open a report
-
 To open a report, select _**Open report**_ option from the _**File**_ drop-down menu.Select the report from the list (containing the reports locally stored in your computer) and then press the _**Open**_ button. 
 
 The first form shown after a report is opened is related to the [aggregated level data](AggregatedLevel).
