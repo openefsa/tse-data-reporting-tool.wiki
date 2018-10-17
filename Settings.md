@@ -13,12 +13,12 @@ You can check if the password typed is correct by keeping pressed the _**Show pa
 
 ![Settings](images/settings4.png)
 
-* **_Organisation Code_**
-
 Insert the DCF organisation code assigned to your organisation. If you do not know the DCF organisation code, write an email to [Zoonoses Support](mailto:zoonoses_support@efsa.europa.eu?subject=Request%20of%20DCF%20organisation%20code&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20let%20me%20know%20which%20is%20the%20DCF%20organisation%20code%20assigned%20to%20my%20organisation?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,).
 
-## Test the connection to DCF
+## Test Connection
+
 ![Settings](images/settings2.png)
+
 * Once completed the input, the _**Data check**_ field changes to _**OK**_.
 * Click on the _**Test connection**_ button.
 
