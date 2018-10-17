@@ -24,8 +24,6 @@ Please fill in all the required information (elements in _**bold**_ are mandator
 
 * **_Discriminatory CWD_**, select the discriminatory test more commonly used for CWD in the reporting country. If the country do not generally perform sample testing for CWD please simply pick one.
 
-## Save the preferences
-
 Once all the fields are filled (at least the mandatory ones), the **_Data check_** column change its message to **_OK_** with the green color. Continue the first configuration process by clicking the _**Save**_ button situated at the bottom of the window so to save the preferences.
 
 ![Preferences](images/preferences2.png)
