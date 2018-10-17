@@ -42,3 +42,10 @@ The tool allows to download a monthly report previously uploaded on DCF and not 
 _Please note that if a copy of the selected report is already stored in your PC, the tool will ask you a confirmation for overwriting it with the downloaded one, since the tool cannot store twice the same report._
 
 _Please note that when a report is downloaded, it is _**NOT**_ automatically opened._
+
+<p align="right">
+   <a href="?" align="right">Next</a>
+</p>
+<p align="right">
+   <a href="Report-Definition">Previous</a>
+</p>
