@@ -2,7 +2,9 @@
 
 In the figure below are shown all the main steps which should be follow from the MS in order to correctly install the TSE tool and then submit transmissible spongiform encephalopathies data from the TSE to the Data Collection Framework.
 
+<div align="center">
 ![](images/TSEDiagram.png)
+</div>
 
 ## TSE Installation Process
 Follow the instructions explained in the [Installation](Installation) section for further information.
