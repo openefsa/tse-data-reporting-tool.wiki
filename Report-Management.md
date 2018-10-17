@@ -1,11 +1,15 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
 ## Create a report
-A new report can be created within the tool by selecting the _**New report**_ option from the _**File**_ drop-down list situated at the top-left corner of the main page of the tool. This will open a new window, which allows selecting the needed report information, that are, the report year and month. 
+A new report can be created within the tool by selecting the _**New report**_ option from the _**File**_ drop-down list situated at the top-left corner of the main page of the tool. This will open a new window, which allows selecting the needed report information, that are: the report year, the report month and the country. 
 
 _Please note that the report country is automatically filled with the one selected in the tool [preferences](Preferences)._
 
-Once the report information are filled in, the _**Create**_ button of the window will be enabled. Press this button to create the new report locally.
+Once the report information are filled in, the _**Create**_ button of the window will be enabled as shown in the figure below. 
+
+![](images/name.png)
+
+Press this button to create the new report locally.
 
 _Please note that the tool will now automatically check if the report already exists in DCF, therefore an internet connection is required to perform this step._
 
