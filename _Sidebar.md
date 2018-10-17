@@ -12,14 +12,10 @@
   * [Report Management](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Report-Management)
 * [Data Preparation](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)
   * [Level 1](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Level-1)
-* [Main Functions](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Main-Functions)
-  * [TSE Report](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Report)
-  * [Individual Data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/IndividualData)
-  * [Genotyping Data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/GenotypingData)
-  * [Aggregated Data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/AggregatedLevel)
-  * [Sample/Case Data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/CaseLevel)
-  * [Analytical Result](https://github.com/openefsa/TSE-data-reporting-tool/wiki/AnalyticalResult)
-* [Submit Data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Toolbar)
+* Report Editing
+* Report Submission
+* DWH and Validation
+* Data Amendment
 * [Latest changes](https://github.com/openefsa/TSE-data-reporting-tool/wiki/How-to-update-versions-of-the-tool-older-than-1.1.1)
 * [Help](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Help)
   * [Password Recovery](https://github.com/openefsa/TSE-data-reporting-tool/wiki/PasswordRecovery)
