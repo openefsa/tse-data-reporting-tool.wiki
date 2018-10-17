@@ -5,7 +5,7 @@
 
 * **Internet connection**: Required to allow the software to scan for updates and to connect with the database.
 
-![](images/2-install.svg)
+![](images/2-install.png)
 
 The process of installing the EFSA's TSE software has been further simplified with the latest updated version. 
 * Follow this installation process if you are an **external EFSA's user** (https://github.com/openefsa/TSE-data-reporting-tool/wiki/External-EFSA's-users)
