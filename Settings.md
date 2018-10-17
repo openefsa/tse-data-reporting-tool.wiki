@@ -19,16 +19,15 @@ Insert the DCF organisation code assigned to your organisation. If you do not kn
 
 ![Settings](images/settings2.png)
 
-* Once completed the input, the _**Data check**_ field changes to _**OK**_.
-* Click on the _**Test connection**_ button.
+Once completed the input, the _**Data check**_ field changes to _**OK**_. Click on the _**Test connection**_ button.
 
 ![Settings](images/settings3.png)
 
-* If the inserted credentials are correct you will get the following message:
+If the inserted credentials are correct you will get the following message:
 
 ![Settings](images/settingsOk.png)
 
-* After few minutes, you will receive a notification in your inbox like the one below.
+After few minutes, you will receive a notification in your inbox like the one below:
 
 ![Settings](images/settingsOk2.png)
 
@@ -43,7 +42,7 @@ If you do not manage to see the acknowledgment, make sure you are using the inte
 
 ![Ack xml](images/ack.png)
 
- If a different message is shown, please contact [Zoonoses Support](mailto:zoonoses_support@efsa.europa.eu?subject=Request%20to%20access%20to%20DCF%20for%20TSE%20data%20collection&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20give%20me%20access%20as%20data%20provider%20to%20the%20TSE%20data%20collection?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,) attaching the acknowledgement file received with the notification e-mail.
+If a different message is shown, please contact [Zoonoses Support](mailto:zoonoses_support@efsa.europa.eu?subject=Request%20to%20access%20to%20DCF%20for%20TSE%20data%20collection&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20give%20me%20access%20as%20data%20provider%20to%20the%20TSE%20data%20collection?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,) attaching the acknowledgement file received with the notification e-mail.
 
 * If the inserted credentials are not correct you will get one of the following error messages. In this case please check and retry.
 
