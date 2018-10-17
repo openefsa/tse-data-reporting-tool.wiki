@@ -38,7 +38,7 @@ In particular, this reflects the logic explained in the previous sections. For e
 Once the configuration is completed, press first _**Test connection**_ to check if the application is able to connect or not and then _**Save**_ to save the configuration.
 
 <p align="right">
-   <a href="Report-Creation" align="right">Next</a>
+   <a href="Report-Definition" align="right">Next</a>
 </p>
 <p align="right">
    <a href="Settings">Previous</a>
