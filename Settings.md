@@ -1,15 +1,11 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-# User settings form
-
-## Fill in the form
-![Settings](images/settings.png)
-
+## User settings
 Please fill in all the required information (all elements are mandatory):
 * **_Username_**
-
-Insert the username of your EFSA account.
 * **_Password_**
+
+![Settings](images/settings.png)
 
 Insert the password of your EFSA account. If you forgot your password please follow this [link](https://sciencenet.efsa.europa.eu/sumt/pages/lostPassword.jsp) to obtain a new one.
 You can check if the password is correct by keeping pressed the _**Show password**_ button.
