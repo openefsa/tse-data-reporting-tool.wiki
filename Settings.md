@@ -4,16 +4,14 @@ After having inserted all the required fields for the TSE preferences, as shown 
 Please note that in this window all the fields are mandatory.
 
 * **_Username_** insert the username of your EFSA account
-* **_Password_**, insert the password of your EFSA account. If you forgot the password please follow this [link](https://sciencenet.efsa.europa.eu/sumt/pages/lostPassword.jsp) to obtain a new one.
-* **_Organization Code_**
+* **_Password_**, insert the password of your EFSA account. If you forgot the password please follow this [link](https://sciencenet.efsa.europa.eu/sumt/pages/lostPassword.jsp) to obtain a new one
+* **_Organization Code_**, insert the DCF organisation code assigned to your organisation. If you do not know the DCF organisation code, write an email to [Zoonoses Support](mailto:zoonoses_support@efsa.europa.eu?subject=Request%20of%20DCF%20organisation%20code&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20let%20me%20know%20which%20is%20the%20DCF%20organisation%20code%20assigned%20to%20my%20organisation?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,).
 
 ![Settings](images/settings.png)
 
 _Please note that it is possible to check if the password was typed correctly by keeping pressed the _**Show password**_ button as shown below._
 
 ![Settings](images/settings4.png)
-
-Insert the DCF organisation code assigned to your organisation. If you do not know the DCF organisation code, write an email to [Zoonoses Support](mailto:zoonoses_support@efsa.europa.eu?subject=Request%20of%20DCF%20organisation%20code&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20let%20me%20know%20which%20is%20the%20DCF%20organisation%20code%20assigned%20to%20my%20organisation?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,).
 
 ## Test Connection
 
