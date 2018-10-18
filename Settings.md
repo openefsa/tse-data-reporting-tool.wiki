@@ -46,7 +46,7 @@ If the inserted credentials are not correct you will get one of the following er
 ![Settings](images/settingsWrongUsername.png)
 ![Settings](images/settingsWrongPassword.png)
 
-If you get Error 600 but you are able to correctly log into the EFSA Data Collection Framework ([DCF](https://dcf.efsa.europa.eu/dcf-war/dc)) please check the proxy configuration also for the application. 
+If you get the "Error 600" but you are able to correctly log into the EFSA Data Collection Framework ([DCF](https://dcf.efsa.europa.eu/dcf-war/dc)) please check the proxy configuration also for the application. 
 
 The proxy host name and port for the application can be set in the _EFSA-TSE-data-submission-tool-installer-win-64_ \ _**app**_ _\config\proxyConfig.xml_ file ( _EFSA-TSE-data-submission-tool-installer-win-32_ \ _**app**_ _\config\proxyConfig.xml_ for 32-bit versions).  For details about possible settings see [this page](ProxyConfiguration).
 
