@@ -11,9 +11,9 @@
 * [Report Definition](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Report-Definition)
   * [Report Management](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Report-Management)
 * [Data Preparation](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)
-  * [Aggregated/Tested Data (Level 1)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Level-1)
+  * [Aggregated Data (Level 1)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Level-1)
   * Case Data (Level 2)
-  * Analytical and genotype methods (Level 3)
+  * Analytical methods (Level 3)
 * Report Editing
 * Report Submission
 * DWH and Validation
