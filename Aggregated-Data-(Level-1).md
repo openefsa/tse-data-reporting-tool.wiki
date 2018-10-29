@@ -21,10 +21,10 @@ Then click on **+ New row** button; this will generate new entry row with some o
 Here are listed the information to be collected for each group of disease selected into the the **Aggregated Data (Level 1)**:
 
 ## BSE (cattle)
-In order to complete level 1 for BSE, countries need to aggregate (by querying their respective databases) the following parameters (text in bold refers to mandatory fields):  
-
-* **Type**, pre-populated with ‘monitoring of BSE’
-* **Species**, automatically filled with ‘Cattle (Bos Taurus Bojanus)’; please note that this field is editable and can be changed if a selection of a different species is needed with the following:
+In order to complete level 1 for BSE, countries need to aggregate (by querying their respective databases) the following parameters (text in bold refers to mandatory fields):
+* **Data check**, in this field are printed different warning messages which guide the user during the record data insertion 
+* **Type**, this field is not editable and it is pre-populated with ‘monitoring of BSE’
+* **Species**, automatically filled with ‘Cattle (Bos Taurus Bojanus)’. Please note that this field is editable and can be changed if a selection of a different species is needed with the following:
   * African buffalo (Syncerus caffer Sparrman)
   * American buffalo (Bison bison L.)
   * Buffalo (Bubalus spp. C.H. Smith)
@@ -34,7 +34,7 @@ In order to complete level 1 for BSE, countries need to aggregate (by querying t
   * Hybrids of genera Bison, Bos, Poëphagus 
   * Water buffalo (Bubalus bubalis)
 
-* **Farmed/Wild**, pre-populated with ‘Farmed’
+* **Farmed/Wild**, field not editable and pre-populated with ‘Farmed’
 * _Age_, here it is possible to select the age in months from the following list:
   * <24 months
   * 24-35 months
@@ -59,6 +59,9 @@ In order to complete level 1 for BSE, countries need to aggregate (by querying t
   * SUS: clinical suspect animals
 
 * **Sex**, pre-populated with ‘mixed females and males’
+* **First test type**,
+* **First test**,
+* **Herd status**, this field is pre-filled with the "Non infected" option and it is not editable
 * _PSUId_, pre-populated with ‘Not applicable’. The field is not editable
 * _Negative_, it refers to the final status of the sample/s
 * _Positive_, it refers to the final status of the sample/s. Please note that if the entered number is not zero, the data check field will show the option ‘Check positive case number’
@@ -66,26 +69,6 @@ In order to complete level 1 for BSE, countries need to aggregate (by querying t
 * _Tested_, automatically updated with the sum of the values entered in the fields ‘Negative’, ‘Positive’ and ‘Inconclusive’
 * _Unsuitable_, The value of this is not included in the total calculated in the field ‘Tested’ because it is assumed these samples have not been tested
 * **ProgID**, this field is automatically generated and identifies univocally the context.
-
-* Number of negative tested animals
-* number of positive tested animals
-* number of inconclusive tested animals 
-* number of samples not suitable for testing
-
-The sum of the aggregated parameters is the total number of tested animals; then the query needs to be ’group by’ every tested animal: 
-* Country
-* sampling year
-* sampling month
-* species
-* age class
-* target group 
-* analytical method.
-
-As an example, the outcome of the query will look like the one bellow.
-
-_Please note that a summary of raw data which looks one the one below would facilitate the data entry at level 1 for BSE._
-
-![](images/level1_BSE.png)
 
 ## Scrapie (sheep and goats)
 In order to complete level 1 for Scrapie, countries need to aggregate (by querying their respective databases) the following parameters for sheep and goats:  
