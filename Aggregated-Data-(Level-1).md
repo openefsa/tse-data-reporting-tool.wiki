@@ -1,3 +1,5 @@
+![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
+
 Here are listed the information to be collected for each group of disease for the **Aggregated Data (Level 1)**:
 
 ## BSE (cattle)
