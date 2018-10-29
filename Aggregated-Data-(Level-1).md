@@ -20,28 +20,7 @@ Then click on **+ New row** button; this will generate new entry row with some o
 
 Here are listed the information to be collected for each group of disease selected into the the **Aggregated Data (Level 1)**:
 * [BSE (Cattle)](BSE-(Cattle))
-## Scrapie (sheep and goats)
-In order to complete level 1 for Scrapie, countries need to aggregate (by querying their respective databases) the following parameters for sheep and goats:  
-* Number of negative tested animals
-* number of positive tested animals
-* number of inconclusive tested animals
-* number of samples not suitable for testing.
-
-The sum of the aggregated parameters is the total number of tested animals; then the query needs to ’group by’ every tested animal according the following variables: 
-* Country
-* sampling year
-* sampling month
-* species (sheep or goat)
-* age class
-* flock status
-* target group
-* analytical method. 
-
-As an example, the outcome of the query will look like the one bellow.
-
-_Please note that a summary of raw data which looks one the one below would facilitate the data entry at level 1 for Scrapie._
-
-![](images/level1_Scarpie.png)
+* [SCRAPIE(sheep and goats)](Scrapie)
 
 ## CWD (cervids)
 In order to complete level 1 for CWD, countries need to aggregate (by querying their respective databases) the following parameters for sheep and goats:  
