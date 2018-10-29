@@ -17,6 +17,11 @@ _Please note that if there are positive cases in more than one entry then it is 
 In case of creating a sample for the CWD (cervids) then two rows are created automatically for each positive or inconclusive sample, based on the assumption that both obex and medial retropharyngeal lymph nodes have been tested. In random genotyping, instead, a new entry is automatically generated when creating a new sample. In this case it is needed to add a new row by clicking on the **"Add sample"** option for each genotype result.
 
 _Please note that it is possible to check the information related to the record selected into the Aggregated Data (Level 1) on the top-left corner of the window, as shown in the figure below:_
- 
+
+
+<p align="center">
+    <img src="images/ContextInfo.png" alt="Image"/>
+</p>
+
 
 The **Data check** column in this stage shows the _"Missing mandatory fields"_ message in red, please fill all the required fields in order to continue with the data submission.
