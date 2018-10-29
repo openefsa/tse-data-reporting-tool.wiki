@@ -3,7 +3,7 @@
 Once you create a new report or open and existing one (as shown in the previous chapter), the first form that appears on the screen is always the ‘TSEs monitoring data (Aggregated Data Level)’. In order to be able to edit a report, please ensure it is in **Draft** status as shown in the figure below:
 
 <p align="center">
-    <img src="images/AggregatedLevel.png" alt="Image"/>
+    <img src="images/AggregatedLevel.png" alt="Image" width="800"/>
 </p>
 
 _Please check the [Toolbar]() section if you want to change the status of the specific currently opened report._
