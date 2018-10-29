@@ -8,7 +8,7 @@ Once you create a new report or open and existing one (as shown in the previous 
 </p>
 
 
-_Please check the [Toolbar]() section if you want to change the status of the specific currently opened report._
+_Please check the [Toolbar](Toolbar) section if you want to change the status of the specific currently opened report._
 
 In order to create a new record into the Aggregated Data level, select from the drop down menu situated aside the **Add data related to** label one of the five group of disease:
 
