@@ -10,12 +10,13 @@ If the ‘Positive’ and ‘Inconclusive’ fields are not zero, the **Data che
 </p>
 
 
-After pressing the **"Ok"** button the tool will immediately create a new window named "Samples". In the Samples form the TSE tool auto-generates row for each positive, inconclusive and random genotype sample. In case of creating a sample for the CWD (cervids) then two rows are created automatically.
-If there are positive cases in more than one entry, you need to right click in each of them to enter case data. One form ‘Samples’ will be created for each entry in which positive or inconclusive results are reported.
-•	In monitoring of CWD, two rows will be created for each positive or inconclusive sample, based on the assumption that both obex and medial retropharyngeal lymph nodes have been tested. There is the possibility to delete and add rows.
-•	In random genotyping, a new entry is automatically created. You will need to add a new row by clicking on ‘Add sample’ for each genotype result.
-•	On the top of the form, the tool shows the data entered for the fields of the context entered in the report so far (remember that the country is already fixed in the Preferences)
+After pressing the **"Ok"** button the tool will immediately create a new window named "Samples". In the Samples form the TSE tool auto-generates row for each positive, inconclusive and random genotype sample.
 
+_Please note that if there are positive cases in more than one entry then it is needed to enter case data each of them. One "Samples" form will be generated for each entry in which positive or inconclusive results are reported. _
+
+In case of creating a sample for the CWD (cervids) then two rows are created automatically for each positive or inconclusive sample, based on the assumption that both obex and medial retropharyngeal lymph nodes have been tested. In random genotyping, instead, a new entry is automatically generated when creating a new sample. In this case it is needed to add a new row by clicking on the **"Add sample"** option for each genotype result.
+
+_Please note that it is possible to check the information related to the record selected into the Aggregated Data (Level 1) on the top-left corner of the window, as shown in the figure below:_
  
 
-•	The Data check field will appear at this stage as ‘Missing mandatory fields’ in red. The number of the fields in the form “Samples” is different for each surveillance type and so is the number of pre-populated fields.
+The **Data check** column in this stage shows the _"Missing mandatory fields"_ message in red, please fill all the required fields in order to continue with the data submission.
