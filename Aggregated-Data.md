@@ -3,8 +3,9 @@
 Once you create a new report or open and existing one (as shown in the previous chapter), the first form that appears on the screen is always the ‘TSEs monitoring data (Aggregated Data Level)’. In order to be able to edit a report, please ensure it is in **Draft** status as shown in the figure below:
 
 <p align="center">
-    <img src="images/AggregatedLevel.png" alt="Image" width="800" height="600"/>
+    <img src="images/AggregatedLevel.png" alt="Image"/>
 </p>
+
 _Please check the [Toolbar]() section if you want to change the status of the specific currently opened report._
 
 In order to create a new record into the Aggregated Data level, select from the drop down menu situated aside the **Add data related to** label one of the five group of disease:
