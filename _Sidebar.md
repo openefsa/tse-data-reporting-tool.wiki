@@ -13,8 +13,8 @@
 * [Data Preparation](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)
   * [Aggregated Data<br/>(Level 1)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Aggregated-Data)
     * [BSE](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-(Level-1))
-    * [Scrapie]()
-    * [CWD]()
+    * [Scrapie](https://github.com/openefsa/TSE-data-reporting-tool/wiki/SCRAPIE-(Level-1))
+    * [CWD](https://github.com/openefsa/TSE-data-reporting-tool/wiki/CWD-(Level-1))
   * Individual Level Data<br/>(Level 2)
   * Analytical Tests<br/>(Level 3)
 * Report Editing
