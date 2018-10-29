@@ -17,8 +17,8 @@
     * [CWD](https://github.com/openefsa/TSE-data-reporting-tool/wiki/CWD-(Level-1))
     * [Random Genotyping](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Random-Genotyping-(Level-1))
     * [BSE (Other species)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Monitoring-of-BSE-(Level-1))
-  * Individual Level Data<br/>(Level 2)
-  * Analytical Tests<br/>(Level 3)
+  * [Individual Level Data<br/>(Level 2)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Individual-Level-Data)
+  * [Analytical Tests<br/>(Level 3)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Analytical-Tests)
 * Report Editing
 * Report Submission
 * DWH and Validation
