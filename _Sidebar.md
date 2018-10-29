@@ -12,7 +12,7 @@
   * [Report Management](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Report-Management)
 * [Data Preparation](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)
   * [Aggregated Data<br/>(Level 1)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Aggregated-Data-(Level-1))
-    * [BSE](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-(Cattle))
+    * [BSE](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-(Level-1))
     * [Scrapie]()
     * [CWD]()
   * Individual Level Data<br/>(Level 2)
