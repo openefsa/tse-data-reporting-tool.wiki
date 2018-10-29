@@ -7,7 +7,9 @@ _Please note that the report country is automatically filled with the one select
 
 Once the report information are filled in, the _**Create**_ button of the window will be enabled as shown in the figure below. 
 
-![](images/create_report.png)
+<p align="center">
+    <img src="images/create_report.svg" alt="Image"/>
+</p>
 
 Press this button to create the new report locally.
 
@@ -20,7 +22,11 @@ When a new report is created, it is _**NOT**_ automatically opened.
 ## Open a report
 To open a report, select _**Open report**_ option from the _**File**_ drop-down menu.Select the report from the list (containing the reports locally stored in your computer) and then press the _**Open**_ button. 
 
-![](images/open_report.png)
+
+<p align="center">
+    <img src="images/open_report.svg" alt="Image"/>
+</p>
+
 
 The first form shown after a report is opened is related to the [aggregated level data](AggregatedLevel).
 The buttons in the main [toolbar](Toolbar) are enabled or not based on the report status.
