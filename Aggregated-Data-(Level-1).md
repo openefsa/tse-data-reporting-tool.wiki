@@ -67,3 +67,7 @@ As an example, the outcome of the query will look like the one bellow.
 _Please note that a summary of raw data which looks one the one below would facilitate the data entry at level 1 for CWD._
 
 ![](images/level1_CWD.png)
+
+<p align="right">
+   <a href="Data-Preparation">Previous</a>
+</p>
