@@ -8,7 +8,7 @@ _Please note that the report country is automatically filled with the one select
 Once the report information are filled in, the _**Create**_ button of the window will be enabled as shown in the figure below. 
 
 <p align="center">
-    <img src="images/create_report.svg" alt="Image"/>
+    <img src="images/create_report.png" alt="Image"/>
 </p>
 
 Press this button to create the new report locally.
@@ -24,7 +24,7 @@ To open a report, select _**Open report**_ option from the _**File**_ drop-down 
 
 
 <p align="center">
-    <img src="images/open_report.svg" alt="Image"/>
+    <img src="images/open_report.png" alt="Image"/>
 </p>
 
 
