@@ -21,32 +21,9 @@ Then click on **+ New row** button; this will generate new entry row with some o
 Here are listed the information to be collected for each group of disease selected into the the **Aggregated Data (Level 1)**:
 * [BSE (Cattle)](BSE-(Level-1))
 * [SCRAPIE (sheep and goats)](Scrapie-(Level-1))
-* [CWD (cervis)](CWD-(Level-1))
+* [CWD (cervids)](CWD-(Level-1))
+* [Random Genotyping](Random-Genotyping-(Level-1))
 
-## CWD (cervids)
-In order to complete level 1 for CWD, countries need to aggregate (by querying their respective databases) the following parameters for sheep and goats:  
-* Number of negative tested animals
-* number of positive tested animals
-* number of tested animals as inconclusive
-* number of samples that could not be tested during screening (quality insufficient). 
-
-The sum of the aggregated parameters is the total number of tested animals; then the query needs to ’group by’ every tested animal according the following variables: 
-* Country
-* sampling year
-* sampling month
-* species (sheep or goat)
-* age class
-* husbandry system (semi-domesticated, wild, farmed)
-* primary sampling Unit (PSUId)
-* sex
-* target group 
-* analytical method.
-
-As an example, the outcome of the query will look like the one bellow.
-
-_Please note that a summary of raw data which looks one the one below would facilitate the data entry at level 1 for CWD._
-
-![](images/level1_CWD.png)
 
 <p align="right">
    <a href="Data-Preparation">Previous</a>
