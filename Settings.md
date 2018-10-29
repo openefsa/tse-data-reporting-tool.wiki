@@ -74,7 +74,7 @@ If a different message is shown, please contact [Zoonoses Support](mailto:zoonos
 If the inserted credentials are not correct you will get one of the following error messages. In this case please check and retry.
 
 <p align="center">
-    <img src="images/settingsWrongUsername.png" alt="Image" width="150"/>
+    <img src="images/settingsWrongUsername.png" alt="Image" width="250"/>
     <img src="images/settingsWrongPassword.png" alt="Image"/>
 </p>
 
