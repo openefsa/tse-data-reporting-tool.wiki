@@ -19,3 +19,10 @@ When creating a new entry for the "Random Genotyping" group of disease, the "Dat
 * _Tested_, this field is pre-populated with "Not applicable"
 * _Unsuitable_, this field is pre-populated with "Not applicable"
 * **ProgID**, this field is automatically generated and identifies univocally the context.
+
+Please note that if there is an entry for "random genotyping" already present in the form then the tool will not be able to create a new entry. If you try, the following message will appear:
+
+
+
+_That is not the case for the other three types, for which you will need to create a new entry for each different combination of fields of the context._
+
