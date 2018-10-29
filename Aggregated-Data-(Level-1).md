@@ -59,12 +59,12 @@ In order to complete level 1 for BSE, countries need to aggregate (by querying t
   * SUS: clinical suspect animals
 
 * **Sex**, pre-populated with ‘mixed females and males’
-* **First test type**,
-* **First test**,
-* **Herd status**, this field is pre-filled with the "Non infected" option and it is not editable
-* _PSUId_, pre-populated with ‘Not applicable’. The field is not editable
+* _First test type_,
+* _First test_,
+* _Herd status_, this field is pre-filled with the "Non infected" option and it is not editable
+* _PSUId_, this field is not editable and it is pre-populated with the "Not applicable" option
 * _Negative_, it refers to the final status of the sample/s
-* _Positive_, it refers to the final status of the sample/s. Please note that if the entered number is not zero, the data check field will show the option ‘Check positive case number’
+* _Positive_, it refers to the final status of the sample/s. Please note that if the entered number is not zero, the data check field will show the option "Check positive case number"
 * _Inconclusive_: this field refers to the final status of the sample/s. Please note that if the entered number is not zero, the data check field will show the option ‘Check inconclusive case number’
 * _Tested_, automatically updated with the sum of the values entered in the fields ‘Negative’, ‘Positive’ and ‘Inconclusive’
 * _Unsuitable_, The value of this is not included in the total calculated in the field ‘Tested’ because it is assumed these samples have not been tested
