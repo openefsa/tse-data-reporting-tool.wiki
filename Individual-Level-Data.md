@@ -24,4 +24,5 @@ _Please note that it is possible to check the information related to the record 
 </p>
 
 
-The **Data check** column in this stage shows the _"Missing mandatory fields"_ message in red, please fill all the required fields in order to continue with the data submission.
+The **Data check** column in this stage shows the _"Missing mandatory fields"_ message in red, please fill all the required fields for each group of disease as explained in the following sections:
+
