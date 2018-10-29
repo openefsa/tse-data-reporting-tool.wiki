@@ -19,8 +19,8 @@ In order to create a new record into the Aggregated Data level, select from the 
 Then click on **+ New row** button; this will generate new entry row with some of the fields pre-populated as follows (including the field ‘Type’ which replicates the choice of the point above). 
 
 Here are listed the information to be collected for each group of disease selected into the the **Aggregated Data (Level 1)**:
-* [BSE (Cattle)](BSE-(Cattle))
-* [SCRAPIE (sheep and goats)](Scrapie)
+* [BSE (Cattle)](BSE-(Level-1))
+* [SCRAPIE (sheep and goats)](Scrapie-(Level-1))
 
 ## CWD (cervids)
 In order to complete level 1 for CWD, countries need to aggregate (by querying their respective databases) the following parameters for sheep and goats:  
