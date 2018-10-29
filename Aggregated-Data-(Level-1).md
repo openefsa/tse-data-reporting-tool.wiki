@@ -1,8 +1,6 @@
+Here are listed the information to be collected for each group of disease for the **Aggregated Data (Level 1)**:
 
-## Data Preparation for Level 1
-Here are listed the information to be collected for each group of disease in the **level 1**:
-
-### BSE (cattle) data
+## BSE (cattle)
 In order to complete level 1 for BSE, countries need to aggregate (by querying their respective databases) the following parameters:  
 * Number of negative tested animals
 * number of positive tested animals
@@ -24,7 +22,7 @@ _Please note that a summary of raw data which looks one the one below would faci
 
 ![](images/level1_BSE.png)
 
-### Scrapie (sheep and goats) data
+## Scrapie (sheep and goats)
 In order to complete level 1 for Scrapie, countries need to aggregate (by querying their respective databases) the following parameters for sheep and goats:  
 * Number of negative tested animals
 * number of positive tested animals
@@ -47,7 +45,7 @@ _Please note that a summary of raw data which looks one the one below would faci
 
 ![](images/level1_Scarpie.png)
 
-### CWD (cervids) data
+## CWD (cervids)
 In order to complete level 1 for CWD, countries need to aggregate (by querying their respective databases) the following parameters for sheep and goats:  
 * Number of negative tested animals
 * number of positive tested animals
