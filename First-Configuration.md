@@ -1,6 +1,10 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-![](images/3-config.svg)
+
+<p align="center">
+    <img src="images/3-config.svg" alt="Image"/>
+</p>
+
 
 When the TSE software has been correctly installed, it is essential to set up, at first run, the [preferences](Preferences) and [settings](Settings) forms.
 
