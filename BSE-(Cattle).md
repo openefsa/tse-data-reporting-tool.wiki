@@ -29,6 +29,7 @@ In order to complete level 1 for BSE, countries need to aggregate (by querying t
   * 132-143 months
   * 144-155 months
   * \>=156 months
+  * Unknown
 
 * _Target_, the surveillance stream for each of the sample. The available options are:
   * HS:  healthy slaughtered at abattoir and home killed for human consumption
