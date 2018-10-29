@@ -6,7 +6,7 @@ If the ‘Positive’ and ‘Inconclusive’ fields are not zero, the **Data che
 
 
 <p align="center">
-    <img src="images/AutoInitCases.png" alt="Image" height="500"/>
+    <img src="images/AutoInitCases.png" alt="Image"/>
 </p>
 
 
