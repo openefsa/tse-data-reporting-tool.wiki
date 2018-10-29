@@ -4,7 +4,7 @@ Once you create a new report or open and existing one (as shown in the previous 
 
 ![](images/AggregatedLevel.png)
 
-Please check the [Toolbar]() section if you want to change the status of the specific currently opened report.
+_Please check the [Toolbar]() section if you want to change the status of the specific currently opened report._
 
 In order to create a new record into the Aggregated Data level, select from the drop down menu “Add data related to” one of the five group of disease:
 * monitoring of BSE
