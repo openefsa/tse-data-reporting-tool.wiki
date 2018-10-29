@@ -3,7 +3,6 @@
 Once you create a new report or open and existing one (as shown in the previous chapter), the first form that appears on the screen is always the ‘TSEs monitoring data (Aggregated Data Level)’. In order to be able to edit a report, please ensure it is in **Draft** status as shown in the figure below:
 
 
-
 <p align="center">
     <img src="images/AggregatedLevel.png" alt="Image" height="500"/>
 </p>
@@ -19,9 +18,11 @@ In order to create a new record into the Aggregated Data level, select from the 
 * random genotyping result data
 * monitoring of BSE (other species) 
 
+
 <p align="center">
     <img src="images/AggregatedLevel2.png" alt="Image" height="150"/>
 </p>
+
 
 Then click on **+ New row** button; this will generate new entry row with some of the fields pre-populated as follows (including the field ‘Type’ which replicates the choice of the point above). 
 
