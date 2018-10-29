@@ -31,7 +31,7 @@ Here are listed the information to be collected for each group of disease select
 * [SCRAPIE (sheep and goats)](Scrapie-(Level-1))
 * [CWD (cervids)](CWD-(Level-1))
 * [Random Genotyping](Random-Genotyping-(Level-1))
-* [Monitoring of BSE (other species)](Monitoring-of-BSE-(Level-1))
+* [Monitoring of BSE (other species)](BSE-Other-Species-(Level-1))
 
 
 <p align="right">
