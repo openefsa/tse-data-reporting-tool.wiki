@@ -1,6 +1,10 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-![](images/2-install.svg)
+
+<p align="center">
+    <img src="images/2-install.svg" alt="Image"/>
+</p>
+
 
 ## Requirements
 * **File extraction program**: Required to extract the content of the TSE software (e.g. [7-Zip](http://www.7-zip.org/download.html), WinRAR etc.).
