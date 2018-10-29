@@ -10,7 +10,7 @@ Once you create a new report or open and existing one (as shown in the previous 
 
 _Please check the [Toolbar](Toolbar) section if you want to change the status of the specific currently opened report._
 
-In order to create a new record into the Aggregated Data level, select from the drop down menu situated aside the **Add data related to** label one of the five group of disease:
+In order to create a new record into the Aggregated Data level, select from the drop down menu, situated just aside the label **"Add data related to"** one of the five group of disease:
 
 * monitoring of BSE
 * monitoring of SCRAPIE;
@@ -26,7 +26,7 @@ In order to create a new record into the Aggregated Data level, select from the 
 
 Then click on **+ New row** button; this will generate new entry row with some of the fields pre-populated as follows (including the field ‘Type’ which replicates the choice of the point above). 
 
-Here are listed the information to be collected for each group of disease selected into the the **Aggregated Data (Level 1)**:
+Here are listed the information to be collected for each record under the group of disease selected into the the **Aggregated Data (Level 1)**:
 * [BSE (Cattle)](BSE-(Level-1))
 * [SCRAPIE (sheep and goats)](Scrapie-(Level-1))
 * [CWD (cervids)](CWD-(Level-1))
