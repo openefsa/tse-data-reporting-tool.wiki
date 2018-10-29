@@ -12,8 +12,8 @@
   * [Report Management](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Report-Management)
 * [Data Preparation](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)
   * [Aggregated Data<br/>(Level 1)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Aggregated-Data-(Level-1))
-    * [BSE (Cattle)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-(Cattle))
-    * [Scrapie (sheep and goats)]()
+    * [BSE](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-(Cattle))
+    * [Scrapie]()
   * Individual Level Data<br/>(Level 2)
   * Analytical Tests<br/>(Level 3)
 * Report Editing
