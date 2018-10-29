@@ -23,7 +23,7 @@ When creating a new entry for the "Random Genotyping" group of disease, the "Dat
 Please note that if there is an entry for "random genotyping" already present in the form then the tool will not be able to create a new entry. If you try, the following message will appear:
 
 <p align="center">
-    <img src="images/randGeno.png" alt="Image" width="800" height="600" />
+    <img src="images/randGeno.png" alt="Image"/>
 </p>
 
 _That is not the case for the other three types, for which you will need to create a new entry for each different combination of fields of the context._
