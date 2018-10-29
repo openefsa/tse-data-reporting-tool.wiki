@@ -50,7 +50,7 @@ _Please note that if a copy of the selected report is already stored in your PC,
 _Please note that when a report is downloaded, it is _**NOT**_ automatically opened._
 
 <p align="right">
-   <a href="?" align="right">Next</a>
+   <a href="Data-Preparation" align="right">Next</a>
 </p>
 <p align="right">
    <a href="Report-Definition">Previous</a>
