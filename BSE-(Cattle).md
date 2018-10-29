@@ -39,8 +39,8 @@ In order to complete level 1 for BSE, countries need to aggregate (by querying t
   * SUS: clinical suspect animals
 
 * **Sex**, pre-populated with ‘mixed females and males’
-* _First test type_,
-* _First test_,
+* _First test type_, automatically filled with the test type selected during the set up of [Preferences](Preferences)
+* _First test_, automatically filled with the test type selected during the set up of [Preferences](Preferences)
 * _Herd status_, this field is pre-filled with the "Non infected" option and it is not editable
 * _PSUId_, this field is not editable and it is pre-populated with the "Not applicable" option
 * _Negative_, it refers to the final status of the sample/s
