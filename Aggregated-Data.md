@@ -16,7 +16,9 @@ In order to create a new record into the Aggregated Data level, select from the 
 * random genotyping result data
 * monitoring of BSE (other species) 
 
-![](images/AggregatedLevel2.png)
+<p align="center">
+    <img src="images/AggregatedLevel2.png" alt="Image" height="300"/>
+</p>
 
 Then click on **+ New row** button; this will generate new entry row with some of the fields pre-populated as follows (including the field ‘Type’ which replicates the choice of the point above). 
 
