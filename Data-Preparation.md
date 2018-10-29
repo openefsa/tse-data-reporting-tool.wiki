@@ -1,7 +1,7 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
 <p align="center">
-    <img src="images/5-preparation.svg" alt="Image" width="800" height="600" />
+    <img src="images/5-preparation.svg" alt="Image"/>
 </p>
 
 ![](images/5-preparation.svg)
