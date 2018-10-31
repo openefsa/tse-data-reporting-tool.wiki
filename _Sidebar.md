@@ -26,7 +26,7 @@
     * [Scrapie](https://github.com/openefsa/TSE-data-reporting-tool/wiki/SCRAPIE-(Level-2))
     * [CWD](https://github.com/openefsa/TSE-data-reporting-tool/wiki/CWD-(Level-2))
     * [Random Genotyping](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Random-Genotyping-(Level-2))
-    * [BSE (Other species)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Monitoring-of-BSE-(Level-2))
+    * [BSE (Other species)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-Other-Species-(Level-2))
   * [Analytical Tests<br/>(Level 3)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/AnalyticalResult)
 * [Report Submission](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Report-Submission)
 * [DWH and Validation](https://github.com/openefsa/TSE-data-reporting-tool/wiki/DWH-and-Validation)
