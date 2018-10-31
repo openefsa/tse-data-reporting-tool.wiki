@@ -3,8 +3,7 @@
 # Frequently asked questions
 
 ### I'm not able to create a report into the TSE data submission tool, why?
-
-Make sure to have filled correctly all the required information as shown in the Preferences and Settings sections.
+Make sure to have filled correctly all the required information as shown in the [Preferences](Preferences) and [Settings](Settings) sections.
 
 ### How I can update to the latest version of the TSE?
 Make sure that you are connected to internet before launching the tool. The software checks if there is a new official version released by EFSA during the launch process. Please note that in case of new version available, the tool will automatically download and install the new version; don't close or modify internal files during this process! 
