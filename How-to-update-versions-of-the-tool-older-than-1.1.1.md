@@ -25,7 +25,7 @@ The .zip file contains the _**launcher.exe**_ file which is the only file you ne
     <img src="images/launcherUpdateReplacement.png" alt="Image"/>
 </p>
 
-**Done!** The launcher application is now up to date and it will automatically download the latest versions of the TSE data submission tool. Double click the **launcher.exe**_ file just replaced to start working.
+**Done!** The launcher application is now up to date and it will automatically download the latest versions of the TSE data submission tool. Double click the **launcher.exe** file just replaced to start working.
 
 
 <p align="right">
