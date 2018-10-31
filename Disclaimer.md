@@ -1,8 +1,8 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-### The _TSE data submission tool_ is provided by EFSA "as is" and "with all faults." EFSA makes no representations or warranties of any kind concerning the safety, suitability, lack of viruses, inaccuracies, typographical errors, or other harmful components of the tool.
+### The _TSE data reporting tool_ is provided by EFSA "as is" and "with all faults." EFSA makes no representations or warranties of any kind concerning the safety, suitability, lack of viruses, inaccuracies, typographical errors, or other harmful components of the tool.
 
-### There are inherent dangers in the use of any software, and you are solely responsible for determining whether the _TSE data submission tool_ is compatible with your equipment and other software installed on your computer. You are also solely responsible for the protection and backup of your data, and EFSA will not be liable for any damages you may suffer in connection with using, modifying, or distributing the tool. 
+### There are inherent dangers in the use of any software, and you are solely responsible for determining whether the _TSE data reporting tool_ is compatible with your equipment and other software installed on your computer. You are also solely responsible for the protection and backup of your data, and EFSA will not be liable for any damages you may suffer in connection with using, modifying, or distributing the tool. 
 
 <p align="right">
    <a href="Tool-Installation" align="right">Next</a>
