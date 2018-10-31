@@ -27,3 +27,7 @@ The table is the same for all the type of records, but in the following pages yo
 * [Random Genotyping](Random-Genotyping-(Level-1))
 * [Monitoring of BSE (other species)](BSE-Other-Species-(Level-1))
 
+
+<p align="right">
+   <a href="Report-Editing">Previous</a>
+</p>
