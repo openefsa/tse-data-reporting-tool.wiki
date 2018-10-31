@@ -5,7 +5,7 @@
 ### There are inherent dangers in the use of any software, and you are solely responsible for determining whether the _TSE data submission tool_ is compatible with your equipment and other software installed on your computer. You are also solely responsible for the protection and backup of your data, and EFSA will not be liable for any damages you may suffer in connection with using, modifying, or distributing the tool. 
 
 <p align="right">
-   <a href="Installation" align="right">Next</a>
+   <a href="Tool-Installation" align="right">Next</a>
 </p>
 <p align="right">
    <a href="Home">Previous</a>
