@@ -15,5 +15,5 @@ To ensure that the network proxy is correctly configured in order to allow the a
    <a href="Preferences" align="right">Next</a>
 </p>
 <p align="right">
-   <a href="Installation">Previous</a>
+   <a href="Tool-Installation">Previous</a>
 </p>
