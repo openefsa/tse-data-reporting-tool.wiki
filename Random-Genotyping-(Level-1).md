@@ -28,3 +28,10 @@ Please note that if there is an entry for "random genotyping" already present in
 
 _That is not the case for the other three types, for which you will need to create a new entry for each different combination of fields of the context._
 
+
+<p align="right">
+   <a href="CaseLevel" align="right">Next</a>
+</p>
+<p align="right">
+   <a href="AggregatedLevel">Previous</a>
+</p>
