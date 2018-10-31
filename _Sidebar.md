@@ -29,6 +29,7 @@
     * [BSE (Other species)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Monitoring-of-BSE-(Level-2))
   * [Analytical Tests<br/>(Level 3)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Analytical-Tests)
 * [Report Submission](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Report-Submission)
+  * [Toolbar](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Toolbar)
 * [DWH and Validation](https://github.com/openefsa/TSE-data-reporting-tool/wiki/DWH-and-Validation)
 * [Data Amendment](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Amendment)
 * [Latest changes](https://github.com/openefsa/TSE-data-reporting-tool/wiki/How-to-update-versions-of-the-tool-older-than-1.1.1)
