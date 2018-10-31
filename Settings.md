@@ -44,9 +44,9 @@ If the inserted credentials are correct you will get the following message:
 
 After few minutes, you will receive a notification in your inbox like the one below:
 
-_Dear user,_ 
+_Dear user,_
 
-_the following message was uploaded on dd-mm-yyyy hh:mm:ss_
+_the following message was uploaded on dd-mm-yyyy hh:mm:ss_`
 
 _Message Id: number_
 
@@ -64,7 +64,7 @@ _Last modified by: your name_
 
 _The message contains the following payloads:_
 
-_Operation: _**INSERT**_ - Status: KO - Dataset: NA - Dataset status: NA - Data collection: TSE.TEST - Fact table: NA_
+_Operation: _**INSERT**_ - Status: KO - Dataset: NA - Dataset status: NA - Data collection: TSE.TEST - > Fact table: NA_
 
 _See attached acknowledge message for details._
 
