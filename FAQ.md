@@ -14,6 +14,9 @@ Please note that once the report is sent to DCF, it must be checked and then the
 ### Why the application does not start?
 Make sure you have the correct version of the application according to your machine architecture. In particular, download the 32 bit version if your PC is 32 bit, otherwise download the 64 bit version. Check the [Tool Installation](Tool-Installation) section for further information.
 
+### Is it the TSE data reporting tool available for other Operating Systems (i.e. Mac OS X)?
+Currently there is no version available for the Mac or Linux.
+
 
 <p align="right">
    <a href="Help">Previous</a>
