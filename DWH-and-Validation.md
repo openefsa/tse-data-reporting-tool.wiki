@@ -58,6 +58,7 @@ As the DCF finishes processing the report, an email will be created automaticall
 > 2018-09-04 11:36:01,160 WARN t.TableRow [main] Cannot pick the value NNULL from list sustatLists. Either the list or the element do not exist. Empty element returned instead.<br/>
 > 
 > 2018-09-04 14:39:27,697 ERROR r.ReportExportAndSendThread [Thread-4] Cannot send report=HR1807 <br/>
+> 
 > message.SendMessageException: No valid Account found for user with id = ortiang <br/>
 >   at providers.ReportService.exportAndSend(ReportService.java:329) ~[tse-tool.jar:?] <br/>
 >   at providers.ReportService.send(ReportService.java:289) ~[tse-tool.jar:?] <br/>
