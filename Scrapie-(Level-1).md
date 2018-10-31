@@ -33,3 +33,11 @@ In order to complete level 1 for Scrapie (sheep and goats), countries need to ag
 * _Tested_, automatically updated with the sum of the values entered in the fields ‘Negative’, ‘Positive’ and ‘Inconclusive’
 * _Unsuitable_, the value present in this field it is assumed as the number of samples which haven't been tested and hence it is not included into the sum calculation under the "Tested" column
 * **ProgID**, this field is automatically generated and identifies univocally the context.
+
+
+<p align="right">
+   <a href="CaseLevel" align="right">Next</a>
+</p>
+<p align="right">
+   <a href="AggregatedLevel">Previous</a>
+</p>
