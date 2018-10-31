@@ -26,4 +26,9 @@ This is an example of data set for Italy for the year 2018 to be prepared for su
 Having the summary of your raw data as shown would facilitate the data entry at level 1 for Scrapie.
 
 
-
+<p align="right">
+   <a href="CWD-Data" align="right">Next</a>
+</p>
+<p align="right">
+   <a href="BSE-Data">Previous</a>
+</p>
