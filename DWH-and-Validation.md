@@ -6,8 +6,8 @@
 
 
 <p align="right">
-   <a href="Report-Submission">Next</a>
+   <a href="Data-Amendment">Next</a>
 </p>
 <p align="right">
-   <a href="Data-Amendment">Previous</a>
+   <a href="Report-Submission">Previous</a>
 </p>
