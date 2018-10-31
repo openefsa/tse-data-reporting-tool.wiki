@@ -57,9 +57,9 @@ If any of these actions is performed, then it is needed to manually refresh the 
 The ![](images/displayAck-icon.png) _**Display ack**_ button allows to view the report of the validation performed by the DCF without the need to access the DCF user interface.
 
 
-
-
-
-
-
-
+<p align="right">
+   <a href="PasswordRecovery">Next</a>
+</p>
+<p align="right">
+   <a href="Toolbar">Previous</a>
+</p>
