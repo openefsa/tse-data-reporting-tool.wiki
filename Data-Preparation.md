@@ -4,8 +4,9 @@
     <img src="images/5-preparation.svg" alt="Image"/>
 </p>
 
-Before allowing the submission of the data within the TSE submission tool, it is important to understand what kind of information need to be collected for BSE, Scrapie or CWD. These data must be collected separately at each level and hence then extracted in order to facilitate the analysis performed by the tool.
+Before starting to edit a report in the TSE submission tool, it is important to understand what kind of information need to be reported for BSE, Scrapie and CWD.
 
+The tool aims in minimizing typing of the same information too many times and the editing is guided through the different level starting from the aggregated data.
 
 <p align="right">
    <a href="Aggregated-Data" align="right">Next</a>
