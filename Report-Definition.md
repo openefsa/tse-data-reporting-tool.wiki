@@ -8,7 +8,9 @@
 
 A report is a set of monitoring data related to a particular reporting/sampling month. 
 
-MSs are requested to submit each monthly report as a separate dataset (i.e. a different XML data file). Each monthly report shall contain all the data related to samples collected within a certain month. Different types of data are:
+MSs are requested to submit each monthly report as a separate dataset (i.e. a different XML data file). Each monthly report shall contain all the data related to samples collected within a certain month.
+
+Different types of data are:
 * aggregated data on BSE, Scrapie and CWD;
 * individual sample level data;
 * analytical test results;
