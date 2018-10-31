@@ -11,4 +11,8 @@ As an example, the outcome of the query could look like Figure below:
 </p>
 
 
-Having the summary of your raw data as shown below would facilitate the data entry at level 1 for BSE.
+This is an example of data set for Belgium for the year 2018 to be prepared for submission of Level 1 for BSE in the TSE submission tool. The records shaded in grey contain positive and/or inconclusive animals (in total 2 (November and April)). For these animals additional variables need to be completed during the entry of the cases (level 2) and during the entry of the analytical methods of the cases (level 3).
+Having the summary of your raw data as shown would facilitate the data entry at level 1 for BSE.
+
+
+
