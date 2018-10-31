@@ -11,7 +11,7 @@ Please fill in all the required information (mandatory elements are in _**bold**
 
 * **_Country_**, select the reporting/sampling country
 
-* **_CWD Extended context_**, select Yes if aggregated data will be provided, for cervids, grouping data for different primary sampling units (PSUs) and distinguishing females and males also for negative samples (find here details about the concept of context of aggregation)   
+* **_CWD Extended context_**, select Yes if aggregated data will be provided, for cervids, grouping data for different primary sampling units (PSUs) and distinguishing females and males also for negative samples (find [here](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation) details about the concept of context of aggregation)   
 
 _Please note that following fields are meant to store default values for analytical tests, but during the data editing these default values can be changed as needed._  
 
