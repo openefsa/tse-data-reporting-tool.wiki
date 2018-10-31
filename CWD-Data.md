@@ -1,8 +1,19 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-In order to complete level 1 for CWD, countries need to aggregate (by querying their respective databases) the following parameters: the number of negative tested animals, the number of positive tested animals, the number of tested animals as inconclusive,  the number of samples that could not be tested during screening (quality insufficient).
-The sum of these is the total number of tested animals. 
-The query needs to ’group by’ every tested animal according the following variables: Country, Sampling year, Sampling month, Species, Age class, husbandry system (semi-domesticated, wild, farmed), Primary sampling Unit (PSUId), Sex, Target group and analytical method. 
+In order to prepare Scrapie data, countries need to produce (by querying their respective databases) the following aggregated figures:  
+* the number of _**negative tested animals**_;
+* the number of positive tested animals for which the type of TSE has been completely discriminated (_**positive cases**_);
+* the number of positive tested animals for which the type of TSE has not been completely discriminated (_**inconclusive cases**_);
+* the _**total number of tested animals**_ (which is the sum of previous figures); 
+* the number of _**unsuitable samples**_ (i.e. samples which were considered not suitable for testing, and for this reason not concurring in defining the total number of tested animals).
+
+The query needs to ’group by’ tested animals according the following variables (see also the [context definition](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)): Country, Sampling year, Sampling month, Species, Age class, Target group, First test type, First test, Husbandry system (farmed, wild or semi-domesticated) and possibly also Sex and Primary Sampling Unit.
+
+The possible target groups are: SUS (clinical suspect animals), RK (road/predator killed) – only applicable for wild animals, FC (fallen/culled), HSNHC (hunted/slaughtered not fit for human consumption), HSHC (hunted/slaughtered fit for human consumption).
+
+The possible age classes are: 'Unknown', ‘<12 months’, ‘>=12 months’.
+
+The husbandry system is always supposed to be "farmed".
 
 As an example, the outcome of the query could look like Figure below:
 
@@ -11,6 +22,8 @@ As an example, the outcome of the query could look like Figure below:
     <img src="images/level1_CWD.png" alt="Image"/>
 </p>
 
-
-This is an example of data set for Sweden for the year 2018 to be prepared for submission of Level 1 for CWD in the TSE submission tool. The record shaded in grey contains a positive animal (one Reindeer tested in June from road kill). For this animal additional variables need to be completed during the entry of the cases (level 2) and during the entry of the analytical methods of the cases (level 3).
+This is an example of data set for Sweden for the year 2018 to be prepared for submission of Level 1 for CWD in the TSE submission tool. The record shaded in grey contains a positive animal (one Reindeer tested in June from road kill). At least for these animals, additional variables need to be completed during the entry of the individual sample (level 2) data and during the entry of the tests results (level 3) data.
 Having the summary of your raw data as shown would facilitate the data entry at level 1 for CWD.
+
+
+
