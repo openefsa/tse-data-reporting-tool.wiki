@@ -2,6 +2,7 @@
 
 For the correct functioning of the tool, it is required to configure the EFSA credentials to allow data upload to DCF.
 
+The "Missing mandatory fields" red label in the column _Data check_ will remain until not all the mandatory fields are filled.
 
 <p align="center">
     <img src="images/settings.png" alt="Image"/>
@@ -13,7 +14,7 @@ Please note that in this window all the fields are mandatory:
 * **_Password_**, insert the password of your EFSA account. If you forgot the password and you want to obtain a new one please follow this [link](https://sciencenet.efsa.europa.eu/sumt/pages/lostPassword.jsp)
 * **_Organization Code_**, insert the DCF organisation code assigned to your organisation. If you do not know the DCF organisation code, write an email to [Zoonoses Support](mailto:zoonoses_support@efsa.europa.eu?subject=Request%20of%20DCF%20organisation%20code&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20let%20me%20know%20which%20is%20the%20DCF%20organisation%20code%20assigned%20to%20my%20organisation?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,).
 
-_Please note that it is possible to check if the password was typed correctly by keeping pressed the _**Show password**_ button as shown below._
+Please note that it is possible to check if the password was typed correctly by keeping pressed the _**Show password**_ button as shown below.
 
 
 <p align="center">
@@ -43,29 +44,31 @@ If the inserted credentials are correct you will get the following message:
 
 After few minutes, you will receive a notification in your inbox like the one below:
 
-<p align="center">
-    <img src="images/settingsOk2.png" alt="Image"/>
-</p>
+_Dear user,_ 
 
-_Dear user, 
+_the following message was uploaded on dd-mm-yyyy hh:mm:ss_
 
-the following message was uploaded on dd-mm-yyyy hh:mm:ss 
-•	Message Id: 57951
-•	Sender Message Id: TEST_CONNECTION_youraccount_version_1.2.3
-•	Status: DELIVERED
-•	Sender Organization: EFSA
-•	Original filename: report-yyyymmdd - hhmmss.xml
-•	User: your name
-•	Last modified by: your name
+_Message Id: number_
 
+_Sender Message Id: TEST CONNECTION youraccount version 1.2.3_
 
-The message contains the following payloads:
-•	Operation: INSERT - Status: KO - Dataset: NA - Dataset status: NA - Data collection: TSE.TEST - Fact table: NA
+_Status: DELIVERED_
 
+_Sender Organization: EFSA_
 
-See attached acknowledge message for details.
+_Original filename: report-yyyymmdd - hhmmss.xml_
 
-Best Regards_
+_User: your name_
+
+_Last modified by: your name_
+
+_The message contains the following payloads:_
+
+_Operation: INSERT - Status: KO - Dataset: NA - Dataset status: NA - Data collection: TSE.TEST - Fact table: NA_
+
+_See attached acknowledge message for details._
+
+_Best Regards_
 
 
 A different message means that the test connection failed. In that case, please contact [Zoonoses Support](mailto:zoonoses_support@efsa.europa.eu?subject=Request%20to%20access%20to%20DCF%20for%20TSE%20data%20collection&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20give%20me%20access%20as%20data%20provider%20to%20the%20TSE%20data%20collection?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,) attaching also the acknowledgement file received with the notification e-mail.
