@@ -56,3 +56,10 @@ These fields store the description of the allele. Mandatory for genotyping.
 ## Going back to the main page
 Once completed the data editing, simply close the forms clicking on the X in the top right corner of the windows.
 
+
+<p align="right">
+   <a href="Report-Submission">Next</a>
+</p>
+<p align="right">
+   <a href="CaseLevel">Previous</a>
+</p>
