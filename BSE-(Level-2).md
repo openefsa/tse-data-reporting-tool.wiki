@@ -17,9 +17,9 @@ In order to complete level 2 for BSE, countries need to aggregate (by querying t
 * **Part**, this field is pre-populated with ‘Obex’ and it represents the main anatomical area of the sample. Select one of the following options if need to change the default value:
   * Blood
   * Brain
-  * Medial retropharyngeal lymph node
   * Obex
   * Other head lymph node
+  * Retropharyngeal lymph node
   * Tonsil
 
 * **National case ID**, open text field in which it is possible to write the unique identification number for each sample assigned by the reporting country. The field is mandatory for all Positive and Inconclusive cases and if it is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of true and fake ID numbers. It is responsibility of the reporting country to submit data which can be traced. 
@@ -29,8 +29,6 @@ The syntax of the National case ID should be such that they cannot be confused w
 it is the unique number assigned to the animal by the reporting country. If the Animal ID is considered to be confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of true and fake ID numbers. It is responsibility of the reporting country to submit data which can be traced
 
 * **Herd ID**, open text field in which it is possible to write the unique identification number for each herd of origin of the animal assigned by the reporting country. If the field it is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of true and fake ID numbers. It is responsibility of the reporting country to submit data which can be traced
-
-* **Herd status**, field pre-populated with the "Not infected" option
 
 * **Holding ID**,  is the unique number assigned to the holding of origin of the animal assigned by the reporting country. Note that there could be multiple Herd IDs within the same Holding ID. If the Holding ID is considered to be confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of true and fake ID numbers. It is responsibility of the reporting country to submit data which can be traced.
 o	Sampling Day#: drop-down menu including numbers between 1 and 31 and the blank option.
