@@ -1,8 +1,19 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-In order to complete level 1 for SCRAPIE, countries need to aggregate (by querying their respective databases) the following parameters for sheep and goats:  the number of negative tested animals, the number of positive tested animals, the number of inconclusive tested animals, the number of samples not suitable for testing). 
-The sum of these is the total number of tested animals. 
-The query needs to ’group by’ every tested animal according the following variables: Country, Sampling year, Sampling month, Species (sheep or goat), Age class, flock status, Target group and analytical method. 
+In order to prepare Scrapie data, countries need to produce (by querying their respective databases) the following aggregated figures:  
+* the number of _**negative tested animals**_;
+* the number of positive tested animals for which the type of TSE has been completely discriminated (_**positive cases**_);
+* the number of positive tested animals for which the type of TSE has not been completely discriminated (_**inconclusive cases**_);
+* the _**total number of tested animals**_ (which is the sum of previous figures); 
+* the number of _**unsuitable samples**_ (i.e. samples which were considered not suitable for testing, and for this reason not concurring in defining the total number of tested animals).
+
+The query needs to ’group by’ tested animals according the following variables (see also the [context definition](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)): Country, Sampling year, Sampling month, Species, Age class, Target group, First test type, First test, Herd status.
+
+The possible target groups are: EM (eradication measures), AM (clinical signs at ante mortem), SUS (clinical suspect animals), SHC (slaughtered for human consumption at abattoir and home kills for human consumption), NSHC (not slaughtered for human consumption).
+
+The possible age classes are: 'Unknown' (not recommended), ‘<18 months’, ‘>=18 months’ (not recommended), ‘18-47 months’, ‘>=48 months’’.
+
+The husbandry system is always supposed to be "farmed".
 
 As an example, the outcome of the query could look like Figure below:
 
@@ -11,5 +22,8 @@ As an example, the outcome of the query could look like Figure below:
     <img src="images/level1_Scarpie.png" alt="Image"/>
 </p>
 
-This is an example of data set for Italy for the year 2018 to be prepared for submission of Level 1 for scrapie in sheep in the TSE submission tool. The record shaded in grey contain positive animals (in total 14 animals detected in February (2), March (4), June (5) and May (3)). For these animals additional variables need to be completed during the entry of the cases (level 2) and during the entry of the analytical methods of the cases (level 3).
-Having the summary of your raw data as shown would facilitate the data entry at level 1 for SCRAPIE.
+This is an example of data set for Italy for the year 2018 to be prepared for submission of Level 1 for scrapie in sheep in the TSE submission tool. The record shaded in grey contain positive animals (in total 14 animals detected in February (2), March (4), June (5) and May (3)). At least for these animals, additional variables need to be completed during the entry of the individual sample (level 2) data and during the entry of the tests results (level 3) data.
+Having the summary of your raw data as shown would facilitate the data entry at level 1 for Scrapie.
+
+
+
