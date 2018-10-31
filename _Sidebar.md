@@ -11,6 +11,10 @@
 * [Report Definition](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Report-Definition)
   * [Report Management](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Report-Management)
 * [Data Preparation](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)
+  * [BSE data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)
+  * [Scrapie data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)
+  * [CWD data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)
+* Report Editing
   * [Aggregated Data<br/>(Level 1)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Aggregated-Data)
     * [BSE](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-(Level-1))
     * [Scrapie](https://github.com/openefsa/TSE-data-reporting-tool/wiki/SCRAPIE-(Level-1))
@@ -24,7 +28,6 @@
     * [Random Genotyping](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Random-Genotyping-(Level-2))
     * [BSE (Other species)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Monitoring-of-BSE-(Level-2))
   * [Analytical Tests<br/>(Level 3)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Analytical-Tests)
-* Report Editing
 * Report Submission
 * DWH and Validation
 * Data Amendment
