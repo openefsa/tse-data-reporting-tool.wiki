@@ -5,8 +5,9 @@
     <img src="images/preferences.png" alt="Image" height="150" />
 </p>
 
+The "Missing mandatory fields" red label in the column _Data check_ will remain until not all the mandatory fields are filled.
 
-Please fill in all the required information (elements in _**bold**_ are mandatory):
+Please fill in all the required information (mandatory elements are in _**bold**_):
 
 * **_Country_**, select the reporting/sampling country
 
