@@ -2,13 +2,6 @@
 
 # Aggregated data form
 
-## Opening a report
-To create/open a report follow instructions provided [here](Report).
-
-## Editing a report
-![AggregatedData](images/AggregatedLevel.png)
-To be able to edit a report, please ensure it is in _**Draft**_ status. To change the status of a report, please refer to the [toolbar guide](Toolbar).
-
 The form contains all the summarized information, aggregated for the sampling month (to which the monthly report refers) and for  the different contexts. A **_context _** is defined as the combination of Animal species, Type of production, Age class, Target group, Type of the first executed test, First test executed.
 
 To create a new record, click on the _**New row**_ button after selecting the type of disease under investigation/monitoring (_**BSE**_ for bovines, _**Scrapie**_ for small ruminants and _**CWD**_ for cervids).
