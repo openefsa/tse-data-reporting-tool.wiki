@@ -27,4 +27,9 @@ This is an example of data set for Belgium for the year 2018 to be prepared for 
 Having the summary of your raw data as shown would facilitate the data entry at level 1 for BSE.
 
 
-
+<p align="right">
+   <a href="Scrapie-Data" align="right">Next</a>
+</p>
+<p align="right">
+   <a href="Data-Preparation">Previous</a>
+</p>
