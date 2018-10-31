@@ -30,7 +30,7 @@ Once completed the input, the _**Data check**_ field changes to _**OK**_.
 </p>
 
 
-_Please note that for being sure that the connection has been properly configured, it is suggested to click on the _**Test connection**_ button._
+Please note that for being sure that the connection has been properly configured, it is suggested to click on the _**Test connection**_ button.
 
 <p align="center">
     <img src="images/settings3.png" alt="Image"/>
@@ -52,7 +52,7 @@ _Message Id: number_
 
 _Sender Message Id: TEST CONNECTION youraccount version 1.2.3_
 
-_Status: DELIVERED_
+_Status: _**DELIVERED**_ _
 
 _Sender Organization: EFSA_
 
@@ -64,7 +64,7 @@ _Last modified by: your name_
 
 _The message contains the following payloads:_
 
-_Operation: INSERT - Status: KO - Dataset: NA - Dataset status: NA - Data collection: TSE.TEST - Fact table: NA_
+_Operation: _**INSERT**_ - Status: KO - Dataset: NA - Dataset status: NA - Data collection: TSE.TEST - Fact table: NA_
 
 _See attached acknowledge message for details._
 
