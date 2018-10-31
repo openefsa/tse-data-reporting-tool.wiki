@@ -52,7 +52,7 @@ After few minutes, you will receive a notification in your inbox like the one be
 > 
 > _Sender Message Id: TEST CONNECTION youraccount version 1.2.3_
 > 
-> _Status: _**DELIVERED**_ _
+> _Status: **DELIVERED**_
 > 
 > _Sender Organization: EFSA_
 > 
