@@ -29,29 +29,29 @@ It is possible also to add rows for samples which have been assessed as _Negativ
 Please fill in all the required information (elements in _**bold and italic**_ are mandatory or mandatory under ceratin conditions).
 If it is not possible to find desired values in the selectable dropdown lists, please contact zoonoses_support@efsa.europa.eu.
 
-* _**res ID**_
+* **res ID**
 
 It is the _**result ID**_ and it is automatically assigned by the tool but it is editable. It shall contain the Id univocally assigned to the test at country level, if available.
 
-* _**Test type**_
+* **Test type**
 
 It is the type of the test executed.
 
-* _**Test**_
+* **Test**
 
 It is the test executed.
 
-* _**Test Result**_
+* **Test Result**
 
 It is the result of the test.
 
-* _**Year of analysis**_
+* **Year of analysis**
 
 It is the year of execution of the test.
 
-* _**Allele 1**_ and _**Allele 2**_
+* **Allele 1** and **Allele 2**
 
-These fields store the description of the allele. Mandatory for genotyping.
+These fields store the description of the allele. Mandatory for genotyping. Use 'ZZZZ' in case the genotyping test was not able to provide an interpretable result.
 
 ## Going back to the main page
 Once completed the data editing, simply close the forms clicking on the X in the top right corner of the windows.
