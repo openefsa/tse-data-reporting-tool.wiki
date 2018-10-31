@@ -120,8 +120,5 @@ Comment about evaluation of the case (to be filled in only if strictly needed).
 
 
 <p align="right">
-   <a href="BSE-(Level-2)" align="right">Next</a>
-</p>
-<p align="right">
    <a href="AggregatedLevel">Previous</a>
 </p>
