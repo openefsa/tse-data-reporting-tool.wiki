@@ -26,12 +26,7 @@ _Please note that it is possible to check the information related to the record 
 </p>
 
 
-The **Data check** column in this stage shows the _"Missing mandatory fields"_ message in red, please fill all the required fields for each group of disease as explained in the following sections related to the **Individual Level Data (Level 2)**:
-* [BSE (Cattle)](BSE-(Level-2))
-* [SCRAPIE (sheep and goats)](Scrapie-(Level-2))
-* [CWD (cervids)](CWD-(Level-2))
-* [Random Genotyping](Random-Genotyping-(Level-2))
-* [Monitoring of BSE (other species)](BSE-Other-Species-(Level-2))
+The **Data check** column in this stage shows the _"Missing mandatory fields"_ message in red, please fill all the required fields for each group of disease.
 
 ## Editing cases/samples information
 
