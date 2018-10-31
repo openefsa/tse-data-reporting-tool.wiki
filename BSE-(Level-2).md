@@ -42,3 +42,11 @@ o	Month of birtho: drop-down menu includes 12 values between January and Decembe
 o	Born in the flock#: drop-down menu includes ‘Yes’ and ‘No’ and the blank option. If the animal was born in the holding referred to in Holding ID, click Yes
 o	Breed#: breed of the animal, if known
 o	Comment#: open text field to be used in case additional information about the case and not provided so far is (to be filled only if strictly necessary).
+
+
+<p align="right">
+   <a href="AnalyticalResult" align="right">Next</a>
+</p>
+<p align="right">
+   <a href="CaseLevel">Previous</a>
+</p>
