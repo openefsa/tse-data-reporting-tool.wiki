@@ -28,9 +28,9 @@
     * [Random Genotyping](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Random-Genotyping-(Level-2))
     * [BSE (Other species)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Monitoring-of-BSE-(Level-2))
   * [Analytical Tests<br/>(Level 3)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Analytical-Tests)
-* Report Submission
-* DWH and Validation
-* Data Amendment
+* [Report Submission](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Report-Submission)
+* [DWH and Validation](https://github.com/openefsa/TSE-data-reporting-tool/wiki/DWH-and-Validation)
+* [Data Amendment](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Amendment)
 * [Latest changes](https://github.com/openefsa/TSE-data-reporting-tool/wiki/How-to-update-versions-of-the-tool-older-than-1.1.1)
 * [Help](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Help)
   * [Password Recovery](https://github.com/openefsa/TSE-data-reporting-tool/wiki/PasswordRecovery)
