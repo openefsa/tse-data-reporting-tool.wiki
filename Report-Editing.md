@@ -13,7 +13,7 @@ In order to be able to edit a report, please ensure it is in _**Draft**_ status 
     <img src="images/AggregatedLevel.png" alt="Image" height="500"/>
 </p>
 
-_Please check the [Toolbar](Toolbar) section if you want to change the status of the specific currently opened report._
+_**Please check the [Toolbar](Toolbar) section if you want to change the status of the specific currently opened report.**_
 
 
 <p align="right">
