@@ -44,5 +44,5 @@ _Note that the application shall always be launched from the **_launcher.exe_** 
    <a href="First-Configuration" align="right">Next</a>
 </p>
 <p align="right">
-   <a href="Installation">Previous</a>
+   <a href="Tool-Installation">Previous</a>
 </p>
