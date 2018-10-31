@@ -1,7 +1,7 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 * [Home](https://github.com/openefsa/TSE-data-reporting-tool/wiki)
 * [Disclaimer](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Disclaimer)
-* [Tool Installation](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Installation)
+* [Tool Installation](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Tool-Installation)
   * [External EFSA's users](https://github.com/openefsa/TSE-data-reporting-tool/wiki/External-EFSA's-users)
   * [Internal EFSA's users](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Internal-EFSA's-users)
 * [First Configuration](https://github.com/openefsa/TSE-data-reporting-tool/wiki/First-Configuration)
