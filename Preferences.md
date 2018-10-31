@@ -10,6 +10,8 @@ Please fill in all the required information (elements in _**bold**_ are mandator
 
 * **_Country_**, select the reporting/sampling country
 
+* **_CWD Extended context_**, select Yes if 
+
 * **_Screening BSE_**, select the rapid/screening test more commonly used for BSE in the reporting country
 
 * **_Screening SCRAPIE_**, select the rapid/screening test more commonly used for SCRAPIE in the reporting country
