@@ -2,66 +2,28 @@
 
 # Aggregated data form
 
-The form contains all the summarized information, aggregated for the sampling month (to which the monthly report refers) and for  the different contexts. A **_context _** is defined as the combination of Animal species, Type of production, Age class, Target group, Type of the first executed test, First test executed.
+In order to create a new record into the Aggregated Data level, select from the drop down menu, situated just aside the label _**"Add data related to"**_ one of the five group of disease:
 
-To create a new record, click on the _**New row**_ button after selecting the type of disease under investigation/monitoring (_**BSE**_ for bovines, _**Scrapie**_ for small ruminants and _**CWD**_ for cervids).
+* monitoring of BSE
+* monitoring of SCRAPIE;
+* monitoring of CWD
+* random genotyping result data
+* monitoring of BSE (other species) 
 
-![New Record](images/AggregatedLevel2.png)
 
-Please fill in all the required information (elements in _**bold and italic**_ are mandatory).
-If it is not possible to find desired values in the selectable dropdown lists, please contact zoonoses_support@efsa.europa.eu.
+<p align="center">
+    <img src="images/AggregatedLevel2.png" alt="Image" height="150"/>
+</p>
 
-* Type
 
-The _Type of record_ field is automatically filled in when a new row is created. The type cannot be changed. If the type is wrong, delete the row (as explained below) and create a new one after selecting the correct type.
+Then click on _**+ New row**_ button; this will generate new entry row with some of the fields pre-populated as follows (including the field ‘Type’ which replicates the choice of the point above). 
 
-* _**Species**_
+The form contains all the summarized information, aggregated for the sampling month (to which the monthly report refers) and for the different contexts.
 
-Select the _Animal species_ from the dropdown. 
+The table is the same for all the type of records, but in the following pages you can find details about how to fill in the form:
+* [BSE (Cattle)](BSE-(Level-1))
+* [SCRAPIE (sheep and goats)](Scrapie-(Level-1))
+* [CWD (cervids)](CWD-(Level-1))
+* [Random Genotyping](Random-Genotyping-(Level-1))
+* [Monitoring of BSE (other species)](BSE-Other-Species-(Level-1))
 
-* _**Farmed/Wild**_
-
-Select the _Type of production_ from the dropdown.
-
-* _**Age**_
-
-Select the _Age class_ from the dropdown. Mandatory only for BSE, SCRAPIE and CWD.
-
-* _**Target**_
-
-Select the _Target group_ from the dropdown. Mandatory only for BSE, SCRAPIE and CWD.
-
-* _**Negative**_
-
-Insert the _Number of Negative Animals_ that have been sampled in the month the report refers to. The number of negative animals correspond in most of the cases to the number of _negative samples_ with the exception of the analyses related to cervids for which it is required to sample both _obex_ and _medial retropharyngeal lymph nodes_.
-This is field cannot be specified for random genotyping data.
-
-* _**Positive**_
-
-Insert the _Number of Positive Cases_ that have been detected analysing samples taken in the month the report refers to.
-This is field cannot be specified for random genotyping data.
-
-* _**Inconclusive**_
-
-Insert the _Number of Inconclusive Cases_ that have been detected analysing samples taken in the month the report refers to.
-This is field cannot be specified for random genotyping data.
-
-* Tested
-
-The field _Total number of Tested Samples/Animals_ is automatically calculated. This is field is not computed for random genotyping data.
-
-* Unsuitable
-
-It is the _Number of Samples not suitable for testing_. This number is not included in the _Total number of Tested Samples/Animals_ (beacuse it is assumed these samples have not been tested).
-This is field cannot be specified for random genotyping data.
-
-* Context ID
-
-This ID automatically created, identifies univocally the context.
-
-## Save the data
-Data are automatically saved every time the user click on the empty rows in the bottom of the table.
-
-## How to delete a row
-* Select one or more rows.
-* Right click the selection and choose _**Delete records**_.
