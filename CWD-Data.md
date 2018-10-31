@@ -26,4 +26,9 @@ This is an example of data set for Sweden for the year 2018 to be prepared for s
 Having the summary of your raw data as shown would facilitate the data entry at level 1 for CWD.
 
 
-
+<p align="right">
+   <a href="Report-Editing" align="right">Next</a>
+</p>
+<p align="right">
+   <a href="Scrapie-Data">Previous</a>
+</p>
