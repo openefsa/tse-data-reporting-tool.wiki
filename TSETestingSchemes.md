@@ -32,3 +32,11 @@ The testing schemes were agreed with the EURL. To provide comments please contac
 ![CWDn](images/CWDn.png)
 ## Cervids (overall evaluation of the 2 samples)
 ![CWDevaluation](images/CWDevaluation.png)
+
+
+<p align="right">
+   <a href="FAQ">Next</a>
+</p>
+<p align="right">
+   <a href="How-to-report-issues-to-EFSA">Previous</a>
+</p>
