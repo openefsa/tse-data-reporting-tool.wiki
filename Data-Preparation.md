@@ -6,7 +6,9 @@
 
 Before starting to edit a report in the TSE submission tool, it is important to understand what kind of information need to be reported for BSE, Scrapie and CWD.
 
-The tool aims in minimizing typing of the same information too many times and the editing is guided through the different level starting from the aggregated data.
+The tool aims to minimize the need to re-type the same information more than once and the user is guided through the different level starting from the aggregated data.
+
+Please in any case note that if data are available in electronic format in a centralized database within the MS, it is suggested to implement, in collaboration with your IT department, an automatic procedure for the creation of XML files. The source code of the TSE data reporting tool is made available in GitHub and can be freely re-used and modified as needed. 
 
 <p align="right">
    <a href="Aggregated-Data" align="right">Next</a>
