@@ -34,8 +34,7 @@
     <img src="images/install3.png" alt="Image"/>
 </p>
 
-
-    If no errors are shown, then continue to the [First Configuration](First-Configuration) section.
+If no errors are shown, then continue to the [First Configuration](First-Configuration) section.
 
 **_If a connection error occurs even when you are connected to internet_** (as an example you are able to use an internet browser such as Internet Explorer, Firefox or Chrome, but you get a connection error when you run the launcher), please modify the proxy configuration, as described [here](ProxyConfiguration).
 
