@@ -9,7 +9,7 @@ Once the data in [Analytical Test Results](AnalyticalResult) (Level 3) have been
 You can validate and submit a report from level 1 directly if you do not have positive or inconclusive results in any of the surveillance types and you do not have to report random genotypes.
 
 A single entry or more can be deleted by right-clicking on the record/s and then select the **Delete records** option. You will be asked for confirmation with a warning message CONF906. Click **Yes** in order to delete definitely the entries with all the related data.
-It is possible to edit a report only if its status is Draft otherwise, if the report is in a different status click on the **Edit** button which is situated in the [Toolbar](Toolbar).
+It is possible to edit a report only if its status is Draft otherwise, if the report is in a different status click on the **Edit** button ![](images/edit-icon.png) which is situated in the [Toolbar](Toolbar).
 
 Once all the entries are correct (‘OK’ message in the "Data check" field), you can proceed with the validation and submission of the report.
 
