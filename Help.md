@@ -14,3 +14,11 @@ Each monthly report shall contain all the data related to samples taken within a
 * [aggregated level data](AggregatedLevel);
 * [individual level data](IndividualData);
 * [genotyping data](GenotypingData).
+
+
+<p align="right">
+   <a href="Toolbar">Next</a>
+</p>
+<p align="right">
+   <a href="How-to-update-versions-of-the-tool-older-than-1.1.1">Previous</a>
+</p>
