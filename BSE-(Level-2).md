@@ -4,7 +4,7 @@ In order to complete level 2 for BSE, countries need to aggregate (by querying t
 
 * **Data check**, in this field are printed different warning messages which guide the user during the record data insertion 
 * **Sample/case assessment**, this field is represents the final status of the sample, according to the testing protocol, after conducting all the necessary analytical tests. Choose one of the following options:
-  * C-BSE)
+  * C-BSE
   * L-type
   * H-type
   * Inconclusive
