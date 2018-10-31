@@ -25,3 +25,11 @@
 6. If you put any wrong answer at step 4, please be aware that you will not be able to save the new password and you should contact [EFSA Service Desk](mailto:servicedesk@efsa.europa.eu).
 
 ![error_passwords](images/error_passwords.png)
+
+
+<p align="right">
+   <a href="How-to-report-issues-to-EFSA">Next</a>
+</p>
+<p align="right">
+   <a href="Toolbar">Previous</a>
+</p>
