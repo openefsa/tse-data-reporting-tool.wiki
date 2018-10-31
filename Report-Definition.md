@@ -6,15 +6,17 @@
 </p>
 
 
-A report is a compilation of testing data that can be submitted to the EFSA’s Data Collection Framework using the TSE data reporting tool for a particular country, year and month. The data included in the report are related to the month in which the samples are collected/sampled even if the samples are tested and results available at a later month. In addition these data may include all TSE surveillance information, regardless the species or the type of data. For example, there are no separate reports for BSE and scrapie of Croatia in July 2018. This is one of the major differences with the previous pdf-based submission monthly reports.
- 
-Each report contains all the data related to samples taken within a certain month which are:
-* aggregated data
-* sample/case data
-* analytical result data
-* genotyping data.
+A report is a set of monitoring data related to a particular reporting/sampling month. 
 
-The minimum data a report can contain are aggregated data when the results for all entries are negative. In order to avoid double reporting it is recommended to create a report when final results are available for a particular surveillance stream: BSE, scrapie or CWD. For example, if Croatia has at the end of October 2018 all results available for the samples collected in July 2018, they must be included in the July report pre-set as “2018 – July – Croatia”.
+MSs are requested to submit each monthly report as a separate dataset (i.e. a different XML data file). Each monthly report shall contain all the data related to samples collected within a certain month. Different types of data are:
+* aggregated data on BSE, Scrapie and CWD;
+* individual sample level data;
+* analytical test results;
+* random genotyping data on sheep.
+
+Data shall be included in the monthly report related to the month in which the samples are collected even if the samples are tested at a later stage (in a different month). To avoid double reporting it is recommended to report only final results (waiting until all results of all analytical methods required are completed and known). For example, if a country has all results available at the end of April 2018 for the samples collected in February 2018, then the complete February report should be uploaded to DCF in April (once results are available).
+
+In addition a report shall include all TSE surveillance information, regardless the species of the animal. This means  there are no separate reports for BSE and Scrapie or CWD.
 
 <p align="right">
    <a href="Report-Management" align="right">Next</a>
