@@ -47,6 +47,6 @@ In order to complete level 1 for BSE, countries need to fill in the following co
 * **Negative**, it refers to the total number (within the month) of negative animals
 * **Positive**, it refers to the total number (within the month) of animals considered as positive cases.
 * **Inconclusive**, it refers to the total number (within the month) of animals considered as inconclusive cases.
-* **Tested**, automatically updated with the sum of the values entered in the fields ‘Negative’, ‘Positive’ and ‘Inconclusive’
+* Tested, automatically updated with the sum of the values entered in the fields ‘Negative’, ‘Positive’ and ‘Inconclusive’
 * **Unsuitable**, the value present in this field it is assumed as the number of samples which haven't been tested and hence it is not included into the sum calculation under the "Tested" column
 * ProgID, this field is automatically generated and identifies a unique combination of previous variables.
