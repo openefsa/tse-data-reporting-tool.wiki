@@ -47,22 +47,28 @@ After few minutes, you will receive a notification in your inbox like the one be
     <img src="images/settingsOk2.png" alt="Image"/>
 </p>
 
-The e-mail has an acknowledgement attached to it. Open it with your default internet browser in order to check if everything went right. A correct test must have the following statement in the Operation result log:
+_Dear user, 
 
-<p align="center">
-    <img src="images/testConnectionOk.png" alt="Image"/>
-</p>
-
-A different message means that the test connection failed. In that case, please contact [Zoonoses Support](mailto:zoonoses_support@efsa.europa.eu?subject=Request%20to%20access%20to%20DCF%20for%20TSE%20data%20collection&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20give%20me%20access%20as%20data%20provider%20to%20the%20TSE%20data%20collection?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,) attaching the acknowledgement file received with the notification e-mail.
-
-If you are not able to visualize the acknowledgment in your internet browser, please try to open the acknowledgment .xml file with a text editor application (i.e. [Notepad++](https://notepad-plus-plus.org/download/v7.5.4.html)), and search inside it for the .xml node named _**opResLog**_. If the text content of this node is _**"The ‘Insert’ opType requires to provide a not empty dataset element. The system cannot perform the operation on the data collection TSE.TEST."**_ then the test connection was successfully completed.
-
-<p align="center">
-    <img src="images/ack.png" alt="Image"/>
-</p>
+the following message was uploaded on dd-mm-yyyy hh:mm:ss 
+•	Message Id: 57951
+•	Sender Message Id: TEST_CONNECTION_youraccount_version_1.2.3
+•	Status: DELIVERED
+•	Sender Organization: EFSA
+•	Original filename: report-yyyymmdd - hhmmss.xml
+•	User: your name
+•	Last modified by: your name
 
 
-If a different message is shown, please contact [Zoonoses Support](mailto:zoonoses_support@efsa.europa.eu?subject=Request%20to%20access%20to%20DCF%20for%20TSE%20data%20collection&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20give%20me%20access%20as%20data%20provider%20to%20the%20TSE%20data%20collection?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,) attaching the acknowledgement file received with the notification e-mail.
+The message contains the following payloads:
+•	Operation: INSERT - Status: KO - Dataset: NA - Dataset status: NA - Data collection: TSE.TEST - Fact table: NA
+
+
+See attached acknowledge message for details.
+
+Best Regards_
+
+
+A different message means that the test connection failed. In that case, please contact [Zoonoses Support](mailto:zoonoses_support@efsa.europa.eu?subject=Request%20to%20access%20to%20DCF%20for%20TSE%20data%20collection&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20give%20me%20access%20as%20data%20provider%20to%20the%20TSE%20data%20collection?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,) attaching also the acknowledgement file received with the notification e-mail.
 
 If the inserted credentials are not correct you will get one of the following error messages. In this case please check and retry.
 
