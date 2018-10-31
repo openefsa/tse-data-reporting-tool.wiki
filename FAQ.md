@@ -3,9 +3,7 @@
 **TEXT HERE!!**
 
 
+
 <p align="right">
-   <a href="FAQ">Next</a>
-</p>
-<p align="right">
-   <a href="How-to-report-issues-to-EFSA">Previous</a>
+   <a href="Help">Previous</a>
 </p>
