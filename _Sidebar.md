@@ -9,7 +9,7 @@
   * [Settings](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Settings)
   * [Proxy Configuration](https://github.com/openefsa/TSE-data-reporting-tool/wiki/ProxyConfiguration)
 * [Report Definition](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Report-Definition)
-  * [Report Management](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Report)
+  * [Report Management](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Report-Management)
 * [Data Preparation](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)
   * [BSE data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-Data)
   * [Scrapie data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Scrapie-Data)
