@@ -33,7 +33,7 @@ For CWD in cervids, also the following variable can be considered part of the co
 _The tool allows to configure in [preferences](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Preferences) if the context for CWD should take into account or not these additional (see variable _**CWD Extended context**_)_.
 
 <p align="right">
-   <a href="AggregatedLevel" align="right">Next</a>
+   <a href="BSE-Data" align="right">Next</a>
 </p>
 <p align="right">
    <a href="Report">Previous</a>
