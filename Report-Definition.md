@@ -18,7 +18,7 @@ Different types of data are:
 
 Data shall be included in the monthly report related to the month in which the samples are collected even if the samples are tested at a later stage (in a different month). To avoid double reporting it is recommended to report only final results (waiting until all results of all analytical methods required are completed and known). For example, if a country has all results available at the end of April 2018 for the samples collected in February 2018, then the complete February report should be uploaded to DCF in April (once results are available).
 
-In addition a report shall include all TSE surveillance information, regardless the species of the animal. This means  there are no separate reports for BSE and Scrapie or CWD.
+In addition a report shall include all TSE surveillance information, regardless the species of the animal. This means  there are no separate reports for BSE, Scrapie or CWD.
 
 <p align="right">
    <a href="Report-Management" align="right">Next</a>
