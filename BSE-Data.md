@@ -7,7 +7,11 @@ In order to prepare BSE data, countries need to produce (by querying their respe
 * the _**total number of tested animals**_ (which is the sum of previous figures); 
 * the number of _**unsuitable samples**_ (i.e. samples which were considered not suitable for testing, and for this reason not concurring in defining the total number of tested animals).
 
-The query needs to ’group by’ tested animals according the following variables (see also the [context definition](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)): Country, Sampling year, Sampling month, Species, Age class, Target group, First test type, First test. The husbandry system is always supposed to be "farmed".
+The query needs to ’group by’ tested animals according the following variables (see also the [context definition](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)): Country, Sampling year, Sampling month, Species, Age class, Target group, First test type, First test.
+
+The possible age classes are: ‘<24 months’, ‘24-35 months’, ‘36-47 months’, ‘48-59 months’, ‘60-71 months’, ‘72-83 months’, ‘84-95 months’, ‘96-107 months’, ‘108-119 months’, ‘120-131 months’, ‘132-143 months’, ‘144-155 months’, ‘>=156 months’.
+
+The husbandry system is always supposed to be "farmed".
 
 As an example, the outcome of the query could look like Figure below:
 
