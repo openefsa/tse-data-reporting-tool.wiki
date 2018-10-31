@@ -14,8 +14,8 @@
   * [BSE data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)
   * [Scrapie data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)
   * [CWD data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)
-* Report Editing
-  * [Aggregated Data<br/>(Level 1)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Aggregated-Data)
+* [Report Editing](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)
+  * [Aggregated Data<br/>(Level 1)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Report-Editing)
     * [BSE](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-(Level-1))
     * [Scrapie](https://github.com/openefsa/TSE-data-reporting-tool/wiki/SCRAPIE-(Level-1))
     * [CWD](https://github.com/openefsa/TSE-data-reporting-tool/wiki/CWD-(Level-1))
