@@ -17,10 +17,10 @@ _Please note that the tool will now automatically check if the report already ex
 
 In case a report for the same month already exists, the application will raise a warning, suggesting actions needed to solve the issue.
 
-When a new report is created, it is _**NOT**_ automatically opened.
+_When a new report is created, it is _**NOT**_ automatically opened._
 
 ## Open a report
-To open a report, select _**Open report**_ option from the _**File**_ drop-down menu.Select the report from the list (containing the reports locally stored in your computer) and then press the _**Open**_ button. 
+To open a report, select _**Open report**_ option from the _**File**_ drop-down menu. Select the report from the list (containing the reports locally stored in your computer) and then press the _**Open**_ button. 
 
 
 <p align="center">
@@ -28,8 +28,8 @@ To open a report, select _**Open report**_ option from the _**File**_ drop-down 
 </p>
 
 
-The first form shown after a report is opened is related to the [aggregated level data](AggregatedLevel).
-The buttons in the main [toolbar](Toolbar) are enabled or not based on the report status.
+The first form shown when you open a report is related to the [aggregated level data](AggregatedLevel).
+The buttons in the main [toolbar](Toolbar) are enabled and disabled automatically based on the report status.
 
 ## Close a report
 To close the opened report select _**Close report**_ from the _**File**_ menu.
