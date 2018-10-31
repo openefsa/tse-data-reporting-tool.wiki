@@ -4,9 +4,9 @@
     <img src="images/8-warehousing.svg" alt="Image"/>
 </p>
 
-The next step after creating a report is to validate it. In particular, it is not possible to send the report to DCF if it is not locally validated (i.e. within the TSE data reporting tool). It is possible to  validate a report by clicking the on the **Check** button while the report is status **Draft**. This performs several data checks on the report and, in case of errors, it shows the following warning:
+The next step after creating a report is to validate it. In particular, it is not possible to send the report to DCF if it is not locally validated (i.e. within the TSE data reporting tool). It is possible to  validate a report by clicking the on the **Check** button ![](images/checkReport-icon.png) while the report is status **Draft**. This performs several data checks on the report and, in case of errors, it shows the following warning:
 
-![](images/checkReport-icon.png)
+
 
 * When clicking OK, the default internet browser will be opened showing the report of errors:
 
