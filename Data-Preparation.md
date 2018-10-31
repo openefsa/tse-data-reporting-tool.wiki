@@ -8,7 +8,7 @@ The tool aims to minimize the need to re-type the same information more than onc
 
 _Please note that if data are available in electronic format in a centralized database within the MS, we suggest you to implement, in collaboration with your IT department, an automatic procedure for the creation of XML files and their upload to DCF. The source code of the TSE data reporting tool is made available in GitHub and can be freely re-used and modified as needed._ 
 
-Before starting to edit a report in the TSE submission tool, it is important to understand what kind of information need to be reported for BSE, Scrapie and CWD.
+Before starting to edit a report in the TSE data reporting tool, it is important to understand what kind of information need to be reported for BSE, Scrapie and CWD.
 
 _**Please carefully go through the following sections that explain which type of aggregation, for the different animal species, are required to produce aggregated data according to the TSE data collection requirements**_
 
@@ -36,5 +36,5 @@ _The tool allows to configure in [preferences](https://github.com/openefsa/TSE-d
    <a href="Aggregated-Data" align="right">Next</a>
 </p>
 <p align="right">
-   <a href="Report-Definition">Previous</a>
+   <a href="Report">Previous</a>
 </p>
