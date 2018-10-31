@@ -11,6 +11,7 @@ The next step after creating a report is to validate it. In particular, it is no
 This performs several data checks on the report showing us if it is correct or not with one of the following warning messages:
 
 * If the validation its not correct, the following pop up appears:
+
   ![](images/CheckReport1.png)
 
   When clicking OK, the default internet browser will be opened showing the report of errors as shown in the following picture:
