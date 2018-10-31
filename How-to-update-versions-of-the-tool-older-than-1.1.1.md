@@ -22,3 +22,11 @@ The .zip file contains the _**launcher.exe**_ file which is the only file you ne
 ![Version example](images/launcherUpdateReplacement.png)
 
 **Done!** The launcher application is now up to date and it will automatically download the latest versions of the TSE data submission tool. Double click the _**launcher**_ (or _**launcher.exe**_) file just replaced to start working.
+
+
+<p align="right">
+   <a href="Help">Next</a>
+</p>
+<p align="right">
+   <a href="Data-Amendment">Previous</a>
+</p>
