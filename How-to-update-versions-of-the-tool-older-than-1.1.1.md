@@ -3,7 +3,9 @@
 ## Do I need this?
 This procedure is required only if the version currently installed on your machine is _**older than 1.1.1**_ (for example, 1.0.4, 1.1.0, 1.0.8). You can check the version of the tool in the title of the main user interface, as shown by the following image:
 
-![Version example](images/launcherUpdateNeeded.png)
+<p align="center">
+    <img src="images/launcherUpdateNeeded.png" alt="Image"/>
+</p>
 
 If, instead, you already have the version 1.1.1, or even a more recent one, then please ignore this documentation page.
 
@@ -19,9 +21,11 @@ The download should automatically start. Save the zip file wherever you prefer.
 
 The .zip file contains the _**launcher.exe**_ file which is the only file you need in order to manually update the tool. Extract the launcher.exe file from the .zip  (you can use any tool handling .zip files such as WinZip, [7-Zip](http://www.7-zip.org/download.html) or WinRAR) and save it in the folder where you installed the TSE data submission tool (for example, **_C:\EFSA\EFSA-TSE-data-submission-tool-installer-win-64_** or _**C:\EFSA\EFSA-TSE-data-submission-tool-installer-win-32**_). The system will prompt you asking confirmation about the replacement of the file. Select the **_Copy and Replace_** option. If the system does not prompt you, please check again the destination folder since probably you copied the launcher.exe file in a wrong folder.
 
-![Version example](images/launcherUpdateReplacement.png)
+<p align="center">
+    <img src="images/launcherUpdateReplacement.png" alt="Image"/>
+</p>
 
-**Done!** The launcher application is now up to date and it will automatically download the latest versions of the TSE data submission tool. Double click the _**launcher**_ (or _**launcher.exe**_) file just replaced to start working.
+**Done!** The launcher application is now up to date and it will automatically download the latest versions of the TSE data submission tool. Double click the **launcher.exe**_ file just replaced to start working.
 
 
 <p align="right">
