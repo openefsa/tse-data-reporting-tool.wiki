@@ -17,5 +17,8 @@ _**Please check the [Toolbar](Toolbar) section if you want to change the status 
 
 
 <p align="right">
+   <a href="AggregatedLevel" align="right">Next</a>
+</p>
+<p align="right">
    <a href="Data-Preparation">Previous</a>
 </p>
