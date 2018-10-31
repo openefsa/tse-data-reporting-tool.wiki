@@ -1,6 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-After having inserted all the required fields for the TSE preferences, as shown in the previous section ([Preferences]()), a new window will be shown in which are required the user's information.
+For the correct functioning of the tool, it is required to configure the EFSA credentials to allow data upload to DCF.
 
 
 <p align="center">
@@ -29,7 +29,7 @@ Once completed the input, the _**Data check**_ field changes to _**OK**_.
 </p>
 
 
-_Please note that for being sure that the connection has been properly configured by the tool it is suggested to click on the _**Test connection**_ button._
+_Please note that for being sure that the connection has been properly configured, it is suggested to click on the _**Test connection**_ button._
 
 <p align="center">
     <img src="images/settings3.png" alt="Image"/>
@@ -37,32 +37,25 @@ _Please note that for being sure that the connection has been properly configure
 
 If the inserted credentials are correct you will get the following message:
 
-
 <p align="center">
     <img src="images/settingsOk.png" alt="Image"/>
 </p>
 
-
 After few minutes, you will receive a notification in your inbox like the one below:
-
 
 <p align="center">
     <img src="images/settingsOk2.png" alt="Image"/>
 </p>
 
-
 The e-mail has an acknowledgement attached to it. Open it with your default internet browser in order to check if everything went right. A correct test must have the following statement in the Operation result log:
-
 
 <p align="center">
     <img src="images/testConnectionOk.png" alt="Image"/>
 </p>
 
-
 A different message means that the test connection failed. In that case, please contact [Zoonoses Support](mailto:zoonoses_support@efsa.europa.eu?subject=Request%20to%20access%20to%20DCF%20for%20TSE%20data%20collection&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20give%20me%20access%20as%20data%20provider%20to%20the%20TSE%20data%20collection?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,) attaching the acknowledgement file received with the notification e-mail.
 
-If you do not manage to see the acknowledgment, make sure you are using the internet explorer browser. If the problem persists, then open the acknowledgment .xml file with a text editor application (i.e. [Notepad++](https://notepad-plus-plus.org/download/v7.5.4.html)), and search inside it for the .xml node named _**opResLog**_. If the text content of this node is _**"The ‘Insert’ opType requires to provide a not empty dataset element. The system cannot perform the operation on the data collection TSE.TEST."**_ then the test connection was successfully completed.
-
+If you are not able to visualize the acknowledgment in your internet browser, please try to open the acknowledgment .xml file with a text editor application (i.e. [Notepad++](https://notepad-plus-plus.org/download/v7.5.4.html)), and search inside it for the .xml node named _**opResLog**_. If the text content of this node is _**"The ‘Insert’ opType requires to provide a not empty dataset element. The system cannot perform the operation on the data collection TSE.TEST."**_ then the test connection was successfully completed.
 
 <p align="center">
     <img src="images/ack.png" alt="Image"/>
@@ -79,9 +72,9 @@ If the inserted credentials are not correct you will get one of the following er
 </p>
 
 
-If you get the "Error 600" but you are able to correctly log into the EFSA Data Collection Framework ([DCF](https://dcf.efsa.europa.eu/dcf-war/dc)) please check the proxy configuration also for the application. 
+If you get the "Error 600" but you are able to correctly log into the EFSA Data Collection Framework ([DCF](https://dcf.efsa.europa.eu/dcf-war/dc)) please check the proxy configuration. 
 
-The proxy host name and port for the application can be set in the _EFSA-TSE-data-submission-tool-installer-win-64_ \ _**app**_ _\config\proxyConfig.xml_ file ( _EFSA-TSE-data-submission-tool-installer-win-32_ \ _**app**_ _\config\proxyConfig.xml_ for 32-bit versions).  For details about possible settings see [this page](ProxyConfiguration).
+The proxy host name and port for the application can be set in the _EFSA-TSE-data-submission-tool-installer-win-64_ \ _**app**_ _\config\proxyConfig.xml_ file.  For details about possible settings see [this page](ProxyConfiguration).
 
 Click the _**Save**_ button in order to save the user settings.
 
