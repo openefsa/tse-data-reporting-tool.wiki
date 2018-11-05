@@ -30,15 +30,15 @@ it is the unique number assigned to the animal by the reporting country. If the 
 * **Herd ID**, open text field in which it is possible to write the unique identification number for each herd of origin of the animal assigned by the reporting country. If the field it is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative ID numbers. It is responsibility of the reporting country to submit data which can be traced
 
 * **Holding ID**,  is the unique number assigned to the holding of origin of the animal assigned by the reporting country. Note that there could be multiple Herd IDs within the same Holding ID. If the Holding ID is considered to be confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative ID numbers. It is responsibility of the reporting country to submit data which can be traced.
-* Sampling Day: drop-down menu including numbers between 1 and 31 and the blank option.
-* Sampling area: it is the area where the holding of origin is located.  The options available in the drop-down menu are those corresponding to the NUTS 2 level code. It is mandatory for all Positive and Inconclusive cases.
-*Index case: prepopulated with ‘Yes’. It is assumed all BSE cases are index cases since there are no currently multiple cases reported in the same holding and there are no restrictions and enhanced surveillance to be applied during a time period on cattle holdings with BSE cases. It is mandatory for all Positive and Inconclusive cases.
-*Country of birth: drop-down menu includes all reporting countries and the blank option. It is mandatory for all Positive and Inconclusive cases.
-*Year of birth: drop-down menu includes 105 values between 1995 and 2099. It is mandatory for all Positive and Inconclusive cases.
-*Month of birth: drop-down menu includes 12 values between January and December. It is mandatory for all Positive and Inconclusive cases.
-*Born in the flock: drop-down menu includes ‘Yes’ and ‘No’ and the blank option. If the animal was born in the holding referred to in Holding ID, click Yes
-*Breed#: breed of the animal, if known
-*Comment#: open text field to be used in case additional information about the case and not provided so far is (to be filled only if strictly necessary).
+* ** Sampling Day: drop-down menu including numbers between 1 and 31 and the blank option.
+* ** Sampling area: it is the area where the holding of origin is located.  The options available in the drop-down menu are those corresponding to the NUTS 2 level code. It is mandatory for all Positive and Inconclusive cases.
+* **Index case**: prepopulated with ‘Yes’. It is assumed all BSE cases are index cases since there are no currently multiple cases reported in the same holding and there are no restrictions and enhanced surveillance to be applied during a time period on cattle holdings with BSE cases. It is mandatory for all Positive and Inconclusive cases.
+* **Country of birth**: drop-down menu includes all reporting countries and the blank option. It is mandatory for all Positive and Inconclusive cases.
+* **Year of birth**: drop-down menu includes 105 values between 1995 and 2099. It is mandatory for all Positive and Inconclusive cases.
+*Month of birth**: drop-down menu includes 12 values between January and December. It is mandatory for all Positive and Inconclusive cases.
+* **Born in the flock**: drop-down menu includes ‘Yes’ and ‘No’ and the blank option. If the animal was born in the holding referred to in Holding ID, click Yes
+* **Breed**: breed of the animal, if known
+* **Comment**: open text field to be used in case additional information about the case and not provided so far is (to be filled only if strictly necessary).
 
 
 <p align="right">
