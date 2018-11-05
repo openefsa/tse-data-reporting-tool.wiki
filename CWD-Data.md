@@ -13,7 +13,7 @@ The possible target groups are: SUS (clinical suspect animals), RK (road/predato
 
 The possible age classes are: 'Unknown', ‘<12 months’, ‘>=12 months’.
 
-The husbandry system is always supposed to be "farmed".
+The husbandry system options are: 'Farmed', ‘Semi-domesticated’, ‘wild’.
 
 As an example, the outcome of the query could look like Figure below:
 
