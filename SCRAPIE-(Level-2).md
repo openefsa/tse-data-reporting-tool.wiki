@@ -35,8 +35,8 @@ it is the unique number assigned to the animal by the reporting country. If the 
 * **Sampling area**: it is the area where the holding of origin is located.  The options available in the drop-down menu are those corresponding to the NUTS 2 level code. It is mandatory for all Positive and Inconclusive cases.
 * **Index case**: pre-populated with ‘Yes’. It is assumed all BSE cases are index cases since there are no currently multiple cases reported in the same holding and there are no restrictions and enhanced surveillance to be applied during a time period on cattle holdings with BSE cases. It is mandatory for all Positive and Inconclusive cases.
 * **Country of birtho**: drop-down menu includes all reporting countries and the blank option. It is mandatory for all Positive and Inconclusive cases.
-* **Year of birtho**: drop-down menu includes 105 values between 1995 and 2099. It is mandatory for all Positive and Inconclusive cases.
-* **Month of birtho: drop-down menu includes 12 values between January and December. It is mandatory for all Positive and Inconclusive cases.
+* **Year of birth**: drop-down menu includes 105 values between 1995 and 2099. It is mandatory for all Positive and Inconclusive cases.
+* **Month of birth**: drop-down menu includes 12 values between January and December. It is mandatory for all Positive and Inconclusive cases.
 * **Born in the flock#**: drop-down menu includes ‘Yes’ and ‘No’ and the blank option. If the animal was born in the holding referred to in Holding ID, click Yes
 * **Breed#**: breed of the animal, if known
 * **Comment#**: open text field to be used in case additional information about the case and not provided so far is (to be filled only if strictly necessary).
