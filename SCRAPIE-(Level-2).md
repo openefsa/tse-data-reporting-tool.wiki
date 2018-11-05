@@ -33,7 +33,7 @@ it is the unique number assigned to the animal by the reporting country. If the 
 * **Holding ID**,  is the unique number assigned to the holding of origin of the animal assigned by the reporting country. Note that there could be multiple Herd IDs within the same Holding ID. If the Holding ID is considered to be confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative IDs. It is responsibility of the reporting country to submit data which can be traced.
 * **Sampling Day#**: drop-down menu including numbers between 1 and 31 and the blank option.
 * **Sampling area**: it is the area where the holding of origin is located.  The options available in the drop-down menu are those corresponding to the NUTS 2 level code. It is mandatory for all Positive and Inconclusive cases.
-* **Index case**: pre-populated with ‘Yes’. It is mandatory for all Positive and Inconclusive cases.
+* **Index case**: pre-populated with ‘Yes’. It is mandatory for all Positive and Inconclusive cases. It is assumed that index cases ('Yes') can are reported from non-infected flocks (herd/flock status) while secondary cases ('No') are reported from infected flocks.  
 * **Country of birth**: drop-down menu includes all reporting countries and the blank option. It is mandatory for all Positive and Inconclusive cases.
 * **Year of birth**: drop-down menu includes 105 values between 1995 and 2099. It is mandatory for all Positive and Inconclusive cases.
 * **Month of birth**: drop-down menu includes 12 values between January and December. It is mandatory for all Positive and Inconclusive cases.
