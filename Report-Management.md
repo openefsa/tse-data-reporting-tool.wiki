@@ -42,7 +42,7 @@ The tool allows to copy the different combinations of a previous report. The ope
 * select the report to be downloaded and click on **_Import_**.
 
 ## Download a report from DCF
-The tool allows to download a monthly report previously uploaded on DCF and not stored locally (as an example because the report was uploaded by a colleague using a different PC or because you installed the tool on a new PC).
+The tool allows to download a monthly report previously uploaded on DCF and not stored locally (e.g. a report that was uploaded by a colleague using a different PC or because the tool is installed on a new PC).
 * In case a report is opened, close it
 * select _**Download report**_ from the _**File**_ menu
 * the tool will show the list of TSE data collections which are related to your account
