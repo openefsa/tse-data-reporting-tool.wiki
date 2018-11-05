@@ -5,7 +5,7 @@
     <img src="images/preferences.png" alt="Image" height="100" />
 </p>
 
-The "Missing mandatory fields" red label in the column _Data check_ will remain until not all the mandatory fields are filled.
+The "Missing mandatory fields" red label in the column _Data check_ will remain until all the mandatory fields are completed.
 
 Please fill in all the required information (mandatory elements are in _**bold**_):
 
