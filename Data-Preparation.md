@@ -26,7 +26,7 @@ Aggregated figures shall be calculated by grouping individual results based on a
 For Scrapie in sheep and goats also the following variable is considered part of the context:
 * _**Herd status**_ (the status of the herd/flock can be _infected_ or _not infected_).
 
-For CWD in cervids, also the following variable can be considered part of the context (_according Regulation No 999/2001, it is mandatory for Estonia, Finland, Latvia, Lithuania, Poland and Sweden to report aggregated data distinguishing the sex of the tested cervids. Also other countries can provide the information if data are available_).:
+For CWD in cervids, also the following variable can be considered part of the context (_according Regulation No 999/2001, it is mandatory for Estonia, Finland, Latvia, Lithuania, Poland and Sweden to report aggregated data distinguishing the sex of the tested cervids. Also other countries can provide the information if data are available_):
 * _**Sex**_ of the animal;
 * _**PSU Id**_ (i.e. the identifier of the Primary Sampling Unit.
 
