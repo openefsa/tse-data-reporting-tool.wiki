@@ -18,7 +18,7 @@ In order to complete level 1 for CWD (cervids), countries need to fill in the fo
   * Wild forest reindeer (Rangifer tarandus fennicus)
 
 * Husbandry system, the field is not editable and pre-populated with ‘Farmed’
-* **Age** class, possible values are:
+* **Age class**, possible values are:
   * <12 months
   * \>=12 months
   * Unknown
