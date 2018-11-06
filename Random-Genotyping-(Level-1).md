@@ -30,7 +30,7 @@ _That is not the case for the other three types, for which you will need to crea
 
 
 <p align="right">
-   <a href="CaseLevel" align="right">Next</a>
+   <a href="BSE-Other-Species-(Level-1)" align="right">Next</a>
 </p>
 <p align="right">
    <a href="AggregatedLevel">Previous</a>
