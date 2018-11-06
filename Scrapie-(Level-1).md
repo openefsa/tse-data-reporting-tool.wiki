@@ -37,8 +37,8 @@ Here are listed all the columns for the SCRAPIE aggregated data:
   * not infected
 * **_PSUId_**, not applicable for Scrapie
 * **_Negative_**, it refers to the total number (within the month) of negative animals
-* **_Positive*_*, it refers to the total number (within the month) of animals considered as positive cases.
+* **_Positive_**, it refers to the total number (within the month) of animals considered as positive cases.
 * **_Inconclusive_**, it refers to the total number (within the month) of animals considered as inconclusive cases.
-* Tested, automatically updated with the sum of the values entered in the fields ‘Negative’, ‘Positive’ and ‘Inconclusive’
+* Tested, automatically updated with the sum of the values entered in the fields "Negative", "Positive" and "Inconclusive"
 * **_Unsuitable_**, the value present in this field it is assumed as the number of samples which haven't been tested and hence it is not included into the sum calculation under the "Tested" column
 * **ProgID**, this field (not editable) is automatically generated and identifies a unique combination of previous variables.
