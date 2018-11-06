@@ -1,9 +1,9 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-In order to complete level 1 for Scrapie (sheep and goats), countries need to fill in the following columns (text in bold refers to mandatory fields) and provide aggregated data calculated as specified in the Scrapie data preparation [page](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Scrapie-Data):
+In order to complete level 1 for Scrapie (sheep and goats), countries need to fill in the following columns (text in bold refers to mandatory fields which are represented with the asterisk symbol (*) aside the field name in the tool) and provide aggregated data calculated as specified in the Scrapie data preparation [page](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Scrapie-Data):
 
 * Data check, this field is not editable and contain error/warning messages which guide the user during the editing
-* Type, this field is not editable and it is pre-populated with ‘monitoring of SCRAPIE’
+* **Type**, this field is not editable and it is pre-populated with ‘monitoring of SCRAPIE’
 * **Species**, in this field it is possible to select one of the following options:
   * Sheep (Ovis aries L.)
   * Goat (Capra aegragus hircus L.$ Capra hircus L.)
@@ -23,7 +23,7 @@ In order to complete level 1 for Scrapie (sheep and goats), countries need to fi
   * SHC: slaughtered for human consumption at abattoir and home kills for human
   * NSHC: not slaughtered for human consumption
 
-* Sex, is not editable and it is pre-populated with ‘mixed females and males’
+* **Sex**, is not editable and it is pre-populated with ‘mixed females and males’
 * **First test type**, editable and automatically pre-filled with the test type selected during the [Preferences](Preferences) set up
 * **First test**, editable and automatically pre-filled with the test selected during the [Preferences](Preferences) set up
 * **Herd/Flock status**, editable (pre filled with ‘not infected’). Available options are:
