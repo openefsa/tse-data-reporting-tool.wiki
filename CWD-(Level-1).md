@@ -1,9 +1,9 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-In order to complete level 1 for CWD (cervids), countries need to fill in the following columns (text in bold refers to mandatory fields) and provide aggregated data calculated as specified in the Scrapie data preparation [page](https://github.com/openefsa/TSE-data-reporting-tool/wiki/CWD-Data):
+In order to complete level 1 for CWD (cervids), countries need to fill in the following columns (text in bold refers to mandatory fields which are represented with the asterisk symbol (*) aside the field name in the tool) and provide aggregated data calculated as specified in the Scrapie data preparation [page](https://github.com/openefsa/TSE-data-reporting-tool/wiki/CWD-Data):
 
 * Data check, this field is not editable and contain error/warning messages which guide the user during the editing
-* Type, this field is not editable and it is pre-populated with ‘monitoring of CWD’
+* **Type**, this field is not editable and it is pre-populated with ‘monitoring of CWD’
 * **Species**, in this field it is possible to select one of the following options (please contact zoonoses support to require other species to be included in the list):
   * European moose (Alces alces)
   * Fallow deer (Dama dama L.)
@@ -31,7 +31,7 @@ In order to complete level 1 for CWD (cervids), countries need to fill in the fo
   * NSHC: not slaughtered for human consumption
 
 
-* _Sex_, mandatory or not depending the value of _CWD Extended Context_ in the [Preferences](Preferences)
+* **Sex**, editable field set by default with the value selected in the [Preferences](Preferences) in case a CWD record is created otherwise pre-filled with "Mixed females and males" 
 * **First test type**, editable and automatically pre-filled with the test type selected during the [Preferences](Preferences) set up
 * **First test**, editable and automatically pre-filled with the test selected during the [Preferences](Preferences) set up
 * Herd/Flock status, not applicable for CWD aggregated data
