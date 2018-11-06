@@ -9,9 +9,29 @@ In order to prepare BSE data, countries need to produce (by querying their respe
 
 The query needs to ’group by’ tested animals according the following variables (see also the [context definition](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)): Country, Sampling year, Sampling month, Species, Age class, Target group, First test type, First test.
 
-The possible target groups are: HS (healthy slaughtered at abattoir and home killed for human consumption), FS (fallen stock), EM (eradication measures), AM (clinical signs at ante mortem), ES (emergency slaughter), SUS (clinical suspect animals).
+The possible target groups are: 
+* HS (healthy slaughtered at abattoir and home killed for human consumption)
+* FS (fallen stock)
+* EM (eradication measures)
+* AM (clinical signs at ante mortem)
+* ES (emergency slaughter)
+* SUS (clinical suspect animals).
 
-The possible age classes are: ‘<24 months’, ‘24-35 months’, ‘36-47 months’, ‘48-59 months’, ‘60-71 months’, ‘72-83 months’, ‘84-95 months’, ‘96-107 months’, ‘108-119 months’, ‘120-131 months’, ‘132-143 months’, ‘144-155 months’, ‘>=156 months’.
+The possible age classes are: 
+* <24 months
+* 24-35 months
+* 36-47 months
+* 48-59 months
+* 60-71 months
+* 72-83 months
+* 84-95 months
+* 96-107 months
+* 108-119 months
+* 120-131 months
+* 132-143 months
+* 144-155 months
+* \>=156 months
+* Unknown
 
 The husbandry system is always supposed to be "farmed".
 
