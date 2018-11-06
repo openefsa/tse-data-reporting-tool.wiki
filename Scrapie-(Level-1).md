@@ -26,7 +26,7 @@ In order to complete level 1 for Scrapie (sheep and goats), countries need to fi
 * Sex, is not editable and it is pre-populated with ‘mixed females and males’
 * **First test type**, editable and automatically pre-filled with the test type selected during the [Preferences](Preferences) set up
 * **First test**, editable and automatically pre-filled with the test selected during the [Preferences](Preferences) set up
-* **Herd status**, editable (pre filled with ‘not infected’). Available options are:
+* **Herd/Flock status**, editable (pre filled with ‘not infected’). Available options are:
   * infected
   * not infected
 * PSUId, not applicable for Scrapie
