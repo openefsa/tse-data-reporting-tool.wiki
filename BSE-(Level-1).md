@@ -20,7 +20,7 @@ Here are listed all the columns for the BSE aggregated data:
   * Hybrids of genera Bison, Bos, Poëphagus 
   * Water buffalo (Bubalus bubalis)
 
-* **_Farmed/Wild_**, the field, pre-populated with "Farmed", is editable only if a record of CWD or BSE (other species) is present
+* **_Husbandry system_**, the field, pre-populated with "Farmed", is editable only if a record of CWD or BSE (other species) is present
 * **_Age class_**, possible values are:
   * <24 months
   * 24-35 months
