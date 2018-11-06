@@ -11,7 +11,7 @@ When creating a new entry for the "Random Genotyping" group of disease, the "Dat
 * Sex, this field is pre-populated with "Mixed females and males"
 * First test type, this field is pre-populated with "Not applicable"
 * First test, this field is pre-populated with "Not applicable"
-* Herd status, this field is pre-filled with the "Non infected"
+* Herd/Flock status, this field is pre-filled with the "Non infected"
 * PSUId, this field is pre-populated with "Not applicable"
 * Negative, this field is pre-populated with "Not applicable"
 * Positive, this field is pre-populated with "Not applicable"
