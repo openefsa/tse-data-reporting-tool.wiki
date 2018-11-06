@@ -15,7 +15,7 @@ In order to complete level 1 for BSE, countries need to fill in the following co
   * Water buffalo (Bubalus bubalis)
 
 * Husbandry system, the field is not editable and pre-populated with ‘Farmed’
-* **Age** class, possible values are:
+* **Age class** class, possible values are:
   * <24 months
   * 24-35 months
   * 36-47 months
