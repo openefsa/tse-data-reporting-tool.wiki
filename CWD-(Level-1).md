@@ -3,7 +3,7 @@
 In order to complete level 1 for CWD (cervids), countries need to fill in the following columns (text in bold refers to mandatory fields which are represented with the asterisk symbol (*) aside the field name in the tool) and provide aggregated data calculated as specified in the Scrapie data preparation [page](https://github.com/openefsa/TSE-data-reporting-tool/wiki/CWD-Data):
 
 * Data check, this field is not editable and contain error/warning messages which guide the user during the editing
-* **Type**, this field is not editable and it is pre-populated with ‘monitoring of CWD’
+* **Type**, this field is not editable and it is pre-populated with the "monitoring of CWD" option
 * **Species**, in this field it is possible to select one of the following options (please contact zoonoses support to require other species to be included in the list):
   * European moose (Alces alces)
   * Fallow deer (Dama dama L.)
