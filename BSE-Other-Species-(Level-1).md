@@ -50,7 +50,7 @@ In order to complete level 1 for BSE, countries need to fill in the following co
   * HSNHC: hunted/slaughtered not fit for human consumption 
   * HSHC: hunted/slaughtered fit for human consumption
 
-* **Sex**, editable field set by default with the value selected in the [Preferences](Preferences) in case a CWD record is created otherwise pre-filled with "Mixed females and males"
+* **Sex**, editable field set by default with the value selected in the [Preferences](Preferences) in case a CWD record has been created otherwise pre-filled with "Mixed females and males"
 * **First test type**, editable and automatically pre-filled with the test type selected during the [Preferences](Preferences) set up
 * **First test**, editable and automatically pre-filled with the test selected during the [Preferences](Preferences) set up
 * Herd/Flock status, not applicable for BSE aggregated data 
