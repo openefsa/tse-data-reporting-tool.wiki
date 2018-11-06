@@ -3,7 +3,7 @@
 In order to complete level 1 for BSE, countries need to fill in the following columns (text in bold refers to mandatory fields) and provide aggregated data calculated as specified in the BSE data preparation [page](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-Data):
 
 * Data check, this field is not editable and contain error/warning messages which guide the user during the editing
-* Type, this field is not editable and it is pre-populated with ‘monitoring of BSE’
+* **Type**, this field is not editable and it is pre-populated with ‘monitoring of BSE’
 * **Species**, automatically filled with ‘Cattle (Bos Taurus Bojanus)’. Please note that this field is editable and can be changed by choosing one of the following species (please contact zoonoses support to require other species to be included in the list):
   * African buffalo (Syncerus caffer Sparrman)
   * American buffalo (Bison bison L.)
@@ -39,7 +39,7 @@ In order to complete level 1 for BSE, countries need to fill in the following co
   * ES:  emergency slaughter
   * SUS: clinical suspect animals
 
-* Sex, is not editable and it is pre-populated with ‘mixed females and males’
+* **Sex**, is not editable and it is pre-populated with ‘mixed females and males’
 * **First test type**, editable and automatically pre-filled with the test type selected during the [Preferences](Preferences) set up
 * **First test**, editable and automatically pre-filled with the test selected during the [Preferences](Preferences) set up
 * Herd/Flock status, not applicable for BSE aggregated data 
