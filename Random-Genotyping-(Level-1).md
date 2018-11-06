@@ -5,7 +5,7 @@ When creating a new entry for the "Random Genotyping" group of disease, the "Dat
 * Data check, in this field are printed different warning messages which guide the user during the record data insertion 
 * Type, it is pre-populated with the "random genotyping" option
 * Species, pre-populated with "Sheep (Ovis aries L.)"
-* Farmed/Wild, this field is pre-populated with "Farmed"
+* Husbandry system, this field is pre-populated with "Farmed"
 * Age class, this field is pre-populated with "Not applicable"
 * Target, this field is pre-populated with "Not applicable"
 * Sex, this field is pre-populated with "Mixed females and males"
