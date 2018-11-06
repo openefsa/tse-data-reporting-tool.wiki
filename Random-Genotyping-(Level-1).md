@@ -6,7 +6,7 @@ When creating a new entry for the "Random Genotyping" group of disease, the "Dat
 * Type, it is pre-populated with the "random genotyping" option
 * Species, pre-populated with "Sheep (Ovis aries L.)"
 * Farmed/Wild, this field is pre-populated with "Farmed"
-* Age, this field is pre-populated with "Not applicable"
+* Age class, this field is pre-populated with "Not applicable"
 * Target, this field is pre-populated with "Not applicable"
 * Sex, this field is pre-populated with "Mixed females and males"
 * First test type, this field is pre-populated with "Not applicable"
