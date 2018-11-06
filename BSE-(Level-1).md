@@ -42,7 +42,7 @@ In order to complete level 1 for BSE, countries need to fill in the following co
 * Sex, is not editable and it is pre-populated with ‘mixed females and males’
 * **First test type**, editable and automatically pre-filled with the test type selected during the [Preferences](Preferences) set up
 * **First test**, editable and automatically pre-filled with the test selected during the [Preferences](Preferences) set up
-* Herd status, not applicable for BSE aggregated data 
+* Herd/Flock status, not applicable for BSE aggregated data 
 * PSUId, not applicable for BSE
 * **Negative**, it refers to the total number (within the month) of negative animals
 * **Positive**, it refers to the total number (within the month) of animals considered as positive cases.
