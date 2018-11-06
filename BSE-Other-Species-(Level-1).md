@@ -1,9 +1,9 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-In order to complete level 1 for BSE, countries need to fill in the following columns (text in bold refers to mandatory fields) and provide aggregated data calculated similarly as specified in the BSE data preparation [page](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-Data):
+In order to complete level 1 for BSE, countries need to fill in the following columns (text in bold refers to mandatory fields which are represented with the asterisk symbol (*) aside the field name in the tool) and provide aggregated data calculated similarly as specified in the BSE data preparation [page](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-Data):
 
 * Data check, this field is not editable and contain error/warning messages which guide the user during the editing
-* Type, this field is not editable and it is pre-populated with ‘monitoring of BSE (other species)’
+* **Type**, this field is not editable and it is pre-populated with the "monitoring of BSE (other species)" option
 * **Species**, automatically filled with ‘Cattle (Bos Taurus Bojanus)’. Please note that this field is editable and can be changed by choosing one of the following species (please contact zoonoses support to require other species to be included in the list):
   * Squirrels (as animal) Sciuridae(family)
   * Cat (as animal) Felis catus
@@ -50,7 +50,7 @@ In order to complete level 1 for BSE, countries need to fill in the following co
   * HSNHC: hunted/slaughtered not fit for human consumption 
   * HSHC: hunted/slaughtered fit for human consumption
 
-* Sex, is not editable and it is pre-populated with ‘mixed females and males’
+* **Sex**, editable field set by default with the value selected in the [Preferences](Preferences) in case a CWD record is created otherwise pre-filled with "Mixed females and males"
 * **First test type**, editable and automatically pre-filled with the test type selected during the [Preferences](Preferences) set up
 * **First test**, editable and automatically pre-filled with the test selected during the [Preferences](Preferences) set up
 * Herd/Flock status, not applicable for BSE aggregated data 
