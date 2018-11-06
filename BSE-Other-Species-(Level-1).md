@@ -25,7 +25,7 @@ Here are listed all the columns for the BSE(Other species) aggregated data:
   * Oryx antelopes (as animal) Oryx spp
   * Eland (as animal) Taurotragus oryx
 
-* **_Farmed/Wild_**, the field, pre-populated with "Farmed", is editable only if a record of CWD or BSE (other species) is present
+* **_Husbandry system_**, the field, pre-populated with "Farmed", is editable only if a record of CWD or BSE (other species) is present
 * **_Age class_**, possible values are:
   * <24 months
   * 24-35 months
