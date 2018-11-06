@@ -34,7 +34,7 @@ In order to complete level 1 for CWD (cervids), countries need to fill in the fo
 * _Sex_, mandatory or not depending the value of _CWD Extended Context_ in the [Preferences](Preferences)
 * **First test type**, editable and automatically pre-filled with the test type selected during the [Preferences](Preferences) set up
 * **First test**, editable and automatically pre-filled with the test selected during the [Preferences](Preferences) set up
-* Herd status, not applicable for CWD aggregated data
+* Herd/Flock status, not applicable for CWD aggregated data
 * _PSUId_, mandatory or not depending the value of _CWD Extended Context_ in the [Preferences](Preferences)
 * **Negative**, it refers to the total number (within the month) of negative animals
 * **Positive**, it refers to the total number (within the month) of animals considered as positive cases.
