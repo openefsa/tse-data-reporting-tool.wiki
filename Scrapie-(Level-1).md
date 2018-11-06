@@ -9,7 +9,7 @@ In order to complete level 1 for Scrapie (sheep and goats), countries need to fi
   * Goat (Capra aegragus hircus L.$ Capra hircus L.)
 
 * Husbandry system, the field is not editable and pre-populated with ‘Farmed’
-* **Age class** class, possible values are:
+* **Age class**, possible values are:
   * <18 months
   * 18-47 months
   * \>=48 months
