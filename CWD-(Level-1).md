@@ -23,7 +23,7 @@ Here are listed all the columns for the CWD aggregated data:
   * White-tailed deer (Odocoileus virginianus)
   * Wild forest reindeer (Rangifer tarandus fennicus)
 
-* **_Farmed/Wild_**, the field, pre-populated with "Farmed", is editable only if a record of CWD or BSE (other species) is present
+* **_Husbandry system_**, the field, pre-populated with "Farmed", is editable only if a record of CWD or BSE (other species) is present
 * **_Age class_**, possible values are:
   * <12 months
   * \>=12 months
