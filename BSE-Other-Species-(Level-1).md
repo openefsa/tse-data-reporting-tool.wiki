@@ -1,6 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-In order to complete level 1 for BSE(Other species), countries need to fill in the following columns and provide aggregated data calculated similarly as specified in the BSE data preparation [page](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-Data).
+In order to complete Aggregated Data (level 1) for BSE (Other species), countries need to fill in the following columns and provide aggregated data calculated similarly as specified in the BSE data preparation [page](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-Data).
 
 Please note that there are 3 types of group of columns:
 * **Mandatory** (Bold font) columns which are represented with the asterisk symbol (*) aside each column header in the tool.
