@@ -7,7 +7,9 @@ In order to prepare CWD data, countries need to produce (by querying their respe
 * the _**total number of tested animals**_ (which is the sum of previous figures); 
 * the number of _**unsuitable samples**_ (i.e. samples which were considered not suitable for testing, and for this reason not concurring in defining the total number of tested animals).
 
-The query needs to ’group by’ tested animals according the following variables (see also the [context definition](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)): Country, Sampling year, Sampling month, Species, Age class, Target group, First test type, First test, Husbandry system (farmed, wild or semi-domesticated) and, if applicable, also Sex and Primary Sampling Unit.
+The query needs to "group by" tested animals according the following variables (see also the [context definition](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)): Country, Sampling year, Sampling month, Species, Age class, Target group, First test type, First test, Husbandry system (farmed, wild or semi-domesticated) and, if applicable, also Sex and Primary Sampling Unit.
+
+_Please note that the "Sex" and "Primary Sampling Unit" variables are mandatory for the six MS which are: Estonia, Finland, Latvia, Lithuania, Poland and Sweden._
 
 The possible target groups are: 
 * SUS (clinical suspect animals)
