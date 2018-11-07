@@ -9,12 +9,11 @@ In order to prepare Scrapie data, countries need to produce (by querying their r
 
 The query needs to ’group by’ tested animals according the following variables (see also the [context definition](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)): Country, Sampling year, Sampling month, Species, Age class, Target group, First test type, First test, Herd/Flock status.
 
-The possible target groups are: 
-* EM (eradication measures)
-* AM (clinical signs at ante mortem)
-* SUS (clinical suspect animals)
-* SHC (slaughtered for human consumption at abattoir and home kills for human consumption)
-* NSHC (not slaughtered for human consumption).
+The possible options for species are:
+* Sheep (Ovis aries L.)
+* Goat (Capra aegragus hircus L.$ Capra hircus L.)
+
+The husbandry system is always supposed to be "farmed".
 
 The possible age classes are: 
 * <18 months
@@ -23,7 +22,16 @@ The possible age classes are:
 * \>=18 months
 * Unknown (not recommended)
 
-The husbandry system is always supposed to be "farmed".
+The possible target groups are: 
+* EM (eradication measures)
+* AM (clinical signs at ante mortem)
+* SUS (clinical suspect animals)
+* SHC (slaughtered for human consumption at abattoir and home kills for human consumption)
+* NSHC (not slaughtered for human consumption).
+
+The options for the Herd/Flock status are:
+  * infected
+  * not infected
 
 As an example, the outcome of the query could look like Figure below:
 
