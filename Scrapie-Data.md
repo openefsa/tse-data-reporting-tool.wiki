@@ -40,8 +40,9 @@ As an example, the outcome of the query could look like Figure below:
     <img src="images/level1_Scarpie.png" alt="Image"/>
 </p>
 
-This is an example of data set for Italy for the year 2018 to be prepared for submission of Level 1 for scrapie in sheep in the TSE submission tool. The record shaded in grey contain positive animals (in total 14 animals detected in February (2), March (4), June (5) and May (3)). At least for these animals, additional variables need to be completed during the entry of the individual sample (level 2) data and during the entry of the tests results (level 3) data.
-Having the summary of your raw data as shown would facilitate the data entry at level 1 for Scrapie.
+This is an example of data set for Italy for the year 2018 to be prepared for submission of the Aggregated data (level 1) for scrapie in sheep in the TSE submission tool. The record shaded in grey contain positive animals (in total 14 animals detected in February (2), March (4), June (5) and May (3)). At least for these animals, additional variables need to be completed during the entry of the Sample level data (level 2) and during the entry of the Analytical test results (level 3) data.
+
+Having the summary of your raw data as shown would facilitate the data entry at Aggregated data (level 1) for Scrapie.
 
 
 <p align="right">
