@@ -1,6 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-When creating a new entry for the "Random Genotyping" group of disease, the "Data check" field automatically shows the message "Add samples info". The fields for this group **_are not editable_** and are:
+When creating a new entry in Aggregated Data (level 1) for the "Random Genotyping" group of disease, the "Data check" field automatically shows the message "Add samples info". The fields for this group **_are not editable_** and are:
 
 * Data check, in this field are printed different warning messages which guide the user during the record data insertion 
 * Type, it is pre-populated with the "random genotyping" option
