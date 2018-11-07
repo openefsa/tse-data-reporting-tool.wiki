@@ -40,10 +40,7 @@ _Please note that if it is not possible to find the desired specific value/s in 
 Here are listed all the fields present into the Sample Level Data (Level 2) form:
 
 * _Sample/case assessment_, it is the final evaluation of the case after discriminatory testing. In case the discriminatory testing has not been performed (as an example because the MS referred the sample to the NRL of a different country or to the EURL) or, according to the [testing schemes](TSETestingSchemes) a precise typing is pending further analyses from EURL, the evaluation might be _**Inconclusive**_.
-
-Please note that once received the final results, the country shall update the related monthly report. For this reason, a monthly report cannot be considered in its final version until it contains one or more inconclusive cases. It is the responsibility of the reporting country to update the final assessment in the corresponding report during the reporting period (until 30 March of following year) so as to avoid mismatch in the number of cases between years. Nevertheless, EFSA will periodically ask reporting countries to update reports containing inconclusive status
-
-_Please note that this field cannot be specified for random genotyping data._
+Please note that once received the final results, the country shall update the related monthly report. For this reason, a monthly report cannot be considered in its final version until it contains one or more inconclusive cases. It is the responsibility of the reporting country to update the final assessment in the corresponding report during the reporting period (until 30 March of following year) so as to avoid mismatch in the number of cases between years. Nevertheless, EFSA will periodically ask reporting countries to update reports containing inconclusive status. _Please note that this field cannot be specified for random genotyping data._
 
 * **Sample ID**, it is the unique Id assigned to the sample at country level. If the Sample ID is considered to be confidential, an alternative ID can be provided by the country, stated that the data provider owns a mapping table of these alternative IDs respect to the original Sample IDs (i.e., it is responsibility of the MS to provide information which can be traced).
 
