@@ -36,7 +36,8 @@ As an example, the outcome of the query could look like Figure below:
 </p>
 
 This is an example of data set for Sweden for the year 2018 to be prepared for submission of Aggregated data (level 1) for CWD in the TSE submission tool. The record shaded in grey contains a positive animal (one Reindeer tested in June from road kill). At least for these animals, additional variables need to be completed during the entry of Sample level data (level 2) and during the entry of the Analytical test results (level 3) data.
-Having the summary of your raw data as shown would facilitate the data entry at level 1 for CWD.
+
+Having the summary of your raw data as shown would facilitate the data entry in the Aggregated data level for CWD.
 
 
 <p align="right">
