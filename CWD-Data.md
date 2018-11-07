@@ -9,11 +9,22 @@ In order to prepare CWD data, countries need to produce (by querying their respe
 
 The query needs to ’group by’ tested animals according the following variables (see also the [context definition](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)): Country, Sampling year, Sampling month, Species, Age class, Target group, First test type, First test, Husbandry system (farmed, wild or semi-domesticated) and, if applicable, also Sex and Primary Sampling Unit.
 
-The possible target groups are: SUS (clinical suspect animals), RK (road/predator killed) – only applicable for wild animals, FC (fallen/culled), HSNHC (hunted/slaughtered not fit for human consumption), HSHC (hunted/slaughtered fit for human consumption).
+The possible target groups are: 
+* SUS (clinical suspect animals)
+* RK (road/predator killed) – only applicable for wild animals
+* FC (fallen/culled)
+* HSNHC (hunted/slaughtered not fit for human consumption)
+* HSHC (hunted/slaughtered fit for human consumption).
 
-The possible age classes are: 'Unknown', ‘<12 months’, ‘>=12 months’.
+The possible age classes are: 
+* <12 months
+* \>=12 months
+* Unknown
 
-The husbandry system options are: 'Farmed', ‘Semi-domesticated’, ‘wild’.
+The husbandry system options are: 
+* Farmed
+* Semi-domesticated
+* wild.
 
 As an example, the outcome of the query could look like Figure below:
 
