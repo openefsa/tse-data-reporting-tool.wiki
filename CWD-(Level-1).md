@@ -1,6 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-In order to complete level 1 for CWD (cervids), countries need to fill in the following columns and provide aggregated data calculated as specified in the Scrapie data preparation [page](https://github.com/openefsa/TSE-data-reporting-tool/wiki/CWD-Data).
+In order to complete Aggregated Data (level 1) for CWD (cervids), countries need to fill in the following columns and provide aggregated data calculated as specified in the Scrapie data preparation [page](https://github.com/openefsa/TSE-data-reporting-tool/wiki/CWD-Data).
 
 Please note that there are 3 types of group of columns:
 * **Mandatory** (Bold font) columns which are represented with the asterisk symbol (*) aside each column header in the tool.
