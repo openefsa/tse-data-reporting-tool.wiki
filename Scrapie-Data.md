@@ -7,11 +7,21 @@ In order to prepare Scrapie data, countries need to produce (by querying their r
 * the _**total number of tested animals**_ (which is the sum of previous figures); 
 * the number of _**unsuitable samples**_ (i.e. samples which were considered not suitable for testing, and for this reason not concurring in defining the total number of tested animals).
 
-The query needs to ’group by’ tested animals according the following variables (see also the [context definition](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)): Country, Sampling year, Sampling month, Species, Age class, Target group, First test type, First test, Herd status.
+The query needs to ’group by’ tested animals according the following variables (see also the [context definition](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)): Country, Sampling year, Sampling month, Species, Age class, Target group, First test type, First test, Herd/Flock status.
 
-The possible target groups are: EM (eradication measures), AM (clinical signs at ante mortem), SUS (clinical suspect animals), SHC (slaughtered for human consumption at abattoir and home kills for human consumption), NSHC (not slaughtered for human consumption).
+The possible target groups are: 
+* EM (eradication measures)
+* AM (clinical signs at ante mortem)
+* SUS (clinical suspect animals)
+* SHC (slaughtered for human consumption at abattoir and home kills for human consumption)
+* NSHC (not slaughtered for human consumption).
 
-The possible age classes are: 'Unknown' (not recommended), ‘<18 months’, ‘>=18 months’ (not recommended), ‘18-47 months’, ‘>=48 months’’.
+The possible age classes are: 
+* <18 months
+* 18-47 months
+* \>=48 months
+* \>=18 months
+* Unknown (not recommended)
 
 The husbandry system is always supposed to be "farmed".
 
