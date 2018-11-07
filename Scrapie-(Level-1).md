@@ -32,7 +32,7 @@ Here are listed all the columns for the SCRAPIE aggregated data:
 * **Sex**, editable field set by default with the value selected in the [Preferences](Preferences) in case a CWD record has been created otherwise pre-filled with "Mixed females and males"
 * **_First test type_**, editable and automatically pre-filled with the test type selected during the [Preferences](Preferences) set up
 * **_First test_**, editable and automatically pre-filled with the test selected during the [Preferences](Preferences) set up
-* **Husbandry system**, editable (pre filled with "not infected"). Available options are:
+* **Herd/Flock status**, editable (pre filled with "not infected"). Available options are:
   * infected
   * not infected
 * **_PSUId_**, not applicable for Scrapie
