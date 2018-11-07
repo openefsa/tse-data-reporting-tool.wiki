@@ -4,7 +4,7 @@
     <img src="images/5-preparation.svg" alt="Image"/>
 </p>
 
-The tool aims to minimize the need to re-type the same information more than once and the user is guided through the different levels, which are: Aggregated Data, Sample Level Data and Analytical Test Results.
+The tool aims to minimize the need to re-type the same information more than once and the user is guided through the different levels, which are: Aggregated Data (Level 1), Sample Level Data (Level 2) and Analytical Test Results (Level 3).
 
 _Please note that if data are available in electronic format in a centralized database within the MS, we suggest you to implement, in collaboration with your IT department, an automatic procedure for the creation of XML files and their upload to DCF. The source code of the TSE data reporting tool is made available in GitHub and can be freely re-used and modified as needed._ 
 
