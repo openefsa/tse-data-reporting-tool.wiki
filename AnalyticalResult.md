@@ -1,11 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-## Opening the Analitycal results form
-
-![CasesLevel](images/CasesLevel.png)
-
-After completing a row in the [case/sample data](CaseLevel) form, by filling in all the mandatory fields, the _Data check_ column shows _**Add tests details**_.
-Right click on that cell and select _**Open analitycal results form**_.
+In order to open the Analytical Test Results (Level 3) form, complete all the required fields for the specific record created in the [Sample Level Data](CaseLevel) (the _Data check_ column shows the _**Add tests details**_ message) and then right click on the record and select the _**Open analitycal results form**_ option.
 
 ![AutoInitResults](images/AutoInitResults.png)
 
