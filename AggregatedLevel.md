@@ -2,7 +2,7 @@
 
 # Aggregated data form
 
-In order to create a new record into the Aggregated Data level, select from the drop down menu, situated just aside the label _**"Add data related to"**_ one of the five group of disease:
+In order to create a new record into the Aggregated Data (level 1), select from the drop down menu, situated just aside the label _**"Add data related to"**_ one of the five group of disease:
 
 * monitoring of BSE
 * monitoring of SCRAPIE;
