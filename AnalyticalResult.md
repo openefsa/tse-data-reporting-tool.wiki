@@ -30,17 +30,19 @@ Please fill in all the required information (elements in _**bold**_ are mandator
 _Please note that if it is not possible to find the desired specific value/s in the drop-down lists contact zoonoses_support@efsa.europa.eu._
 
 Here are listed all the fields present into the Analytical Test Results (level 3) form:
-* **res ID**, represents the _result ID_ of the specific record and it is automatically assigned by the tool. Please note that this field is is editable. It shall contain the unique Id assigned to the test at country level (if available)
+* **Res ID**, represents the _result ID_ of the specific record and it is automatically assigned by the tool. Please note that this field is is editable. It shall contain the unique Id assigned to the test at country level (if available)
 
 * **Test type**, it is the type of the test executed
 
 * **Test**, represents the test executed
 
-* **Test Result**, it is the result of the test
+* _Test Result_, it is the result of the test
 
 * **Year of analysis**, it is the year of execution of the test
 
-* **Allele 1** and **Allele 2**, these fields store the description of the allele. Please note that these are mandatory for genotyping (use "ZZZZ" in case the genotyping test was not able to provide an interpretable result).
+* **Portion**, portion of the inserted analysis
+
+* _Allele 1_ and _Allele 2_, these fields store the description of the allele. Please note that these are conditionally mandatory for genotyping (use "ZZZZ" in case the genotyping test was not able to provide an interpretable result).
 
 Once completed the data editing, simply close the forms clicking on the X in the top right corner of the windows.
 
