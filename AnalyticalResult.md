@@ -9,49 +9,39 @@ In order to open the Analytical Test Results (Level 3) form, complete all the re
 The tool will automatically creates a row for each tests which migth have been executed, according to the [testing schemes](TSETestingSchemes).
 
 <p align="center">
-    <img src="images/AutoInitResults.png" alt="Image"/>
+    <img src="images/AutoInitResults2.png" alt="Image"/>
 </p>
-![AutoInitResults2](images/AutoInitResults2.png)
 
 The user is warned to carefully _**check predefined results to ensure that the list reflects the real sequence of tests executed on the samples**_.
 
 On the top of the form, the tool shows the information related to the sample.
 
-![Results](images/Results.png)
+<p align="center">
+    <img src="images/Results.png" alt="Image"/>
+</p>
 
 The user can delete records by selecting them and by right clicking on the selection choosing _**Delete records**_.
 To add new records click on the _**New row**_ button.
 
 It is possible also to add rows for samples which have been assessed as _Negative_.
 
-Please fill in all the required information (elements in _**bold and italic**_ are mandatory or mandatory under ceratin conditions).
-If it is not possible to find desired values in the selectable dropdown lists, please contact zoonoses_support@efsa.europa.eu.
+Please fill in all the required information (elements in _**bold**_ are mandatory and represented in the tool with the asterisk symbol (*) just aside the header name, conditionally mandatory fields instead are written using the _Italic_ font and represented with the tilde symbol (~) aside the header name).
 
-* **res ID**
+_Please note that if it is not possible to find the desired specific value/s in the drop-down lists contact zoonoses_support@efsa.europa.eu._
 
-It is the _**result ID**_ and it is automatically assigned by the tool but it is editable. It shall contain the Id univocally assigned to the test at country level, if available.
+Here are listed all the fields present into the Analytical Test Results (level 3) form:
+* **res ID**, represents the _result ID_ of the specific record and it is automatically assigned by the tool. Please note that this field is is editable. It shall contain the unique Id assigned to the test at country level (if available)
 
-* **Test type**
+* **Test type**, it is the type of the test executed
 
-It is the type of the test executed.
+* **Test**, represents the test executed
 
-* **Test**
+* **Test Result**, it is the result of the test
 
-It is the test executed.
+* **Year of analysis**, it is the year of execution of the test
 
-* **Test Result**
+* **Allele 1** and **Allele 2**, these fields store the description of the allele. Please note that these are mandatory for genotyping (use "ZZZZ" in case the genotyping test was not able to provide an interpretable result).
 
-It is the result of the test.
-
-* **Year of analysis**
-
-It is the year of execution of the test.
-
-* **Allele 1** and **Allele 2**
-
-These fields store the description of the allele. Mandatory for genotyping. Use 'ZZZZ' in case the genotyping test was not able to provide an interpretable result.
-
-## Going back to the main page
 Once completed the data editing, simply close the forms clicking on the X in the top right corner of the windows.
 
 
