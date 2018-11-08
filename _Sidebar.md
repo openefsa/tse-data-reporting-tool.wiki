@@ -20,7 +20,7 @@
     * [Scrapie (sheep and goats)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/SCRAPIE-(Level-1))
     * [CWD (cervids)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/CWD-(Level-1))
     * [Random Genotyping (sheep)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Random-Genotyping-(Level-1))
-    * [Monitoring of TSEs (other species)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-Other-Species-(Level-1))
+    * [Monitoring of TSE (other species)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-Other-Species-(Level-1))
   * [Sample Level Data<br/>Level 2](https://github.com/openefsa/TSE-data-reporting-tool/wiki/CaseLevel)
     * [BSE (cattle)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-(Level-2))
     * [Scrapie (sheep and goats)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/SCRAPIE-(Level-2))
