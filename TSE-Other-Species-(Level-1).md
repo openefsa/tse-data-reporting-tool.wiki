@@ -1,16 +1,16 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-In order to complete Aggregated Data (level 1) for BSE (Other species), countries need to fill in the following columns and provide aggregated data calculated similarly as specified in the BSE data preparation [page](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-Data).
+In order to complete Aggregated Data (level 1) for TSE (Other species), countries need to fill in the following columns and provide aggregated data calculated similarly as specified in the BSE data preparation [page](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-Data).
 
 Please note that there are 3 types of group of columns:
 * **Mandatory** (Bold font) columns which are represented with the asterisk symbol (*) aside each column header in the tool.
 * **Conditional mandatory** (Bold and Italic font), these columns are mandatory in certain conditions and are represented with the tilde symbol (~) aside the field name in the tool.
 * **Non Mandatory** all the rest of the fields which have not special symbol in the header name.
 
-Here are listed all the columns for the BSE(Other species) aggregated data:
+Here are listed all the columns for the TSE (Other species) aggregated data:
 * Data check, this field is not editable and contain error/warning messages which guide the user during the editing
-* **Type**, this field is not editable and it is pre-populated with the "monitoring of BSE (other species)" option
-* **_Species_**, automatically filled with "Cattle (Bos Taurus Bojanus)". Please note that this field is editable and can be changed by choosing one of the following species (please contact zoonoses support to require other species to be included in the list):
+* **Type**, this field is not editable and it is pre-populated with the "monitoring of TSE (other species)" option
+* **_Species_**, this field is editable and can be changed by choosing one of the following species (please contact zoonoses support to require other species to be included in the list):
   * Squirrels (as animal) Sciuridae(family)
   * Cat (as animal) Felis catus
   * Cheetahs (as animal) Acinonyx jubatus
@@ -25,7 +25,8 @@ Here are listed all the columns for the BSE(Other species) aggregated data:
   * Oryx antelopes (as animal) Oryx spp
   * Eland (as animal) Taurotragus oryx
 
-* **_Husbandry system_**, the field, pre-populated with "Farmed", is editable only if a record of CWD or BSE (other species) is present
+* **_Husbandry system_**, the field, pre-populated with "Farmed", is editable.
+
 * **_Age class_**, possible values are:
   * <24 months
   * 24-35 months
@@ -40,7 +41,7 @@ Here are listed all the columns for the BSE(Other species) aggregated data:
   * 132-143 months
   * 144-155 months
   * \>=156 months
-  * Unknown
+  * Unknown (not recommended)
 
 * **_Target group_**, available options are:
   * HS:  healthy slaughtered at abattoir and home killed for human consumption
