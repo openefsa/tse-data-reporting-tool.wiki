@@ -31,7 +31,7 @@ The possible age classes are:
 * 132-143 months
 * 144-155 months
 * \>=156 months
-* Unknown
+* Unknown (not recommended)
 
 The husbandry system is always supposed to be "farmed".
 
