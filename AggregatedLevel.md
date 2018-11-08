@@ -7,8 +7,8 @@ In order to create a new record into the Aggregated Data (level 1), select from 
 * monitoring of BSE
 * monitoring of SCRAPIE;
 * monitoring of CWD
-* random genotyping result data
-* monitoring of BSE (other species) 
+* random genotyping
+* monitoring of TSE (other species) 
 
 
 <p align="center">
