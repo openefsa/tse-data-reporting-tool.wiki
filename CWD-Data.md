@@ -26,7 +26,7 @@ The possible age classes are:
 The husbandry system options are: 
 * Farmed
 * Semi-domesticated
-* wild.
+* Wild.
 
 As an example, the outcome of the query could look like Figure below:
 
