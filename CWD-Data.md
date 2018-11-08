@@ -21,7 +21,7 @@ The possible target groups are:
 The possible age classes are: 
 * <12 months
 * \>=12 months
-* Unknown (not recommended)
+* Unknown (not recommended for farmed animals)
 
 The husbandry system options are: 
 * Farmed
