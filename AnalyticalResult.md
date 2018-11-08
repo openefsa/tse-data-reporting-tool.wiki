@@ -42,7 +42,7 @@ Here are listed all the fields present into the Analytical Test Results (level 3
 
 * **Portion**, portion of the inserted analysis
 
-* _Allele 1_ and _Allele 2_, these fields store the description of the allele. Please note that these are conditionally mandatory for genotyping (use "ZZZZ" in case the genotyping test was not able to provide an interpretable result).
+* _Allele 1_ and _Allele 2_, these fields store the description of the allele. Please note that these are required for genotyping (use "ZZZZ" in case the genotyping test was not able to provide an interpretable result) and not applicable for other tests.
 
 Once completed the data editing, simply close the forms clicking on the X in the top right corner of the windows.
 
