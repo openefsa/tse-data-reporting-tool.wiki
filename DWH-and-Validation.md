@@ -6,7 +6,7 @@
 
 The next step after creating a report is to validate it. In particular, it is not possible to send the report to DCF if it is not locally validated (i.e. within the TSE data reporting tool). It is possible to  validate a report by clicking the on the **Check** button ![](images/checkReport-icon.png) while the report is status **Draft**. 
 
-This performs several data checks on the report showing us if it is correct or not with one of the following warning messages:
+By clicking the **Check** button there is an automatic data check on the report and it allows the user to see if the report in correct or not with one of the following warning messages:
 
 * If the validation its not correct, the following pop up appears:
 
@@ -22,7 +22,7 @@ This performs several data checks on the report showing us if it is correct or n
 
 
 A Locally validated report can then be sent to DCF (see '
-[Sending a monthly report](Toolbar#sending-a-monthly-report) section'). If you need to make further editing after the validation, press the **Edit** button ![](images/edit-icon.png). However, note that this action will disable the **Send** button ![](images/send-icon.png) until the report will be validated again.
+[Sending a monthly report](Toolbar#sending-a-monthly-report) section'). If needed, further editing can be done after the validation, press the **Edit** button ![](images/edit-icon.png). However, note that this action will disable the **Send** button ![](images/send-icon.png) until the report will be validated again.
 
 _Please note that the validation of the TSE data reporting tool is NOT a replacement of the DCF one. For this reason, it is possible that a locally validated report could still get errors by DCF._
 
