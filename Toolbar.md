@@ -19,7 +19,7 @@ If instead the validation is passed, then the following pop up will appear and t
 
 ![](images/CheckReportOk.png)
 
-A _Locally validated_ report can then be sent to DCF (see 'Sending a monthly report section').
+A _Locally validated_ report can then be sent to DCF (see 'Sending a monthly report section'). Please note that the validation of the TSE data reporting tool is NOT a replacement of the DCF one. For this reason, it is possible that a locally validated report could still get errors by DCF.
 
 If you need to make further editing after the validation, press the ![](images/edit-icon.png) _**Edit**_ button (see 'Start editing a monthly report' section). However, note that this action will disable the
 ![](images/send-icon.png) _**Send**_ button until the report will be validated again.
@@ -54,7 +54,7 @@ Namely, these actions are the following:
 If any of these actions is performed, then it is needed to manually refresh the report status until the new status is retrieved, which is available only if the DCF finished to process the requested action.
 
 ## Displaying DCF acknowledgement
-The ![](images/displayAck-icon.png) _**Display ack**_ button allows to view the report of the validation performed by the DCF on the monthly report without the need to access the DCF user interface.
+The ![](images/displayAck-icon.png) _**Display ack**_ button allows to view the report of the validation performed by the DCF on the monthly report without the need to access the DCF user interface. Please note that the validation of the TSE data reporting tool is NOT a replacement of the DCF one. For this reason, it is possible that a locally validated report could still get errors by DCF.
 
 
 <p align="right">
