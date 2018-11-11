@@ -53,8 +53,8 @@ Namely, these actions are the following:
 
 If any of these actions is performed, then it is needed to manually refresh the report status until the new status is retrieved, which is available only if the DCF finished to process the requested action.
 
-## Displaying a monthly report acknowledgement
-The ![](images/displayAck-icon.png) _**Display ack**_ button allows to view the report of the validation performed by the DCF without the need to access the DCF user interface.
+## Displaying DCF acknowledgement
+The ![](images/displayAck-icon.png) _**Display ack**_ button allows to view the report of the validation performed by the DCF on the monthly report without the need to access the DCF user interface.
 
 
 <p align="right">
