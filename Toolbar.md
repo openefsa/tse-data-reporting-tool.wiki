@@ -65,7 +65,7 @@ If continuing the action than another warning message appear which warn you abou
 
 Once the report has been sent to DCF, its status becomes 'Uploaded'. This status indicates that the report will be processed by DCF. 
 
-"Please note that it is not possible to change the report content until it is completely processed."
+_Please note that it is not possible to change the report content until it is completely processed._
 
 As the DCF finishes to process the report, you will receive an email showing the new dataset status and the list of discovered errors attached (if present). Note that the TSE data reporting tool does not automatically update the status of the report on your local machine, therefore, once received the email you should manually refresh its status by clicking the ![](images/refresh-icon.png) _**Refresh status**_ button.
 
