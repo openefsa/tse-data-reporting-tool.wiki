@@ -4,7 +4,7 @@
     <img src="images/8-warehousing.svg" alt="Image"/>
 </p>
 
-The TSE data reporting tool allows performing several actions on reports, simply by pressing the related buttons placed above the aggregated data table inside the Toolbar box. Buttons are enabled only when the status of the report allows the required action.
+The TSE data reporting tool allows performing several actions on reports, simply by pressing the related buttons placed above the aggregated data table (situated in TSE's main page) inside the Toolbar box. Buttons are enabled only when the status of the report allows the required action.
 
 ### Report Editing
 It is possible to edit a report only if its status is in _Draft_. In case it is needed to edit a report which is in a different status, click on ![](images/edit-icon.png) _**Edit**_ button; note that this action will generate a new warning pop-up as the one below:
