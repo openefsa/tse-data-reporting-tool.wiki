@@ -4,10 +4,7 @@
     <img src="images/6-editing.svg" alt="Image"/>
 </p>
 
-Every time you open a report, the first form that appears on the screen is always the _**TSEs monitoring data (Aggregated Data - Level 1)**_. 
-
-
-It is possible to edit a report only if its status is in _Draft_ as shown in the figure below: 
+Every time you open a report, the first form that appears on the screen is always the _**TSEs monitoring data (Aggregated Data - Level 1)**_. It is possible to edit a report only if its status is in _Draft_ as shown in the example below:
 
 
 <p align="center">
@@ -15,7 +12,7 @@ It is possible to edit a report only if its status is in _Draft_ as shown in the
 </p>
 
 
-In case it is needed to edit a report which is in a different status, click on the ![](images/edit-icon.png) _**Edit**_ button. This action will generate a new warning pop-up as the one below:
+In case it is needed to edit a report which is in a different status click on the ![](images/edit-icon.png) _**Edit**_ button. This action will generate a new warning pop-up as the one below:
 
 
 <p align="center">
@@ -23,7 +20,8 @@ In case it is needed to edit a report which is in a different status, click on t
 </p>
 
 
-_Please note that editing a report already checked will allow you to modify its information by overwriting those already existing locally._ 
+_Please note that editing a report already checked will allow you to modify its information by overwriting those already existing locally._
+
 
 <p align="right">
    <a href="AggregatedLevel" align="right">Next</a>
