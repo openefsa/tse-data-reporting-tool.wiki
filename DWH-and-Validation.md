@@ -43,7 +43,7 @@ _Please note that this action will disable the ![](images/send-icon.png) _**Send
 _Please note that the validation of the TSE data submission tool is **not a replacement** of the DCF one. For this reason, it is possible that a locally validated report could still get errors from DCF._
 
 
-## Sending a report
+### Sending a report
 A monthly report can be sent to DCF directly from the TSE data reporting tool, without using the DCF web interface. This makes the send process much easier and quick. To upload a report, just click on ![](images/send-icon.png) _**Send**_ button. This action will generate a new pop-up warning message as the one below:
 
 
