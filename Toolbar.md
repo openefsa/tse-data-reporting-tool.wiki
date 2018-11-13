@@ -3,21 +3,34 @@
 The TSE data reporting tool allows performing several actions on reports, simply by pressing the related buttons placed above the aggregated data table inside the Toolbar box. Buttons are enabled only when the status of the report allows the required action.
 
 ## Start editing a monthly report
-It is possible to edit a report only if its status is _Draft_. To edit a report which is in a different status, click on ![](images/edit-icon.png) _**Edit**_.
+It is possible to edit a report only if its status is _Draft_. To edit a report which is in a different status, click on !
+[](images/edit-icon.png) _**Edit**_.
 
 ## Validating a monthly report
 The next step after creating a report is to validate it. In particular, it is not possible to send the report to DCF if it is not locally validated (i.e. within the TSE data submission tool).
 You can validate a report by clicking the ![](images/checkReport-icon.png) _**Check**_ button while the report status is _Draft_. This performs several data checks on the report and, in case of errors, it shows the following warning:
 
-![](images/CheckReport1.png)
+
+<p align="center">
+    <img src="images/CheckReport1.png" alt="Image"/>
+</p>
+
 
 In this case, your default internet browser will be opened, in order to show the list of detected issues, as shown in the following picture:
 
-![](images/CheckReportErrors.png)
+
+<p align="center">
+    <img src="images/CheckReportErrors.png" alt="Image"/>
+</p>
+
 
 If instead the validation is passed, then the following pop up will appear and the report status will be changed to _Locally validated_.
 
-![](images/CheckReportOk.png)
+
+<p align="center">
+    <img src="images/CheckReportOk.png" alt="Image"/>
+</p>
+
 
 A _Locally validated_ report can then be sent to DCF (see 'Sending a monthly report section'). Please note that the validation of the TSE data reporting tool is NOT a replacement of the DCF one. For this reason, it is possible that a locally validated report could still get errors by DCF.
 
