@@ -3,8 +3,14 @@
 The TSE data reporting tool allows performing several actions on reports, simply by pressing the related buttons placed above the aggregated data table inside the Toolbar box. Buttons are enabled only when the status of the report allows the required action.
 
 ## Start editing a monthly report
-It is possible to edit a report only if its status is _Draft_. To edit a report which is in a different status, click on 
-![](images/edit-icon.png) _**Edit**_.
+It is possible to edit a report only if its status is in _Draft_. In case it is needed to edit a report which is in a different status, click on ![](images/edit-icon.png) _**Edit**_ button. This action will generate a new warning pop-up as the one below:
+
+
+<p align="center">
+    <img src="images/CONF905.png" alt="Image"/>
+</p>
+
+_Please note that editing a report already checked will allow you to modify its information by overwriting those already existing locally._
 
 ## Validating a monthly report
 The next step after creating a report is to validate it. In particular, it is not possible to send the report to DCF if it is not locally validated (i.e. within the TSE data submission tool).
