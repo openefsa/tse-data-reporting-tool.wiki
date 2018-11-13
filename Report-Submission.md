@@ -64,41 +64,7 @@ Once the report has been sent to DCF, its status becomes _"Uploaded"_. This stat
 
 _Please note that it is not possible to change the report content until it is completely processed._
 
-As the DCF finishes processing the report, an email will be created automatically addressed to zoonoses_support@efsa.europa.eu showing the new dataset status and the list of discovered errors attached (if present), like the following one:
-
-> Dear Zoonoses Support,<br/>
-> I encountered an issue while using the EFSA TSE data submission tool. You can find below additional information. 
-> Best Regards, 
-> 
-> 
-> Username: ortiang<br/>
-> Other user data: {orgCode=EFSA}<br/>
-> Application version: 1.2.1 <br/>
-> Db version: 1.2.1 <br/>
-> Minimum required db version: 1.2.1 <br/>
-> Involved reports/datasets: <br/>
-> Sender dataset id=HR1807 <br/>
-> Message id= <br/>
-> Last message id= <br/>
-> Last modifying message id= <br/>
-> Dataset id= <br/>
-> Status=UPLOAD_FAILED <br/>
-> Status step=null <br/>
-> Application log: <br/>
-> 
-> 2018-09-04 11:36:01,145 WARN t.TableRow [main] Cannot pick the value NNULL from list sustatLists. Either the list or the element do not exist. Empty element returned instead.<br/>
-> 
-> 2018-09-04 11:36:01,160 WARN t.TableRow [main] Cannot pick the value NNULL from list sustatLists. Either the list or the element do not exist. Empty element returned instead.<br/>
-> 
-> 2018-09-04 14:39:27,697 ERROR r.ReportExportAndSendThread [Thread-4] Cannot send report=HR1807 <br/>
-> 
-> message.SendMessageException: No valid Account found for user with id = ortiang <br/>
->   at providers.ReportService.exportAndSend(ReportService.java:329) ~[tse-tool.jar:?] <br/>
->   at providers.ReportService.send(ReportService.java:289) ~[tse-tool.jar:?] <br/>
->   at report.ReportExportAndSendThread.run(ReportExportAndSendThread.java:46) [tse-tool.jar:?] <br/>
-> 
-
-If the profile of the data provider is incomplete, the report cannot reach DCF and you will get also an error message asking to contact the zoonoses_support@efsa.europa.eu.
+As the DCF finishes processing the report, an email will be created automatically addressed to zoonoses_support@efsa.europa.eu showing the new dataset status and the list of discovered errors attached (if present). If the profile of the data provider is incomplete, the report cannot reach DCF and you will get also an error message asking to contact the zoonoses_support@efsa.europa.eu.
 
 _Please note that the TSE data reporting tool does not automatically update the status of the report on your local machine, therefore, once received the email you should manually refresh its status._
 
