@@ -40,10 +40,17 @@ If instead the validation is passed, then the following pop up will appear and t
 
 A _Locally validated_ report can then be sent to DCF (see 'Sending a monthly report section'). Please note that the validation of the TSE data reporting tool is NOT a replacement of the DCF one. For this reason, it is possible that a locally validated report could still get errors by DCF.
 
-If you need to make further editing after the validation, press the ![](images/edit-icon.png) _**Edit**_ button (see 'Start editing a monthly report' section). However, note that this action will disable the
-![](images/send-icon.png) _**Send**_ button until the report will be validated again.
+If you need to make further editing after the validation, press the ![](images/edit-icon.png) _**Edit**_ button (see 'Start editing a monthly report' section). This action will generate a new pop-up warning message as the one below:
 
-Note that the validation of the TSE data submission tool is **not a replacement** of the DCF one. For this reason, it is possible that a locally validated report could still get errors from DCF.
+
+<p align="center">
+    <img src="images/CONF905.png" alt="Image"/>
+</p>
+
+
+_Please note that this action will disable the ![](images/send-icon.png) _**Send**_ button until the report will be validated again._
+
+_Please note that the validation of the TSE data submission tool is **not a replacement** of the DCF one. For this reason, it is possible that a locally validated report could still get errors from DCF._
 
 ## Sending a monthly report
 A monthly report can be sent to DCF directly from the TSE data reporting tool, without using the DCF web interface. This makes the send process much easier and quick. To upload a report, just click on ![](images/send-icon.png) _**Send**_.
