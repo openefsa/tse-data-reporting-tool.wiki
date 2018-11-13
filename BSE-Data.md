@@ -39,7 +39,7 @@ As an example, the outcome of the query could look like Figure below:
 
 
 <p align="center">
-    <img src="images/level1_BSE.png" alt="Image"/>
+    <img src="images/BSE.png" alt="Image"/>
 </p>
 
 
