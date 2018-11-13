@@ -10,19 +10,23 @@ By clicking the **Check** button there is an automatic data check on the report 
 
 * If the validation its not correct, the following pop up appears:
 
-  ![](images/CheckReport1.png)
+<p align="center">
+    <img src="images/CheckReport1.png" alt="Image"/>
+</p>
 
   When clicking OK, the default internet browser will be opened showing the report of errors as shown in the following picture:
 
-  ![](images/CheckReportErrors.png)
+<p align="center">
+    <img src="images/CheckReportErrors.png" alt="Image"/>
+</p>
 
-* If the validation has been successful, the following pop up will appear, and the report status will be changed to _‘Locally validated’_.
+* If the validation has been successful, the following pop up will appear, and the report status will be changed to _"Locally validated"_.
 
-  ![](images/CheckReportOk.png)
+<p align="center">
+    <img src="images/CheckReportOk.png" alt="Image"/>
+</p>
 
-
-A Locally validated report can then be sent to DCF (see '
-[Sending a monthly report](Toolbar#sending-a-monthly-report) section'). If needed, further editing can be done after the validation, press the **Edit** button ![](images/edit-icon.png). However, note that this action will disable the **Send** button ![](images/send-icon.png) until the report will be validated again.
+A Locally validated report can then be sent to DCF (see '[Sending a monthly report](Toolbar#sending-a-monthly-report) section'). If needed, further editing can be done after the validation, press the **Edit** button ![](images/edit-icon.png). However, note that this action will disable the **Send** button ![](images/send-icon.png) until the report will be validated again.
 
 _Please note that the validation of the TSE data reporting tool is NOT a replacement of the DCF one. For this reason, it is possible that a locally validated report could still get errors by DCF._
 
