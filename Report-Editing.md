@@ -23,6 +23,7 @@ In case it is needed to edit a report which is in a different status click on th
 _Please note that editing a report already checked will allow you to modify its information by overwriting those already existing locally._
 
 _Please note that the **Edit** button its not clickable when the report is in one of the following status:_ 
+* _DRAFT_
 * _UPLOADED / SUBMISSION_SENT / REJECTION SENT_
 * _SUBMITTED_
 * _ACCEPTED_DWH._
