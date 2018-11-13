@@ -40,23 +40,34 @@ If instead the validation is passed, then the following pop up will appear and t
 
 A _Locally validated_ report can then be sent to DCF (see 'Sending a monthly report section'). Please note that the validation of the TSE data reporting tool is NOT a replacement of the DCF one. For this reason, it is possible that a locally validated report could still get errors by DCF.
 
-If you need to make further editing after the validation, press the ![](images/edit-icon.png) _**Edit**_ button (see 'Start editing a monthly report' section). This action will generate a new pop-up warning message as the one below:
-
-
-<p align="center">
-    <img src="images/CONF905.png" alt="Image"/>
-</p>
-
+If you need to make further editing after the validation, press the ![](images/edit-icon.png) _**Edit**_ button (see 'Start editing a monthly report' section).
 
 _Please note that this action will disable the ![](images/send-icon.png) _**Send**_ button until the report will be validated again._
 
 _Please note that the validation of the TSE data submission tool is **not a replacement** of the DCF one. For this reason, it is possible that a locally validated report could still get errors from DCF._
 
 ## Sending a monthly report
-A monthly report can be sent to DCF directly from the TSE data reporting tool, without using the DCF web interface. This makes the send process much easier and quick. To upload a report, just click on ![](images/send-icon.png) _**Send**_.
-Once the report has been sent to DCF, its status becomes 'Uploaded'. This status indicates that the report will be processed by DCF. Note that it is not possible to change the report content until it is completely processed.   
+A monthly report can be sent to DCF directly from the TSE data reporting tool, without using the DCF web interface. This makes the send process much easier and quick. To upload a report, just click on ![](images/send-icon.png) _**Send**_ button. This action will generate a new pop-up warning message as the one below:
 
-As the DCF finishes to process the report, you will receive an email showing the new dataset status and the list of discovered errors attached (if present). Note that the TSE data reporting tool does not automatically update the status of the report on your local machine, therefore, once received the email you should manually refresh its status.
+
+<p align="center">
+    <img src="images/CONF904.png" alt="Image"/>
+</p>
+
+
+If continuing the action than another warning message appear which warn you about the data set in which your report will be sent, as shown below:
+
+
+<p align="center">
+    <img src="images/CONF903.png" alt="Image"/>
+</p>
+
+
+Once the report has been sent to DCF, its status becomes 'Uploaded'. This status indicates that the report will be processed by DCF. 
+
+"Please note that it is not possible to change the report content until it is completely processed."
+
+As the DCF finishes to process the report, you will receive an email showing the new dataset status and the list of discovered errors attached (if present). Note that the TSE data reporting tool does not automatically update the status of the report on your local machine, therefore, once received the email you should manually refresh its status by clicking the ![](images/refresh-icon.png) _**Refresh status**_ button.
 
 ## Submitting a monthly report
 The ![](images/submit-icon.png) _**Submit**_ button allows submitting a report into the EFSA data warehouse. In particular, this can be done only if the report to submit is in status _Valid_ or _Valid with warnings_. Note that the TSE data reporting tool does not automatically update the status of the report on your local machine, therefore, you must manually refresh its status if needed.
