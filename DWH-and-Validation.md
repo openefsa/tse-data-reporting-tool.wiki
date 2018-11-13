@@ -5,7 +5,8 @@
 </p>
 
 The TSE data reporting tool allows performing several actions on reports, simply by pressing the related buttons placed above the aggregated data table inside the Toolbar box. Buttons are enabled only when the status of the report allows the required action.
-## Start editing a monthly report
+
+### Report Editing
 It is possible to edit a report only if its status is in _Draft_. In case it is needed to edit a report which is in a different status, click on ![](images/edit-icon.png) _**Edit**_ button; note that this action will generate a new warning pop-up as the one below:
 
 
@@ -13,16 +14,13 @@ It is possible to edit a report only if its status is in _Draft_. In case it is 
     <img src="images/CONF905.png" alt="Image"/>
 </p>
 
-_Please note that editing a report already checked will allow you to modify its information by overwriting those already existing locally._
-
-The next step after creating a report is to validate it. In particular, it is not possible to send the report to DCF if it is not locally validated (i.e. within the TSE data reporting tool). 
+_Please note that editing a report already checked will allow you to modify its information by overwriting those already existing locally._ 
 
 ### Report Validation
-It is possible to  validate a report by clicking the on the **Check** button ![](images/checkReport-icon.png) while the report is in **Draft** status. 
+The next step after creating a report is to validate it. In particular, it is not possible to send the report to DCF if it is not locally validated (i.e. within the TSE data submission tool).
+It is possible to validate a report by clicking the ![](images/checkReport-icon.png) _**Check**_ button while the report status is _Draft_.
 
-By clicking the **Check** button an automatic data check on the report's information is triggered in order to allow the user to see if the report is correct or not.
-
-Here are listed the possible messages:
+By clicking the **Check** button an automatic data check is performed on the report's information. This allows the user to see if the report is correct or not. In the following are listed the possible messages:
 
 * If the validation its not correct, the following pop-up appears:
   <p align="center">
@@ -38,12 +36,33 @@ Here are listed the possible messages:
       <img src="images/CheckReportOk.png" alt="Image"/>
   </p>
 
-A Locally validated report can then be sent to DCF (see '[Sending a monthly report](Toolbar#sending-a-monthly-report) section'). If needed, further editing can be done after the validation, press the **Edit** button ![](images/edit-icon.png). However, note that this action will disable the **Send** button ![](images/send-icon.png) until the report will be validated again.
+Please note that the validation of the TSE data reporting tool is NOT a replacement of the DCF one. For this reason, it is possible that a locally validated report could still get errors by DCF. If you need to make further editing after the validation, press the ![](images/edit-icon.png) _**Edit**_ button (see the "Report Editing" sub-section above).
 
-_Please note that the validation of the TSE data reporting tool is NOT a replacement of the DCF one. For this reason, it is possible that a locally validated report could still get errors by DCF._
+_Please note that this action will disable the ![](images/send-icon.png) _**Send**_ button until the report will be validated again._
 
-A monthly report can be sent to DCF directly from the TSE data reporting tool, without using the DCF web interface. This makes the send process much easier and quick. To upload a report, just click on **Send** button ![](images/send-icon.png). 
-Once the report has been sent to DCF, the report status changes to _'Uploaded'_. This status indicates that the report will be processed by DCF. Note that it is not possible to change the report content until it is completely processed.
+_Please note that the validation of the TSE data submission tool is **not a replacement** of the DCF one. For this reason, it is possible that a locally validated report could still get errors from DCF._
+
+
+## Sending a report
+A monthly report can be sent to DCF directly from the TSE data reporting tool, without using the DCF web interface. This makes the send process much easier and quick. To upload a report, just click on ![](images/send-icon.png) _**Send**_ button. This action will generate a new pop-up warning message as the one below:
+
+
+<p align="center">
+    <img src="images/CONF904.png" alt="Image"/>
+</p>
+
+
+If continuing the action than another warning message appear which warn you about the data set in which your report will be sent, as shown below:
+
+
+<p align="center">
+    <img src="images/CONF903.png" alt="Image"/>
+</p>
+
+
+Once the report has been sent to DCF, its status becomes _"Uploaded"_. This status indicates that the report will be processed by DCF. 
+
+_Please note that it is not possible to change the report content until it is completely processed._
 
 As the DCF finishes processing the report, an email will be created automatically addressed to zoonoses_support@efsa.europa.eu showing the new dataset status and the list of discovered errors attached (if present), like the following one:
 
