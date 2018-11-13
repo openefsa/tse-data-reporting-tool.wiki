@@ -4,25 +4,36 @@
     <img src="images/8-warehousing.svg" alt="Image"/>
 </p>
 
+The TSE data reporting tool allows performing several actions on reports, simply by pressing the related buttons placed above the aggregated data table inside the Toolbar box. Buttons are enabled only when the status of the report allows the required action.
+## Start editing a monthly report
+It is possible to edit a report only if its status is in _Draft_. In case it is needed to edit a report which is in a different status, click on ![](images/edit-icon.png) _**Edit**_ button; note that this action will generate a new warning pop-up as the one below:
+
+
+<p align="center">
+    <img src="images/CONF905.png" alt="Image"/>
+</p>
+
+_Please note that editing a report already checked will allow you to modify its information by overwriting those already existing locally._
+
 The next step after creating a report is to validate it. In particular, it is not possible to send the report to DCF if it is not locally validated (i.e. within the TSE data reporting tool). 
 
 ### Report Validation
-It is possible to  validate a report by clicking the on the **Check** button ![](images/checkReport-icon.png) while the report is status **Draft**. 
+It is possible to  validate a report by clicking the on the **Check** button ![](images/checkReport-icon.png) while the report is in **Draft** status. 
 
-By clicking the **Check** button there is an automatic data check on the report and it allows the user to see if the report in correct or not with one of the following warning messages:
+By clicking the **Check** button an automatic data check on the report's information is triggered in order to allow the user to see if the report is correct or not.
 
-* If the validation its not correct, the following pop up appears:
+Here are listed the possible messages:
+
+* If the validation its not correct, the following pop-up appears:
   <p align="center">
       <img src="images/CheckReport1.png" alt="Image"/>
   </p>
-  When clicking OK, the default internet browser will be opened showing the report of errors as shown in the following picture:
-
+  When clicking OK, the default internet browser will be opened showing the errors found in the report as shown in the following picture:
   <p align="center">
       <img src="images/CheckReportErrors.png" alt="Image"/>
   </p>
 
-* If the validation has been successful, the following pop up will appear, and the report status will be changed to _"Locally validated"_.
-
+* Otherwise, if the validation has been successful, the following pop up will appear, and the report status will be changed to _"Locally validated"_.
   <p align="center">
       <img src="images/CheckReportOk.png" alt="Image"/>
   </p>
