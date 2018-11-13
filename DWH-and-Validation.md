@@ -9,22 +9,20 @@ The next step after creating a report is to validate it. In particular, it is no
 By clicking the **Check** button there is an automatic data check on the report and it allows the user to see if the report in correct or not with one of the following warning messages:
 
 * If the validation its not correct, the following pop up appears:
-
-<p align="center">
-    <img src="images/CheckReport1.png" alt="Image"/>
-</p>
-
+  <p align="center">
+      <img src="images/CheckReport1.png" alt="Image"/>
+  </p>
   When clicking OK, the default internet browser will be opened showing the report of errors as shown in the following picture:
 
-<p align="center">
-    <img src="images/CheckReportErrors.png" alt="Image"/>
-</p>
+  <p align="center">
+      <img src="images/CheckReportErrors.png" alt="Image"/>
+  </p>
 
 * If the validation has been successful, the following pop up will appear, and the report status will be changed to _"Locally validated"_.
 
-<p align="center">
-    <img src="images/CheckReportOk.png" alt="Image"/>
-</p>
+  <p align="center">
+      <img src="images/CheckReportOk.png" alt="Image"/>
+  </p>
 
 A Locally validated report can then be sent to DCF (see '[Sending a monthly report](Toolbar#sending-a-monthly-report) section'). If needed, further editing can be done after the validation, press the **Edit** button ![](images/edit-icon.png). However, note that this action will disable the **Send** button ![](images/send-icon.png) until the report will be validated again.
 
