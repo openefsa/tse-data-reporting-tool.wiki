@@ -16,7 +16,7 @@ Once all the entries are correct ("OK" message appears in the "Data check" colum
 _Please note that the data are automatically saved every time you click on the empty rows below the populated entry rows._
 
 
-### Report Validation
+### Check Local Report
 The next step after creating a report is to validate it. In particular, it is not possible to send the report to DCF if it is not locally validated (i.e. within the TSE data submission tool).
 It is possible to validate a report by clicking the ![](images/checkReport-icon.png) _**Check**_ button while the report status is _Draft_.
 
@@ -43,7 +43,7 @@ _Please note that this action will disable the ![](images/send-icon.png) _**Send
 _Please note that the validation of the TSE data submission tool is **not a replacement** of the DCF one. For this reason, it is possible that a locally validated report could still get errors from DCF._
 
 
-### Sending a report
+### Send Local Report
 A monthly report can be sent to DCF directly from the TSE data reporting tool, without using the DCF web interface. This makes the send process much easier and quick. To upload a report, just click on ![](images/send-icon.png) _**Send**_ button. This action will generate a new pop-up warning message as the one below:
 
 
@@ -102,7 +102,7 @@ If the profile of the data provider is incomplete, the report cannot reach DCF a
 
 _Please note that the TSE data reporting tool does not automatically update the status of the report on your local machine, therefore, once received the email you should manually refresh its status._
 
-### Report Submission
+### Submit Local Report
 The ![](images/submit-icon.png) _**Submit**_ button allows submitting a report into the EFSA data warehouse. In particular, this can be done only if the report to submit is in status _Valid_ or _Valid with warnings_. Note that the TSE data reporting tool does not automatically update the status of the report on your local machine, therefore, you must manually refresh its status if needed.
 
 A _submitted_ report needs to be checked by the data provider in the validation report that will be made available at this [link](https://dwh.efsa.europa.eu/bi/asp/Main.aspx). Once the report will be further checked and accepted within the validation report, it will be processed and included in the _**EFSA Scientific Data Warehouse**_. The report/dataset will then get the _Accepted DWH_ status.
