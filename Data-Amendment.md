@@ -4,6 +4,8 @@
     <img src="images/9-amendments.svg" alt="Image"/>
 </p>
 
+Once the data has been correctly submitted to the EFSA Scientific Data Warehouse it is possible to proceed with the report amendment and track its status.
+
 ### Report Amendment
 The ![](images/amend-icon.png) _**Amend**_ button allows the data provider to correct data which were already submitted to the EFSA Scientific Data Warehouse. Every time a report is amended, the tool creates a new revision and automatically provides into DCF only changed records.
 
