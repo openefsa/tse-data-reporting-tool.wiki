@@ -11,7 +11,7 @@ Every time you open a report, the first form that appears on the screen is alway
     <img src="images/AggregatedLevel.png" alt="Image" height="500"/>
 </p>
 
-### Edit Local Report
+
 In case it is needed to edit a report which is in a different status click on the ![](images/edit-icon.png) _**Edit**_ button (situated in the [Toolbar](Toolbar) composite). This action will generate a new warning pop-up as the one below:
 
 
