@@ -89,7 +89,13 @@ Namely, these actions are the following:
 If any of these actions is performed, then it is needed to manually refresh the report status until the new status is retrieved, which is available only if the DCF finished to process the requested action.
 
 ### DCF Acknowledgement
-The ![](images/displayAck-icon.png) _**Display ack**_ button allows to view the report of the validation performed by the DCF on the monthly report without the need to access the DCF user interface. Please note that the validation of the TSE data reporting tool is NOT a replacement of the DCF one. For this reason, it is possible that a locally validated report could still get errors by DCF.
+The ![](images/displayAck-icon.png) _**Display ack**_ button allows mainly to check if the on-line dataset  is at the same version with the local one.
+Here are the list of warning messages that may appear after pressing the **DISPLAY ACK** button into the [tool-bar](Toolbar):
+* "Please be aware that your local dataset is out of date since it has been modified with message [lastModifyingMessageId]":  this case happens when the version of the local dataset is higher than the one retrieved from the DCF. Please check if there are other users working on the same dataset and, in that case, try to work separately. In case you are the only one working on the dataset and you received the message explained above then contact the [zoonoses_support]()
+
+* "The ack displayed is the last available one. Please REFRESH the STATUS of the dataset": this happens when the message Id received from the DCF has an higher version in compare with the local one, refresh the report status in this case
+
+* "Dataset still in processing": if this message appears than wait until the Dataset has been analysed. This can be checked by refreshing its status.
 
 
 <p align="right">
