@@ -2,7 +2,7 @@
 
 # Aggregated data form
 
-Once the report has been created (check the [Report Management](Report-Managment) section for further information), in order to add records into the Aggregated Data (level 1), select from the drop down menu, situated just aside the label _**"Add data related to"**_ one of the five group of disease:
+Once the report has been created (check the [Report Management](Report-Management) section for further information), in order to add records into the Aggregated Data (level 1), select from the drop down menu, situated just aside the label _**"Add data related to"**_ one of the five group of disease:
 
 * monitoring of BSE
 * monitoring of SCRAPIE;
