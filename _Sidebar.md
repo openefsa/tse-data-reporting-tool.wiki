@@ -27,7 +27,7 @@
     * [CWD (cervids)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/CWD-(Level-2))
     * [Random Genotyping (sheep)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Random-Genotyping-(Level-2))
     * [Monitoring of TSEs (other species)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-Other-Species-(Level-2))
-  * [Analytical Test Results<br/>(Level 3)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/AnalyticalResult)
+  * [Analytical Test Results<br/>(Level 3)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Analytical-Test-Results-(Level-3))
 * [Report Submission](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Report-Submission)
 * [DWH and Validation](https://github.com/openefsa/TSE-data-reporting-tool/wiki/DWH-and-Validation)
 * [Data Amendment](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Amendment)
