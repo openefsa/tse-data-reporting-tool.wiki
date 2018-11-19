@@ -15,7 +15,7 @@
   * [Scrapie data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Scrapie-Data)
   * [CWD data](https://github.com/openefsa/TSE-data-reporting-tool/wiki/CWD-Data)
 * [Report Editing](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Report-Editing)
-  * [Aggregated Data<br/>(Level 1)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/AggregatedLevel)
+  * [Aggregated Data<br/>(Level 1)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Aggregated-Data-(Level-1))
     * [BSE (cattle)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-(Level-1))
     * [Scrapie (sheep and goats)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/SCRAPIE-(Level-1))
     * [CWD (cervids)](https://github.com/openefsa/TSE-data-reporting-tool/wiki/CWD-(Level-1))
