@@ -2,7 +2,7 @@
 
 It is mandatory to report the Sample Level Data (Level 2) only if there were positive or inconclusive cases present at aggregated/monthly testing data (level 1). Additional data are required for each case which varies according to the surveillance type: BSE, Scrapie, CWD.
 
-If the ‘Positive’ and ‘Inconclusive’ fields are not zero, the **Data check** field will show the message _“Check positive/inconclusive cases”_. This means there is the need to provide data about positive or inconclusive samples.In order to enter data in the case detail level, right click on the Data check field and select the **Open sample form** option; this will make appear the following message:
+If the ‘Positive’ and ‘Inconclusive’ fields are not zero, the **Data check** field will show the message _“Check positive/inconclusive cases”_. This means there is the need to provide data about positive or inconclusive samples. In order to enter data in the case detail level, right click on the Data check field and select the **Open sample form** option; this will make appear the following message:
 
 
 <p align="center">
