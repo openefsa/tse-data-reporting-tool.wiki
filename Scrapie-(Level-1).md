@@ -26,7 +26,7 @@ Here are listed all the columns for the SCRAPIE aggregated data:
   * EM: eradication measures
   * AM: clinical signs at ante mortem
   * SUS: clinical suspect animals
-  * SHC: slaughtered for human consumption at abattoir and home kills for human
+  * SHC: slaughtered for human consumption at abattoir and home killed for human
   * NSHC: not slaughtered for human consumption
 
 * **Sex**, editable field set by default with the value selected in the [Preferences](Preferences) in case a CWD record has been created otherwise pre-filled with "Mixed females and males"
