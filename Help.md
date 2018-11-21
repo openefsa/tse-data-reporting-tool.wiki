@@ -11,7 +11,7 @@ If a case is referred to the EURL and the related sample (samples) is (are) sent
 For this reason, a monthly report cannot be considered in its final version until it contains one or more inconclusive cases. EFSA will periodically ask Member States to update reports containing inconclusive cases.
 
 Each monthly report shall contain all the data related to samples taken within a certain month:
-* [aggregated level data](AggregatedLevel);
+* [Aggregated Data (Level 1)](Aggregated-Data-(Level-1));
 * [individual level data](IndividualData);
 * [genotyping data](GenotypingData).
 
