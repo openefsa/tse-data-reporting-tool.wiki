@@ -51,5 +51,5 @@ Once completed the data editing, simply close the forms clicking on the X in the
    <a href="Report-Submission">Next</a>
 </p>
 <p align="right">
-   <a href="CaseLevel">Previous</a>
+   <a href="Sample-Level-Data-(Level-2)">Previous</a>
 </p>
