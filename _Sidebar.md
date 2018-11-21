@@ -37,4 +37,5 @@
   * [Password Recovery](https://github.com/openefsa/TSE-data-reporting-tool/wiki/PasswordRecovery)
   * [Report Issues](https://github.com/openefsa/TSE-data-reporting-tool/wiki/How-to-report-issues-to-EFSA)
   * [Testing Schemes](https://github.com/openefsa/TSE-data-reporting-tool/wiki/TSETestingSchemes)
+  * [Update to last version]()
 * [FAQ](https://github.com/openefsa/TSE-data-reporting-tool/wiki/FAQ)
