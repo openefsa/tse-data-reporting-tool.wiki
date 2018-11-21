@@ -23,7 +23,7 @@ The table is the same for all the type of records, but in the following pages yo
 * [SCRAPIE (sheep and goats)](Scrapie-(Level-1))
 * [CWD (cervids)](CWD-(Level-1))
 * [Random Genotyping (sheep)](Random-Genotyping-(Level-1))
-* [Monitoring of TSEs (other species)](BSE-Other-Species-(Level-1))
+* [Monitoring of TSEs (other species)](TSE-Other-Species-(Level-1))
 
 
 <p align="right">
