@@ -1,6 +1,5 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-# Reporting issues
 If you encountered a problem while using the TSE data reporting tool, you can report it to EFSA in _**two different ways**_.
 In particular, if the issue is a bug of the application (e.g. the application crashed or something wrong happened) the preferred methodology is to report the issue _**directly in GitHub**_, where the source code of the tool is hosted. In fact, in this way the developers of the application will be immediately notified of the problem and they will try to solve it as soon as possible.
 
