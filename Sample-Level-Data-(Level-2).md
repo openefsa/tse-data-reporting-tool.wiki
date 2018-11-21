@@ -12,7 +12,9 @@ If the ‘Positive’ and ‘Inconclusive’ fields are not zero, the **Data che
 
 After pressing the **"Ok"** button the tool will immediately create a new window named "Samples". In the Samples form the TSE tool auto-generates row for each positive, inconclusive and random genotype sample.
 
-_**Please note that it is needed to repeat this operation for each row containing at least 1 positive or inconclusive case. The tool by the way automatically pre-fill the "Samples" form in order to streamline the completion of the report.**_
+_Please note that it is needed to repeat this operation for each row containing at least 1 positive or inconclusive case. The tool automatically fill the "Samples" form in order to streamline the completion of the report._
+
+_Please note that it is possible to change the number of positive or inconclusive samples but, the tool will not automatically add or remove the already created records on the Sample form. Add the necessary information if needed otherwise just remove and recreate the initial record into the Aggregated data level._
 
 For CWD (cervids) the tool automatically creates 2 rows for each positive or inconclusive sample, based on the assumption that for cervids at least 2 samples are taken for the same animal (one of the two being taken from the obex).
 
