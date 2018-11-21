@@ -19,19 +19,39 @@ In case the data provider is not fully aware about which tests were performed on
 The testing schemes were agreed with the EURL. To provide comments please contact zoonoses_support@efsa.europa.eu. 
 
 ## Bovines (with confirmatory testing)
-![BSEy](images/BSEy.png)
+<p align="center">
+    <img src="images/BSE_testProtocol.png" alt="Image"/>
+</p>
+
 ## Bovines (without confirmatory testing)
-![BSEn](images/BSEn.png)
+<p align="center">
+    <img src="images/BSE_nonTestProtocol.png" alt="Image"/>
+</p>
+
 ## Small ruminants (with confirmatory testing)
-![SCRAPIEy](images/SCRAPIEy.png)
+<p align="center">
+    <img src="images/Scrapie_testProtocol.png" alt="Image"/>
+</p>
+
 ## Small ruminants (without confirmatory testing)
-![SCRAPIEn](images/SCRAPIEn.png)
+<p align="center">
+    <img src="images/Scrapie_nonTestProtocol.png" alt="Image"/>
+</p>
+
 ## Cervids (with confirmatory testing)
-![CWDy](images/CWDy.png)
+<p align="center">
+    <img src="images/Cervids_testProtocol.png" alt="Image"/>
+</p>
+
 ## Cervids (without confirmatory testing)
-![CWDn](images/CWDn.png)
+<p align="center">
+    <img src="images/Cervids_nonTestProtocol.png" alt="Image"/>
+</p>
+
 ## Cervids (overall evaluation of the 2 samples)
-![CWDevaluation](images/CWDevaluation.png)
+<p align="center">
+    <img src="images/CWDevaluation.png" alt="Image"/>
+</p>
 
 
 <p align="right">
