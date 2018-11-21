@@ -43,8 +43,8 @@ it is the unique number assigned to the animal by the reporting country. If the 
 
 
 <p align="right">
-   <a href="AnalyticalResult" align="right">Next</a>
+   <a href="Analytical-Test-Results-(Level-3)" align="right">Next</a>
 </p>
 <p align="right">
-   <a href="CaseLevel">Previous</a>
+   <a href="Sample-Level-Data-(Level-2)">Previous</a>
 </p>
