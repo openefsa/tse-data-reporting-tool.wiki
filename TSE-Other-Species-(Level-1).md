@@ -71,8 +71,8 @@ Here are listed all the columns for the TSE (Other species) aggregated data:
 
 
 <p align="right">
-   <a href="CaseLevel" align="right">Next</a>
+   <a href="Sample-Level-Data-(Level-2)" align="right">Next</a>
 </p>
 <p align="right">
-   <a href="AggregatedLevel">Previous</a>
+   <a href="Aggregated-Data-(Level-1)">Previous</a>
 </p>
