@@ -24,7 +24,7 @@ _Please note that it is possible to check the information related to the record 
 
 
 <p align="center">
-    <img src="images/ContextInfo.png" alt="Image"/>
+    <img src="images/sampleLevel.PNG" alt="Image"/>
 </p>
 
 
