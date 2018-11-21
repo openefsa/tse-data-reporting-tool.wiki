@@ -48,3 +48,11 @@ Here are listed all the columns for the CWD aggregated data:
 * Tested, automatically updated with the sum of the values entered in the fields "Negative", "Positive" and "Inconclusive"
 * **_Unsuitable_**, the value present in this field it is assumed as the number of samples which haven't been tested and hence it is not included into the sum calculation under the "Tested" column
 * **ProgID**, this field (not editable) is automatically generated and identifies a unique combination of previous variables.
+
+
+<p align="right">
+   <a href="Sample-Level-Data-(Level-2)" align="right">Next</a>
+</p>
+<p align="right">
+   <a href="Aggregated-Data-(Level-1)">Previous</a>
+</p>
