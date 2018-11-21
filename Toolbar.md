@@ -11,7 +11,7 @@ It is possible to edit a report only if its status is in _Draft_. In case it is 
 
 
 <p align="center">
-    <img src="images/CONF905.png" alt="Image"/>
+    <img src="images/CONF905_new.png" alt="Image"/>
 </p>
 
 _Please note that editing a report already checked will allow you to modify its information by overwriting those already existing locally._
