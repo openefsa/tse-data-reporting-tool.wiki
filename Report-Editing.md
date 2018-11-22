@@ -8,7 +8,7 @@ Every time you open a report, the first form that appears on the screen is alway
 
 
 <p align="center">
-    <img src="images/AggregatedLevel.png" alt="Image" height="500"/>
+    <img src="images/summInfo.png" alt="Image" height="500"/>
 </p>
 
 
