@@ -36,8 +36,8 @@ it is the unique number assigned to the animal by the reporting country. If the 
 * **_Country of birth_**, drop-down menu includes all reporting countries and the blank option. It is mandatory for all Positive and Inconclusive cases.
 * **_Year of birth_**, drop-down menu includes 105 values between 1995 and 2099. It is mandatory for all Positive and Inconclusive cases.
 * **_Month of birth_**, drop-down menu includes 12 values between January and December. It is mandatory for all Positive and Inconclusive cases.
-* Born in the flock: drop-down menu includes ‘Yes’ and ‘No’ and the blank option. If the animal was born in the holding referred to in Holding ID, click Yes
-* Breed, breed of the animal, if known
+* Born in the flock, drop-down menu includes ‘Yes’ and ‘No’ and the blank option. If the animal was born in the holding referred to in Holding ID, click Yes
+* Breed, breed of the animal if known
 * Comment, open text field to be used in case additional information about the case and not provided so far is (to be filled only if strictly necessary).
 
 
