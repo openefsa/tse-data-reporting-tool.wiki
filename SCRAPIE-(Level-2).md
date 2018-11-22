@@ -1,6 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-In order to complete Sample Level Data (Level 2) for Scrapie, countries need to provide the following information (text in bold refers to mandatory fields):
+In order to complete Sample Level Data (Level 2) for Scrapie, countries need to provide the following information (text in bold refers to mandatory fields, instead, text in bold+italic font to conditionally mandatory fields):
 
 * Data check, in this field are printed different warning messages which guide the user during the record data insertion 
 * **_Sample/case assessment_**, this field is represents the final status of the sample, according to the testing protocol, after conducting all the necessary analytical tests. Choose one of the following options:
