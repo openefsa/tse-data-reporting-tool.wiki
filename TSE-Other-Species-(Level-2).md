@@ -49,7 +49,7 @@ it is the unique number assigned to the animal by the reporting country. If the 
 
 * _Country of birth_, drop-down menu includes all reporting countries and the blank option. It is mandatory for all Positive and Inconclusive cases
 
-* **_Year of birth_*, drop-down menu includes 105 values between 1995 and 2099. It is mandatory for all Positive and Inconclusive cases
+* **_Year of birth_**, drop-down menu includes 105 values between 1995 and 2099. It is mandatory for all Positive and Inconclusive cases
 
 * **_Month of birth_**, drop-down menu includes 12 values between January and December. It is mandatory for all Positive and Inconclusive cases
 
