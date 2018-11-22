@@ -2,7 +2,7 @@
 
 When creating a new entry for "random genotyping", the Data check field automatically shows the message "Add samples info". 
 
-The fields contained in the "Sample Level Data" form for genotyping are:
+The fields (text in bold refers to mandatory fields, instead, text in bold+italic font to conditionally mandatory fields) contained in the "Sample Level Data" form for genotyping are:
 
 * Data check, in this field are printed different warning messages which guide the user during the record data insertion 
 
@@ -16,13 +16,13 @@ The fields contained in the "Sample Level Data" form for genotyping are:
   * Other head lymph node
   * Tonsil
 
-* _Age_, the options available are:
+* **_Age_**, the options available are:
   * <18 months
   * 18-47 months
   * \>=48 months
   * Unknown
 
-* _Animal ID_, open text field in which it is possible to write the unique identification number for each animal assigned by the reporting country. The field is mandatory for all Positive and Inconclusive cases and if it is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of true and fake ID numbers. It is responsibility of the reporting country to submit data which can be traced.
+* **_Animal ID_**, open text field in which it is possible to write the unique identification number for each animal assigned by the reporting country. The field is mandatory for all Positive and Inconclusive cases and if it is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of true and fake ID numbers. It is responsibility of the reporting country to submit data which can be traced.
 it is the unique number assigned to the animal by the reporting country. If the Animal ID is considered to be confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative IDs. It is responsibility of the reporting country to submit data which can be traced
 
 * Herd ID, open text field in which it is possible to write the unique identification number for each herd of origin of the animal assigned by the reporting country. If the field it is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of true and fake ID numbers. It is responsibility of the reporting country to submit data which can be traced
@@ -31,15 +31,13 @@ it is the unique number assigned to the animal by the reporting country. If the 
 
 * Sampling Day, drop-down menu including numbers between 1 and 31 and the blank option
 
-* _Sampling area_, it is the area where the holding of origin is located.  The options available in the drop-down menu are those corresponding to the NUTS 2 level code. It is mandatory for all Positive and Inconclusive cases
+* **_Sampling area_**, it is the area where the holding of origin is located.  The options available in the drop-down menu are those corresponding to the NUTS 2 level code. It is mandatory for all Positive and Inconclusive cases
 
-* _Index case_, pre-populated with "Yes". It is assumed all CWD cases in the wild are index cases. In farmed and semi-domesticated, the option could also be "No" if previous cases have been confirmed in the same herd/holding. It is mandatory for all Positive and Inconclusive cases
+* **_Country of birth_**, drop-down menu includes all reporting countries and the blank option. It is mandatory for all Positive and Inconclusive cases
 
-* Country of birth, drop-down menu includes all reporting countries and the blank option. It is mandatory for all Positive and Inconclusive cases
+* **_Year of birth_**, drop-down menu includes 105 values between 1995 and 2099. It is mandatory for all Positive and Inconclusive cases
 
-* _Year of birth_, drop-down menu includes 105 values between 1995 and 2099. It is mandatory for all Positive and Inconclusive cases
-
-* _Month of birth_, drop-down menu includes 12 values between January and December. It is mandatory for all Positive and Inconclusive cases
+* **_Month of birth_**, drop-down menu includes 12 values between January and December. It is mandatory for all Positive and Inconclusive cases
 
 * Born in the flock, drop-down menu includes ‘Yes’ and ‘No’ and the blank option. If the animal was born in the holding referred to in Holding ID, click Yes
 
