@@ -3,7 +3,7 @@
 In order to complete Sample Level Data (Level 2) for Scrapie, countries need to provide the following information (text in bold refers to mandatory fields):
 
 * Data check, in this field are printed different warning messages which guide the user during the record data insertion 
-* **Sample/case assessment**, this field is represents the final status of the sample, according to the testing protocol, after conducting all the necessary analytical tests. Choose one of the following options:
+* **_Sample/case assessment_**, this field is represents the final status of the sample, according to the testing protocol, after conducting all the necessary analytical tests. Choose one of the following options:
   * Atypical scrapie
   * Classical scrapie
   * BSE-like
@@ -23,23 +23,23 @@ In order to complete Sample Level Data (Level 2) for Scrapie, countries need to 
   * Retropharyngeal lymph node
   * Tonsil
 
-* **National case ID**, open text field in which it is possible to write the unique identification number for each sample assigned by the reporting country. The field is mandatory for all Positive and Inconclusive cases and if it is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative IDs. It is responsibility of the reporting country to submit data which can be traced. 
+* **_National case ID_**, open text field in which it is possible to write the unique identification number for each sample assigned by the reporting country. The field is mandatory for all Positive and Inconclusive cases and if it is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative IDs. It is responsibility of the reporting country to submit data which can be traced. 
 
-* **Animal ID**, open text field in which it is possible to write the unique identification number for each animal assigned by the reporting country. The field is mandatory for all Positive and Inconclusive cases and if it is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of true and fake ID numbers. It is responsibility of the reporting country to submit data which can be traced.
+* **_Animal ID_**, open text field in which it is possible to write the unique identification number for each animal assigned by the reporting country. The field is mandatory for all Positive and Inconclusive cases and if it is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of true and fake ID numbers. It is responsibility of the reporting country to submit data which can be traced.
 it is the unique number assigned to the animal by the reporting country. If the Animal ID is considered to be confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative IDs. It is responsibility of the reporting country to submit data which can be traced
 
-* **Herd ID**, open text field in which it is possible to write the unique identification number for each herd of origin of the animal assigned by the reporting country. If the field it is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of true and fake ID numbers. It is responsibility of the reporting country to submit data which can be traced
+* Herd ID, open text field in which it is possible to write the unique identification number for each herd of origin of the animal assigned by the reporting country. If the field it is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of true and fake ID numbers. It is responsibility of the reporting country to submit data which can be traced
 
-* **Holding ID**,  is the unique number assigned to the holding of origin of the animal assigned by the reporting country. Note that there could be multiple Herd IDs within the same Holding ID. If the Holding ID is considered to be confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative IDs. It is responsibility of the reporting country to submit data which can be traced.
-* **Sampling Day**: drop-down menu including numbers between 1 and 31 and the blank option.
-* **Sampling area**: it is the area where the holding of origin is located.  The options available in the drop-down menu are those corresponding to the NUTS 2 level code. It is mandatory for all Positive and Inconclusive cases.
-* **Index case**: pre-populated with ‘Yes’. It is mandatory for all Positive and Inconclusive cases. It is assumed that index cases ('Yes') can are reported from non-infected flocks (herd/flock status) while secondary cases ('No') are reported from infected flocks.  
-* **Country of birth**: drop-down menu includes all reporting countries and the blank option. It is mandatory for all Positive and Inconclusive cases.
-* **Year of birth**: drop-down menu includes 105 values between 1995 and 2099. It is mandatory for all Positive and Inconclusive cases.
-* **Month of birth**: drop-down menu includes 12 values between January and December. It is mandatory for all Positive and Inconclusive cases.
-* **Born in the flock**: drop-down menu includes ‘Yes’ and ‘No’ and the blank option. If the animal was born in the holding referred to in Holding ID, click Yes
-* **Breed**: breed of the animal, if known
-* **Comment**: open text field to be used in case additional information about the case and not provided so far is (to be filled only if strictly necessary).
+* Holding ID,  is the unique number assigned to the holding of origin of the animal assigned by the reporting country. Note that there could be multiple Herd IDs within the same Holding ID. If the Holding ID is considered to be confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative IDs. It is responsibility of the reporting country to submit data which can be traced.
+* Sampling Day, drop-down menu including numbers between 1 and 31 and the blank option.
+* **_Sampling area_**, it is the area where the holding of origin is located.  The options available in the drop-down menu are those corresponding to the NUTS 2 level code. It is mandatory for all Positive and Inconclusive cases.
+* **_Index case_**, pre-populated with ‘Yes’. It is mandatory for all Positive and Inconclusive cases. It is assumed that index cases ('Yes') can are reported from non-infected flocks (herd/flock status) while secondary cases ('No') are reported from infected flocks.  
+* **_Country of birth_**, drop-down menu includes all reporting countries and the blank option. It is mandatory for all Positive and Inconclusive cases.
+* **_Year of birth_**, drop-down menu includes 105 values between 1995 and 2099. It is mandatory for all Positive and Inconclusive cases.
+* **_Month of birth_**, drop-down menu includes 12 values between January and December. It is mandatory for all Positive and Inconclusive cases.
+* Born in the flock, drop-down menu includes ‘Yes’ and ‘No’ and the blank option. If the animal was born in the holding referred to in Holding ID, click Yes
+* Breed, breed of the animal if known
+* Comment, open text field to be used in case additional information about the case and not provided so far is (to be filled only if strictly necessary).
 
 
 <p align="right">
