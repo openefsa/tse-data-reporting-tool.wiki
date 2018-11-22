@@ -2,8 +2,14 @@
 
 When creating a new entry for "random genotyping", the Data check field automatically shows the message "Add samples info". 
 
-The fields (text in bold refers to mandatory fields, instead, text in bold+italic font to conditionally mandatory fields) contained in the "Sample Level Data" form for genotyping are:
+In order to complete Sample Level Data (Level 2) for random genotyping, countries need to provide the information required in this form.
 
+Please note that there are 3 types of group of columns:
+* **Mandatory** (Bold font) columns which are represented with the asterisk symbol (*) aside each column header in the tool.
+* **Conditional mandatory** (Bold and Italic font), these columns are mandatory in certain conditions and are represented with the tilde symbol (~) aside the field name in the tool.
+* **Non Mandatory** all the rest of the fields which have not special symbol in the header name.
+
+Here are listed all the columns for random genotyping in Sample Level Data:
 * Data check, in this field are printed different warning messages which guide the user during the record data insertion 
 
 * **Sample ID**, open text field in which it is possible to write the unique identification number for each sample assigned by the reporting country. If the Sample ID is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative IDs. It is responsibility of the reporting country to submit data which can be traced
