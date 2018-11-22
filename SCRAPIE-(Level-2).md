@@ -7,7 +7,7 @@ Please note that there are 3 types of group of columns:
 * **Conditional mandatory** (Bold and Italic font), these columns are mandatory in certain conditions and are represented with the tilde symbol (~) aside the field name in the tool.
 * **Non Mandatory** all the rest of the fields which have not special symbol in the header name.
 
-Here are listed all the columns for the BSE Sample Level Data:
+Here are listed all the columns for Scrapie in Sample Level Data:
 * Data check, in this field are printed different warning messages which guide the user during the record data insertion 
 * **_Sample/case assessment_**, this field is represents the final status of the sample, according to the testing protocol, after conducting all the necessary analytical tests. Choose one of the following options:
   * Atypical scrapie
