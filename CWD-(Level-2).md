@@ -2,8 +2,14 @@
 
 In monitoring of CWD, two rows will be created for each positive or inconclusive sample, based on the assumption that samples from both obex and medial retropharyngeal lymph nodes have been collected and tested.
 
-The fields contained in the "Sample Level Data" form for monitoring of CWD are:
+In order to complete Sample Level Data (Level 2) for CWD, countries need to provide the information required in this form.
 
+Please note that there are 3 types of group of columns:
+* **Mandatory** (Bold font) columns which are represented with the asterisk symbol (*) aside each column header in the tool.
+* **Conditional mandatory** (Bold and Italic font), these columns are mandatory in certain conditions and are represented with the tilde symbol (~) aside the field name in the tool.
+* **Non Mandatory** all the rest of the fields which have not special symbol in the header name.
+
+Here are listed all the columns for CWD in Sample Level Data:
 * Data check, in this field are printed different warning messages which guide the user during the record data insertion 
 * **_Sample/case assessment_**, this field is represents the final status of the sample, according to the testing protocol, after conducting all the necessary analytical tests, according to the testing protocol.. Choose one of the following options:
   * BSE-not excluded (i.e. BSE like)
