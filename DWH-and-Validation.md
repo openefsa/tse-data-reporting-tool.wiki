@@ -6,7 +6,7 @@
 
 The scientific data warehouse (DWH) is available at the following address: [dwh.efsa.europa.eu](https://dwh.efsa.europa.eu/bi/asp/Main.aspx).
 
-_Please note that it is suggested to use Goggle Chrome as a browser for a better compatibility._
+_Please note that it is suggested to use Google Chrome as a browser for a better compatibility._
 
 Once in the scientific data warehouse (DWH), data can be visualised through Microstrategy reports. We kindly request that you check these reports to make sure that data reported are correct. If the data visualised in Microstrategy need to be replaced, the data provider has to press the **Reject** button available in the validation folder in Microstrategy and then after maximum 30 minutes, the data provider can replace the rejected transmission.
  
