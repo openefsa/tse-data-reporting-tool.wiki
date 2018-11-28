@@ -10,8 +10,8 @@ In order to prepare Scrapie data, countries need to produce (by querying their r
 The query needs to ’group by’ tested animals according the following variables (see also the [context definition](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)): Country, Sampling year, Sampling month, Species, Age class, Target group, First test type, First test, Herd/Flock status.
 
 The possible options for species are:
-* Sheep (Ovis aries L.)
-* Goat (Capra aegragus hircus L.$ Capra hircus L.)
+* Sheep (_Ovis aries _L.)
+* Goat (_Capra aegragus hircus_ L. _Capra hircus_ L.)
 
 The husbandry system is always supposed to be "farmed".
 
