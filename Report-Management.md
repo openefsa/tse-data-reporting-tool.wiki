@@ -39,7 +39,7 @@ The tool allows to copy the different combinations of a previous report. The ope
 * Open the report in which you want to import aggregated data
 * Select _**Import aggregated data**_ from the _**File**_ menu
 * The tool will show the list of reports locally available
-* Select the report to be downloaded and click on **_Import_**.
+* Select the report to be downloaded and click on **_Import_**
 
 ## Download a report from DCF
 The tool allows to download a monthly report previously uploaded on DCF and not stored locally (e.g. a report that was uploaded by a colleague using a different PC or because the tool is installed on a new PC).
