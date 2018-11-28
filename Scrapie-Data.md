@@ -33,7 +33,7 @@ The options for the Herd/Flock status are:
   * infected
   * not infected
 
-As an example, the outcome of the query could look like Figure below:
+As an example, the outcome of the query could look like the figure below:
 
 
 <p align="center">
