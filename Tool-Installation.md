@@ -7,9 +7,9 @@
 
 
 ## Requirements
-* **File extraction program**: Required to extract the content of the downloadable package (e.g. [7-Zip](http://www.7-zip.org/download.html), WinRAR etc.).
+* **File extraction program**: required to extract the content of the downloadable package (e.g. [7-Zip](http://www.7-zip.org/download.html), WinRAR etc.).
 
-* **Internet connection**: Required to allow the software to scan for updates and to connect with DCF.
+* **Internet connection**: required to allow the software to scan for updates and to connect with DCF.
 
 The process of installing the TSE data reporting tool has been further simplified with the latest updated version. 
 * Follow this installation process if you are an **external users** (https://github.com/openefsa/TSE-data-reporting-tool/wiki/External-users)
