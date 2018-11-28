@@ -37,9 +37,9 @@ To close the opened report select _**Close report**_ from the _**File**_ menu.
 ## Copy data from another report
 The tool allows to copy the different combinations of a previous report. The opened report will be completely overwritten, by the imported data (this operation is normally executed at the beginning when a new report is created an opened).
 * Open the report in which you want to import aggregated data
-* select _**Import aggregated data**_ from the _**File**_ menu
-* the tool will show the list of reports locally available
-* select the report to be downloaded and click on **_Import_**.
+* Select _**Import aggregated data**_ from the _**File**_ menu
+* The tool will show the list of reports locally available
+* Select the report to be downloaded and click on **_Import_**.
 
 ## Download a report from DCF
 The tool allows to download a monthly report previously uploaded on DCF and not stored locally (e.g. a report that was uploaded by a colleague using a different PC or because the tool is installed on a new PC).
