@@ -30,7 +30,7 @@ Please fill in all the required information (elements in _**bold**_ are mandator
 _Please note that if it is not possible to find the desired specific value/s in the drop-down lists contact zoonoses_support@efsa.europa.eu._
 
 Here are listed all the fields present into the Analytical Test Results (level 3) form:
-* **Res ID**, represents the _result ID_ of the specific record and it is automatically assigned by the tool. Please note that this field is is editable. It shall contain the unique Id assigned to the test at country level (if available)
+* **Res ID**, represents the _result ID_ of the specific record and it is automatically assigned by the tool. Please note that this field is editable. It shall contain the unique Id assigned to the test at country level (if available)
 
 * **Test type**, it is the type of the test executed
 
