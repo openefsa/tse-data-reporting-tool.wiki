@@ -28,7 +28,7 @@ To open a report, select _**Open report**_ option from the _**File**_ drop-down 
 </p>
 
 
-The first form shown when you open a report is related to the [aggregated level data](AggregatedLevel).
+The first form shown when you open a report is related to the [aggregated level data](Aggregated-Data-(Level-1)).
 The buttons in the main [toolbar](Toolbar) are enabled and disabled automatically based on the report status.
 
 ## Close a report
