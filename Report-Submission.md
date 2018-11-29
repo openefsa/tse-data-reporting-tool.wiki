@@ -4,7 +4,7 @@
     <img src="images/7-submission.svg" alt="Image"/>
 </p>
 
-Once the data in [Analytical Test Results](AnalyticalResult) (Level 3) form has been inserted, the entry is complete. You can go back to the [Aggregated Data](AggregatedLevel) (Level 1) if you need to create and enter data in a new entry. If not, you can proceed to the validation and submission of the report.
+Once the data in [Analytical Test Results](Analytical-Test-Results-(Level-3)) (Level 3) form has been inserted, the entry is complete. You can go back to the [Aggregated Data](Aggregated-Data-(Level-1)) (Level 1) if you need to create and enter data in a new entry. If not, you can proceed to the validation and submission of the report.
 
 You can validate and submit a report directly from level 1 if there are no positive or inconclusive results in any of the surveillance types nor the need to report random genotype data.
 
