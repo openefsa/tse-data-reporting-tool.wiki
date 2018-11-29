@@ -16,7 +16,7 @@ In case it is needed to edit a report which is in a different status click on th
 
 
 <p align="center">
-    <img src="images/CONF905.png" alt="Image"/>
+    <img src="images/CONF905_new.png" alt="Image"/>
 </p>
 
 
