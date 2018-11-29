@@ -12,9 +12,9 @@ Here are listed all the columns for Scrapie in Sample Level Data:
 * **_Sample/case assessment_**, this field is represents the final status of the sample, according to the testing protocol, after conducting all the necessary analytical tests. Choose one of the following options:
   * Atypical scrapie
   * Classical scrapie
-  * BSE-like
+  * BSE-not excluded (i.e. BSE-like)
   * CH1641-like
-  * Inconclusive
+  * Inconclusive case
   * Negative sample
 
   If the final status of the sample is not yet available, the option to select is ‘Inconclusive’ until the final result is available. A report will not be considered final in the tool if there is ‘Inconclusive’ selected in this field in any of the entries in the ‘Samples’ form. It is the responsibility of the reporting country to update the final assessment in the corresponding report during the reporting period (until 30 March of following year) so as to avoid mismatch in the number of cases between years. Nevertheless, EFSA will periodically ask reporting countries to update reports containing inconclusive status
