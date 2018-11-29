@@ -42,7 +42,7 @@ If instead the validation is passed, then the following pop up will appear and t
 </p>
 
 
-A _Locally validated_ report can then be sent to DCF (see 'Sending a monthly report section'). Please note that the validation of the TSE data reporting tool is NOT a replacement of the DCF one. For this reason, it is possible that a locally validated report could still get errors by DCF.
+A _Locally validated_ report can then be sent to DCF (see 'Sending a monthly report section'). 
 
 If you need to make further editing after the validation, press the ![](images/edit-icon.png) _**Edit**_ button (see 'Start editing a monthly report' section).
 
