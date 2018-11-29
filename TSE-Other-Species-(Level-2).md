@@ -16,7 +16,6 @@ Here are listed all the columns for TSE Other Species in Sample Level Data:
   * C-BSE
   * L-BSE
   * H_BSE
-  * CH1641-like
   * Inconclusive case
   * Negative sample
 
