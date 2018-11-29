@@ -95,7 +95,7 @@ Namely, these actions are the following:
 If any of these actions is performed, then it is needed to manually refresh the report status until the new status is retrieved, which is available only if the DCF finished to process the requested action.
 
 ### Display DCF Acknowledgement
-The ![](images/displayAck-icon.png) _**Display ack**_ button allows mainly to check if the on-line dataset  is at the same version with the local one.
+The ![](images/displayAck-icon.png) _**Display Ack Report**_ button allows mainly to check if the on-line dataset  is at the same version with the local one.
 Here are the list of warning messages that may appear after pressing the specific button into the [Toolbar](Toolbar):
 * **_"Please be aware that your local dataset is out of date since it has been modified with message _lastModifyingMessageId_"_**:  this case happens when the version of the local dataset is higher than the one retrieved from the DCF. Please check if there are other users working on the same dataset and, in that case, try to work separately. In case you are the only one working on the dataset and you received the message explained above then contact the [zoonoses_support](mailto:zoonoses_support@efsa.europa.eu?subject=Request%20of%20DCF%20organisation%20code&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20let%20me%20know%20which%20is%20the%20DCF%20organisation%20code%20assigned%20to%20my%20organisation?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,)
 
