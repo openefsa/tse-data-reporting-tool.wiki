@@ -26,6 +26,7 @@ Here are listed all the columns for random genotyping in Sample Level Data:
   * <18 months
   * 18-47 months
   * \>=48 months
+  * \>=18 months
   * Unknown
 
 * **_Animal ID_**, open text field in which it is possible to write the unique identification number for each animal assigned by the reporting country. The field is mandatory for all Positive and Inconclusive cases and if it is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of true and fake ID numbers. It is responsibility of the reporting country to submit data which can be traced.
