@@ -17,9 +17,9 @@ Here are listed all the columns for random genotyping in Sample Level Data:
 * **Part**, this field is pre-populated with "Obex" and it represents the main anatomical area of the sample. Select one of the following options if need to change the default value:
   * Blood
   * Brain
-  * Medial retropharyngeal lymph node
   * Obex
   * Other head lymph node
+  * Retropharyngeal lymph node
   * Tonsil
 
 * **_Age_**, the options available are:
