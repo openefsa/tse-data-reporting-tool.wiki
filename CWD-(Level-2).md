@@ -24,9 +24,9 @@ Here are listed all the columns for CWD in Sample Level Data:
 * **Part**, this field is pre-populated with "Obex" and it represents the main anatomical area of the sample. Select one of the following options if need to change the default value:
   * Blood
   * Brain
-  * Medial retropharyngeal lymph node
   * Obex
   * Other head lymph node
+  * Retropharyngeal lymph node
   * Tonsil
 
 * **_National case ID_**, open text field in which it is possible to write the unique identification number for each sample assigned by the reporting country. The field is mandatory for all Positive and Inconclusive cases and if it is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative IDs. It is responsibility of the reporting country to submit data which can be traced. 
