@@ -6,7 +6,7 @@ In order to open the Analytical Test Results (Level 3) form, complete all the re
     <img src="images/AutoInitResults.png" alt="Image"/>
 </p>
 
-The tool will automatically creates a row for each tests which migth have been executed, according to the [testing schemes](TSETestingSchemes).
+The tool will automatically creates a row for each tests which might have been executed, according to the [testing schemes](TSETestingSchemes).
 
 <p align="center">
     <img src="images/AutoInitResults2.png" alt="Image"/>
