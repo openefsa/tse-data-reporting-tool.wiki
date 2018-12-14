@@ -3,9 +3,9 @@
 In order to complete Aggregated Data (level 1) for TSE (Other species), countries need to fill in the following columns and provide aggregated data calculated similarly as specified in the BSE data preparation [page](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-Data).
 
 Please note that there are 3 types of group of columns:
-* **Mandatory** (Bold font) columns which are represented with the asterisk symbol (*) aside each column header in the tool.
-* **Conditional mandatory** (Bold and Italic font), these columns are mandatory in certain conditions and are represented with the tilde symbol (~) aside the field name in the tool.
-* **Non Mandatory** all the rest of the fields which have not special symbol in the header name.
+* **Mandatory** (Bold font) columns which are indicated with an asterisk symbol (*) in the column header.
+* **Conditional mandatory** (Bold and Italic font) columns are mandatory in certain conditions and which are indicated with a tilde symbol (~) in the column header.
+* **Non Mandatory** all the rest of the fields which have not special symbol in the column header.
 
 Here are listed all the columns for the TSE (Other species) aggregated data:
 * Data check, this field is not editable and contain error/warning messages which guide the user during the editing
@@ -60,8 +60,8 @@ Here are listed all the columns for the TSE (Other species) aggregated data:
 * **Sex**, editable field set by default with the value selected in the [Preferences](Preferences) in case a CWD record has been created otherwise pre-filled with "Mixed females and males"
 * **_First test type_**, editable and automatically pre-filled with the test type selected during the [Preferences](Preferences) set up
 * **_First test_**, editable and automatically pre-filled with the test selected during the [Preferences](Preferences) set up
-* **_Herd/Flock status_**, not applicable for BSE aggregated data 
-* **_PSUId_**, not applicable for BSE
+* **_Herd/Flock status_**, not applicable  
+* **_PSUId_**, not applicable
 * **_Negative_**, it refers to the total number (within the month) of negative animals
 * **_Positive_**, it refers to the total number (within the month) of animals considered as positive cases.
 * **_Inconclusive_**, it refers to the total number (within the month) of animals considered as inconclusive cases.
