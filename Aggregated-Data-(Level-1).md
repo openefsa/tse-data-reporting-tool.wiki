@@ -1,12 +1,12 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-Once the report has been created (check the [Report Management](Report-Management) section for further information), in order to add records into the Aggregated Data (level 1), select from the drop down menu, situated just aside the label _**"Add data related to"**_ one of the five group of disease:
+Once a monthly report has been created (check the [Report Management](Report-Management) section for further information) the report is ready to populate it with records at level 1 (aggregated data). Adding records is done by selecting from the drop down menu, situated just aside the label _**"Add data related to"**_ one of the five group of disease:
 
-* monitoring of BSE
+* monitoring of BSE;
 * monitoring of SCRAPIE;
-* monitoring of CWD
-* random genotyping
-* monitoring of TSE (other species) 
+* monitoring of CWD;
+* random genotyping;
+* monitoring of TSE (other species).
 
 
 <p align="center">
