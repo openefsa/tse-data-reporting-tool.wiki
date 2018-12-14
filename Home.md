@@ -12,7 +12,7 @@ _Please note that, in order to be able to upload and submit the data to DCF, a d
 
 _If you are not registered as a data provider for the TSE data collection please send an email to **zoonoses_support@efsa.europa.eu**._ 
 
-_If you are already registered and you forgot your password please follow the [password recovery guide](PasswordRecovery)._
+_If you are already registered and you forgot your password please follow the **[password recovery guide](PasswordRecovery).**_
 
 <p align="right">
    <a href="https://github.com/openefsa/TSE-data-reporting-tool/wiki/Disclaimer">Next</a>
