@@ -21,7 +21,7 @@ Here are listed all the columns for the SCRAPIE aggregated data:
   * \>=48 months
   * \>=18 months: this is the requirement according Regulation No. 999/2001;
   * Unknown
-**It is encouraged (if possible) to use the classes 18-47 months and > 48 months instead of >18 months and Unknown **
+_**It is encouraged (if possible) to use the classes 18-47 months and > 48 months instead of >18 months and Unknown **_
 
 * **_Target group_**, available options are:
   * EM: eradication measures
