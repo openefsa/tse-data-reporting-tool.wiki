@@ -36,18 +36,18 @@ Here are listed all the columns for the CWD aggregated data:
   * HSNHC: hunted/slaughtered not fit for human consumption 
   * NSHC: not slaughtered for human consumption
 
-
 * **Sex**, editable field set by default with the value selected in the [Preferences](Preferences) in case a CWD record has been created otherwise pre-filled with "Mixed females and males" 
 * **_First test type_**, editable and automatically pre-filled with the test type selected during the [Preferences](Preferences) set up
 * **_First test_**, editable and automatically pre-filled with the test selected during the [Preferences](Preferences) set up
 * **_Herd/Flock status_**, not applicable for CWD aggregated data
 * **_PSUId_**, mandatory or not depending on the value set for the voice _CWD Extended Context_ in the [Preferences](Preferences)
-* **_Negative_**, it refers to the total number (within the month) of negative animals
-* **_Positive_**, it refers to the total number (within the month) of animals considered as positive cases.
-* **_Inconclusive_**, it refers to the total number (within the month) of animals considered as inconclusive cases.
+* **_Negative_**, it refers to the total number of negative tested animals
+* **_Positive_**, it refers to the total number of animals considered as positive cases.
+* **_Inconclusive_**, it refers to the total number of animals considered as inconclusive cases.
 * Tested, automatically updated with the sum of the values entered in the fields "Negative", "Positive" and "Inconclusive"
-* **_Unsuitable_**, the value present in this field it is assumed as the number of samples which haven't been tested and hence it is not included into the sum calculation under the "Tested" column
+* **_Unsuitable_**, it refers to the total number of samples submitted for testing but which finally could not be tested (due to bad quality of samples) and hence it is not included into the sum calculation under the "Tested" column
 * **ProgID**, this field (not editable) is automatically generated and identifies a unique combination of previous variables.
+
 
 
 <p align="right">
