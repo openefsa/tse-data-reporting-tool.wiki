@@ -13,7 +13,7 @@ The possible options for species are:
 * Goat (_Capra aegragus hircus_ L., _Capra hircus_ L.)
 The husbandry system is always pre-filled in with "farmed".
 The options for the Herd/Flock status are:
-  * infected: _**should be used to report cases that are not index cases**_
+  * infected: _**should be used to report non-index cases**_
   * not infected: _**should be used to report index cases**_
 
 As an example, the outcome of the query could look like the figure below:
