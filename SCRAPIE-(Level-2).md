@@ -5,7 +5,7 @@ In order to complete Sample Level Data (Level 2) for Scrapie, countries need to 
 Please note that there are 3 types of group of columns:
 * **Mandatory** (Bold font) columns which are represented with the asterisk symbol (*) aside each column header in the tool.
 * **Conditional mandatory** (Bold and Italic font), these columns are mandatory in certain conditions and are represented with the tilde symbol (~) aside the field name in the tool.
-
+* **Non Mandatory** all the rest of the fields which have not special symbol in the column header.
 
 Here are listed all the columns for Scrapie in Sample Level Data:
 * Data check, in this field different warning messages are shown which guide the user during the record submission 
