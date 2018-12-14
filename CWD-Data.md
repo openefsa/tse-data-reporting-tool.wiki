@@ -7,25 +7,13 @@ In order to prepare CWD data, countries need to produce (by querying their respe
 * the _**total number of tested animals**_ (which is the sum of previous figures); 
 * the number of _**unsuitable samples**_ (i.e. samples which were considered not suitable for testing, and for this reason not concurring in defining the total number of tested animals).
 
-The query needs to "group by" tested animals according the following variables (see also the [context definition](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)): Country, Sampling year, Sampling month, Species, Age class, Target group, First test type, First test, Husbandry system (farmed, wild or semi-domesticated) and, if applicable, also Sex and Primary Sampling Unit.
+In order to aggregate the data as such, the MSs needs to "group by" tested animals according the following variables (see also the [context definition](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)): Country, Sampling year, Sampling month, Species, Age class, Target group, First test type, First test, Husbandry system (farmed, wild or semi-domesticated) and, if applicable, also Sex and Primary Sampling Unit (PSUId).
 
-_Please note that the "Sex" and "Primary Sampling Unit" variables are mandatory, as specified in the [context definition](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation), for the following MSs: Estonia, Finland, Latvia, Lithuania, Poland and Sweden._
+_Please note that the "Sex" and "PSUId" variables are mandatory, as specified in the [context definition](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation), for the following MSs: Estonia, Finland, Latvia, Lithuania, Poland and Sweden._
 
-The possible target groups are: 
-* SUS (clinical suspect animals)
-* RK (road/predator killed) – only applicable for wild animals
-* FC (fallen/culled)
-* HSNHC (hunted/slaughtered not fit for human consumption)
-* HSHC (hunted/slaughtered fit for human consumption).
-
-The possible age classes are: 
-* <12 months
-* \>=12 months
-* Unknown (not recommended for farmed animals)
-
-The husbandry system options are: 
-* Farmed
-* Semi-domesticated
+The husbandry system options provided in the tool for CWD: 
+* Farmed;
+* Semi-domesticated;
 * Wild.
 
 As an example, the outcome of the query could look like Figure below:
