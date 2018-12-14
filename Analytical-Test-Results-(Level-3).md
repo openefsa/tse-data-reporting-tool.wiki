@@ -42,7 +42,8 @@ Here are listed all the fields present into the Analytical Test Results (level 3
 
 * **Portion**, it is the part (of the animal/sample) tested
 
-* _Allele 1_ and _Allele 2_, define the final genotype of the animal. Different options are available (e.g. AFRR, ALRR, etc); "ZZZZ" should be used in case the genotype could not be determined.
+* _Allele 1_ and _Allele 2_, define the final genotype of the animal. Different options are available (e.g. AFRR, ALRR, etc). **Genotype reporting is mandatory for all scrapie cases (sheep and goats).**
+"ZZZZ" should be used in case the genotype could not be determined.
 
 Once completed close the form.
 
