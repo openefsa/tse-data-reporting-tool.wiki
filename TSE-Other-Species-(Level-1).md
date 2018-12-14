@@ -62,12 +62,12 @@ Here are listed all the columns for the TSE (Other species) aggregated data:
 * **_First test_**, editable and automatically pre-filled with the test selected during the [Preferences](Preferences) set up
 * **_Herd/Flock status_**, not applicable  
 * **_PSUId_**, not applicable
-* **_Negative_**, it refers to the total number (within the month) of negative animals
-* **_Positive_**, it refers to the total number (within the month) of animals considered as positive cases.
-* **_Inconclusive_**, it refers to the total number (within the month) of animals considered as inconclusive cases.
-* Tested, automatically updated with the sum of the values entered in the fields ‘Negative’, ‘Positive’ and ‘Inconclusive’
-* **_Unsuitable_**, the value present in this field it is assumed as the number of samples which haven't been tested and hence it is not included into the sum calculation under the "Tested" column
-* **ProgID**, this field is automatically generated and identifies a unique combination of previous variables.
+* **_Negative_**, it refers to the total number of negative tested animals
+* **_Positive_**, it refers to the total number of animals considered as positive cases.
+* **_Inconclusive_**, it refers to the total number of animals considered as inconclusive cases.
+* Tested, automatically updated with the sum of the values entered in the fields "Negative", "Positive" and "Inconclusive"
+* **_Unsuitable_**, it refers to the total number of samples submitted for testing but which finally could not be tested (due to bad quality of samples) and hence it is not included into the sum calculation under the "Tested" column
+* **ProgID**, this field (not editable) is automatically generated and identifies a unique combination of previous variables.
 
 
 <p align="right">
