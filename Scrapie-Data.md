@@ -2,8 +2,8 @@
 
 In order to prepare Scrapie data, countries need to produce (by querying their respective databases) the following aggregated figures:  
 * the number of _**negative tested animals**_;
-* the number of positive tested animals for which the type of TSE has been completely discriminated (_**positive cases**_);
-* the number of positive tested animals for which the type of TSE has not been completely discriminated (_**inconclusive cases**_);
+* the number of positive tested animals for which the scrapie case type has been completely discriminated (_**positive cases**_);
+* the number of positive tested animals for which the scrapie case type has not been completely discriminated (_**inconclusive cases**_);
 * the _**total number of tested animals**_ (which is the sum of previous figures); 
 * the number of _**unsuitable samples**_ (i.e. samples which were considered not suitable for testing, and for this reason not concurring in defining the total number of tested animals).
 
