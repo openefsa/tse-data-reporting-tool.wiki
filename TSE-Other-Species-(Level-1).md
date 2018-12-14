@@ -41,7 +41,7 @@ Here are listed all the columns for the TSE (Other species) aggregated data:
   * 132-143 months
   * 144-155 months
   * \>=156 months
-  * Unknown (not recommended)
+  * Unknown 
 
 * **_Target group_**, available options are:
   * HS:  healthy slaughtered at abattoir and home killed for human consumption
