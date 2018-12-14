@@ -1,12 +1,12 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-In order to open the Analytical Test Results (Level 3) form, complete all the required fields for the specific record created in the [Sample Level Data](Sample-Level-Data-(Level-2)) (the _Data check_ column shows the _**Add tests details**_ message) and then right click on the record and select the _**Open analitycal results form**_ option.
+In order to complete the Analytical Test Results (Level 3) form, complete all the required fields for the specific record created in the [Sample Level Data](Sample-Level-Data-(Level-2)) (the _Data check_ column shows the _**Add tests details**_ message) and then right click on the record and select the _**Open analytical results form**_ option.
 
 <p align="center">
     <img src="images/AutoInitResults.png" alt="Image"/>
 </p>
 
-The tool will automatically creates a row for each tests which might have been executed, according to the [testing schemes](TSETestingSchemes).
+The tool automatically creates a row for each diagnostic test which might have been executed, according to the [testing schemes](TSETestingSchemes).
 
 <p align="center">
     <img src="images/AutoInitResults2.png" alt="Image"/>
@@ -23,9 +23,9 @@ On the top of the form, the tool shows the information related to the sample.
 The user can delete records by selecting them and by right clicking on the selection choosing _**Delete records**_.
 To add new records click on the _**New row**_ button.
 
-It is possible also to add rows for samples which have been assessed as _Negative_.
+It is possible also to add rows (diagnostic tests) for samples which have been assessed as _Negative_.
 
-Please fill in all the required information (elements in _**bold**_ are mandatory and represented in the tool with the asterisk symbol (*) just aside the header name, conditionally mandatory fields instead are written using the _Italic_ font and represented with the tilde symbol (~) aside the header name).
+Please fill in all the required information (elements in _**bold**_ are mandatory and indicated by an asterisk symbol (*) in the column header. Conditionally mandatory fields instead are indicated with an _Italic_ font and a tilde symbol (~) in the column header).
 
 _Please note that if it is not possible to find the desired specific value/s in the drop-down lists contact zoonoses_support@efsa.europa.eu._
 
@@ -40,11 +40,11 @@ Here are listed all the fields present into the Analytical Test Results (level 3
 
 * **Year of analysis**, it is the year of execution of the test
 
-* **Portion**, portion of the inserted analysis
+* **Portion**, it is the part (of the animal/sample) tested
 
-* _Allele 1_ and _Allele 2_, these fields store the description of the allele. Please note that these are required for genotyping (use "ZZZZ" in case the genotyping test was not able to provide an interpretable result) and not applicable for other tests.
+* _Allele 1_ and _Allele 2_, define the final genotype of the animal. Different options are available (e.g. AFRR, ALRR, etc); "ZZZZ" should be used in case the genotype could not be determined.
 
-Once completed the data editing, simply close the forms clicking on the X in the top right corner of the windows.
+Once completed close the form.
 
 
 <p align="right">
