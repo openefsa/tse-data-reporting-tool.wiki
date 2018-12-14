@@ -1,11 +1,11 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
 ## Create a report
-A new report can be created within the tool by selecting the _**New report**_ option from the _**File**_ drop-down list situated at the top-left corner of the main page of the tool. This will open a new window, which allows selecting the needed report information, that are: the report year, the report month and the country. 
+A new report can be created by selecting the _**New report**_ option from the _**File**_ drop-down list situated at the top-left corner of the main page of the tool. This will open a new window, which allows to select the necessary information for a report: the reporting year, the reporting/sampling month and the country. 
 
-_Please note that the report country is automatically filled with the one selected in the tool [preferences](Preferences)._
+_Please note that country is automatically pre-filled with the one selected in the tool [preferences](Preferences)._
 
-Once the report information are filled in, the _**Create**_ button of the window will be enabled as shown in the figure below. 
+Once this information is completed select the _**Create**_ button of the window as shown in the figure below. 
 
 <p align="center">
     <img src="images/create_report.png" alt="Image"/>
@@ -15,7 +15,7 @@ Press this button to create the new report locally.
 
 _Please note that the tool will now automatically check if the report already exists in DCF, therefore an internet connection is required to perform this step._
 
-In case a report for the same month already exists, the application will raise a warning, suggesting actions needed to solve the issue.
+In case there is already a report created for a specific month, the application will raise a warning and saying that there is already a monthly report. **Therefore a monthly report should only be created once**.
 
 _When a new report is created, it is _**NOT**_ automatically opened._
 
@@ -42,7 +42,7 @@ The tool allows to copy the different combinations of a previous report. The ope
 * Select the report to be downloaded and click on **_Import_**
 
 ## Download a report from DCF
-The tool allows to download a monthly report previously uploaded on DCF and not stored locally (e.g. a report that was uploaded by a colleague using a different PC or because the tool is installed on a new PC).
+The tool allows to download a previously created monthly report that has been uploaded on DCF and not stored locally (as an example this can be a monthly report that was uploaded by a colleague using a different PC or because the TSE reporting tool was installed on a new computer).
 * In case a report is opened, close it
 * Select _**Download report**_ from the _**File**_ menu
 * The tool will show the list of TSE data collections which are related to your account
