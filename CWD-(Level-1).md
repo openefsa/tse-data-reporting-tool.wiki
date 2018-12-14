@@ -3,9 +3,10 @@
 In order to complete Aggregated Data (level 1) for CWD (cervids), countries need to fill in the following columns and provide aggregated data calculated as specified in the Scrapie data preparation [page](https://github.com/openefsa/TSE-data-reporting-tool/wiki/CWD-Data).
 
 Please note that there are 3 types of group of columns:
-* **Mandatory** (Bold font) columns which are represented with the asterisk symbol (*) aside each column header in the tool.
-* **Conditional mandatory** (Bold and Italic font), these columns are mandatory in certain conditions and are represented with the tilde symbol (~) aside the field name in the tool.
-* **Non Mandatory** all the rest of the fields which have not special symbol in the header name.
+* **Mandatory (Bold font)** columns which are indicated with an asterisk symbol (*) in the column header.
+* **Conditional mandatory** (Bold and Italic font), columns are mandatory in certain conditions and which are indicated with a tilde symbol (~) in the column header.
+* **Non Mandatory** all the rest of the fields which have not special symbol in the column header.
+
 
 Here are listed all the columns for the CWD aggregated data:
 * Data check, this field is not editable and contain error/warning messages which guide the user during the editing
@@ -23,7 +24,11 @@ Here are listed all the columns for the CWD aggregated data:
   * White-tailed deer (Odocoileus virginianus)
   * Wild forest reindeer (Rangifer tarandus fennicus)
 
-* **_Husbandry system_**, the field, pre-populated with "Farmed", is editable only if a record of CWD or BSE (other species) is present
+* **_Husbandry system_**, possible values are:
+  * farmed/captive
+  * semi-domesticated
+  * wild
+
 * **_Age class_**, possible values are:
   * <12 months
   * \>=12 months
@@ -35,12 +40,13 @@ Here are listed all the columns for the CWD aggregated data:
   * FC: fallen/culled  
   * HSNHC: hunted/slaughtered not fit for human consumption 
   * NSHC: not slaughtered for human consumption
-
-* **Sex**, editable field set by default with the value selected in the [Preferences](Preferences) in case a CWD record has been created otherwise pre-filled with "Mixed females and males" 
+* **Sex**, available options are:
+  * female
+  * male  
 * **_First test type_**, editable and automatically pre-filled with the test type selected during the [Preferences](Preferences) set up
 * **_First test_**, editable and automatically pre-filled with the test selected during the [Preferences](Preferences) set up
 * **_Herd/Flock status_**, not applicable for CWD aggregated data
-* **_PSUId_**, mandatory or not depending on the value set for the voice _CWD Extended Context_ in the [Preferences](Preferences)
+* **_PSUId_**, mandatory or not depending on the value defined in the the [Preferences](Preferences) set up. 
 * **_Negative_**, it refers to the total number of negative tested animals
 * **_Positive_**, it refers to the total number of animals considered as positive cases.
 * **_Inconclusive_**, it refers to the total number of animals considered as inconclusive cases.
