@@ -4,21 +4,19 @@
     <img src="images/7-submission.svg" alt="Image"/>
 </p>
 
-Once the data in [Analytical Test Results](Analytical-Test-Results-(Level-3)) (Level 3) form has been inserted, the entry is complete. You can go back to the [Aggregated Data](Aggregated-Data-(Level-1)) (Level 1) if you need to create and enter data in a new entry. If not, you can proceed to the validation and submission of the report.
-
-You can validate and submit a report directly from level 1 if there are no positive or inconclusive results in any of the surveillance types nor the need to report random genotype data.
-
-A single entry or more can be deleted by right-clicking on the record/s and then select the **Delete records** option. You will be asked for confirmation with a warning message CONF906. Click **Yes** in order to delete definitely the entries with all the related data.
-It is possible to edit a report only if its status is _Draft_ otherwise, if the report is in a different status click on the **Edit** button ![](images/edit-icon.png) which is situated in the [Toolbar](Toolbar) (check [Report Editing](Report-Editing) section for further information.
+Once the data in [Analytical Test Results](Analytical-Test-Results-(Level-3)) (Level 3) form has been inserted, the entry can be considered as completed.
+If so, you can go back to the [Aggregated Data](Aggregated-Data-(Level-1)) (Level 1) if you need to create a new entry (row). 
 
 Once all the entries are correct ("OK" message appears in the "Data check" column), you can proceed with the validation and submission of the report.
 
-_Please note that the data are automatically saved every time you click on the empty rows below the populated entry rows._
+Before submission there is always the possibility to delete one or more entries (in case of errors): to do so use right-clicking on the record/s and then select the **Delete records** option. You will be asked for confirmation with a warning message CONF906. Click **Yes** in order to delete definitely the entries with all the related data.
 
+It is possible to edit a report only if its status is _Draft_. If the report is in a different status click on the **Edit** button ![](images/edit-icon.png) which is situated in the [Toolbar](Toolbar) (check [Report Editing](Report-Editing) section for further information.
+
+**Validation and submission to DCF can be done using the [Toolbar](Toolbar).**
 
 ### Check Local Report
-The next step after creating a report is to validate it. In particular, it is not possible to send the report to DCF if it is not locally validated (i.e. within the TSE data submission tool).
-It is possible to validate a report by clicking the ![](images/checkReport-icon.png) _**Check**_ button while the report status is _Draft_.
+The first step after completing a report is to locally validate this report. It is not possible to send the report to DCF if it is not locally validated. To locally validate a report click the ![](images/checkReport-icon.png) _**Check**_ button while the report status is _Draft_.
 
 By clicking the **Check** button an automatic data check is performed on the report's information. This allows the user to see if the report is correct or not. In the following are listed the possible messages:
 
@@ -36,15 +34,12 @@ By clicking the **Check** button an automatic data check is performed on the rep
       <img src="images/CheckReportOk.png" alt="Image"/>
   </p>
 
-Please note that the validation of the TSE data reporting tool is NOT a replacement of the DCF one. For this reason, it is possible that a locally validated report could still get errors by DCF. If you need to make further editing after the validation, press the ![](images/edit-icon.png) _**Edit**_ button (see the "Report Editing" sub-section above).
+**Please note that the validation of the TSE data reporting tool is NOT a replacement of the DCF one. For this reason, it is possible that a locally validated report still can have errors detected by EFSA's DCF.** If you need to make further editing after the validation, press the ![](images/edit-icon.png) _**Edit**_ button (see the "Report Editing" sub-section above).
 
 _Please note that this action will disable the ![](images/send-icon.png) _**Send**_ button until the report will be validated again._
 
-_Please note that the validation of the TSE data submission tool is **not a replacement** of the DCF one. For this reason, it is possible that a locally validated report could still get errors from DCF._
-
-
 ### Send Local Report
-A monthly report can be sent to DCF directly from the TSE data reporting tool, without using the DCF web interface. This makes the send process much easier and quick. To upload a report, just click on ![](images/send-icon.png) _**Send**_ button. This action will generate a new pop-up warning message as the one below:
+A monthly report can be sent to DCF directly from the TSE data reporting tool, without using the DCF web interface.  To upload a report, just click on ![](images/send-icon.png) _**Send**_ button. This action will generate a new pop-up warning message as the one below:
 
 
 <p align="center">
@@ -66,10 +61,10 @@ _Please note that it is not possible to change the report content until it is co
 
 As the DCF finishes processing the report, an email will be created automatically addressed to zoonoses_support@efsa.europa.eu showing the new dataset status and the list of discovered errors attached (if present). If the profile of the data provider is incomplete, the report cannot reach DCF and you will get also an error message asking to contact the zoonoses_support@efsa.europa.eu.
 
-_Please note that the TSE data reporting tool does not automatically update the status of the report on your local machine, therefore, once received the email you should manually refresh its status._
+_Please note that the TSE data reporting tool does not automatically update the status of the report on your local machine, therefore, once received the email **you should manually refresh its status._**
 
 ### Submit Local Report
-The ![](images/submit-icon.png) _**Submit**_ button allows submitting a report into the EFSA data warehouse. In particular, this can be done only if the report to submit is in status _Valid_ or _Valid with warnings_. Note that the TSE data reporting tool does not automatically update the status of the report on your local machine, therefore, you must manually refresh its status if needed.
+The ![](images/submit-icon.png) _**Submit**_ button allows submitting a report into the EFSA data warehouse (DWH). In particular, this can be done only if the report to submit is in status _Valid_ or _Valid with warnings_. Note that the TSE data reporting tool does not automatically update the status of the report on your local machine, therefore, you must manually refresh its status if needed.
 
 A _submitted_ report needs to be checked by the data provider in the validation report that will be made available at this [link](https://dwh.efsa.europa.eu/bi/asp/Main.aspx). Once the report will be further checked and accepted within the validation report, it will be processed and included in the _**EFSA Scientific Data Warehouse**_. The report/dataset will then get the _Accepted DWH_ status.
 
