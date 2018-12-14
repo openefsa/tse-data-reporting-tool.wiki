@@ -10,8 +10,8 @@ Please note that there are 3 types of group of columns:
 * **Non Mandatory** all the rest of the fields which have not special symbol in the column header.
 
 Here are listed all the columns for CWD in Sample Level Data:
-* Data check,
-* **_Sample/case assessment_**, this field is represents the final status of the sample, according to the testing protocol, after conducting all the necessary analytical tests, according to the testing protocol.. Choose one of the following options:
+* Data check,in this field different warning messages are shown which guide the user during the record submission
+* **_Sample/case assessment_**, this field is represents the final status of the sample, according to the testing protocol, after conducting all the necessary analytical tests, according to the testing protocol. Choose one of the following options:
   * BSE-not excluded (i.e. BSE like)
   * CWD
   * Inconclusive case
@@ -31,7 +31,7 @@ Here are listed all the columns for CWD in Sample Level Data:
 
 * **_National case ID_**, open text field in which it is possible to write the unique identification number for each sample assigned by the reporting country. The field is mandatory for all Positive and Inconclusive cases and if it is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative IDs. It is responsibility of the reporting country to submit data which can be traced. 
 The syntax of the National case ID should be such that they cannot be confused with cases from reporting countries. A proposed syntax is to include the ISO code for the reporting country followed by the type, year and the national identifier of the case. For example, the first case of CWD in Croatia in 2022 would be: HRCWD20180001 or HR/CWD/2018/0001.
-In the case of CWD, the national case ID should be the same for the two different samples of the same animal.
+**In the case of CWD, the national case ID should be the same for the two different samples of the same animal.**
 
 * **_Animal ID_**, open text field in which it is possible to write the unique identification number for each animal assigned by the reporting country. The field is mandatory for all Positive and Inconclusive cases and if it is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of true and fake ID numbers. It is responsibility of the reporting country to submit data which can be traced.
 it is the unique number assigned to the animal by the reporting country. If the Animal ID is considered to be confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative IDs. It is responsibility of the reporting country to submit data which can be traced
