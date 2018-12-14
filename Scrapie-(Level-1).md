@@ -15,12 +15,13 @@ Here are listed all the columns for the SCRAPIE aggregated data:
   * Goat (Capra aegragus hircus L.$ Capra hircus L.)
 
 * **_Husbandry system_**, the field, pre-populated with "Farmed", is editable only if a record of CWD or BSE (other species) is present
-* **_Age class_**, possible values are:
+* **_Age class_**, possible values are: 
   * <18 months
   * 18-47 months
   * \>=48 months
-  * \>=18 months
+  * \>=18 months: this is the requirement according Regulation No. 999/2001;
   * Unknown
+**It is encouraged (if possible) to use the classes 18-47 months and > 48 months instead of >18 months and Unknown **
 
 * **_Target group_**, available options are:
   * EM: eradication measures
@@ -29,18 +30,18 @@ Here are listed all the columns for the SCRAPIE aggregated data:
   * SHC: slaughtered for human consumption at abattoir and home killed for human
   * NSHC: not slaughtered for human consumption
 
-* **Sex**, editable field set by default with the value selected in the [Preferences](Preferences) in case a CWD record has been created otherwise pre-filled with "Mixed females and males"
+* **Sex**, pre-filled with "Mixed females and males"
 * **_First test type_**, editable and automatically pre-filled with the test type selected during the [Preferences](Preferences) set up
 * **_First test_**, editable and automatically pre-filled with the test selected during the [Preferences](Preferences) set up
 * **Herd/Flock status**, editable (pre filled with "not infected"). Available options are:
   * infected
   * not infected
 * **_PSUId_**, not applicable for Scrapie
-* **_Negative_**, it refers to the total number (within the month) of negative animals
-* **_Positive_**, it refers to the total number (within the month) of animals considered as positive cases.
-* **_Inconclusive_**, it refers to the total number (within the month) of animals considered as inconclusive cases.
+* **_Negative_**, it refers to the total number of negative tested animals
+* **_Positive_**, it refers to the total number of animals considered as positive cases.
+* **_Inconclusive_**, it refers to the total number of animals considered as inconclusive cases.
 * Tested, automatically updated with the sum of the values entered in the fields "Negative", "Positive" and "Inconclusive"
-* **_Unsuitable_**, the value present in this field it is assumed as the number of samples which haven't been tested and hence it is not included into the sum calculation under the "Tested" column
+* **_Unsuitable_**, it refers to the total number of samples submitted for testing but which finally could not be tested (due to bad quality of samples) and hence it is not included into the sum calculation under the "Tested" column
 * **ProgID**, this field (not editable) is automatically generated and identifies a unique combination of previous variables.
 
 
