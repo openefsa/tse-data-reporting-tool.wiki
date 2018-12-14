@@ -3,20 +3,21 @@
 In order to complete Sample Level Data (Level 2) for BSE, countries need to provide the information required in this form.
 
 Please note that there are 3 types of group of columns:
-* **Mandatory** (Bold font) columns which are represented with the asterisk symbol (*) aside each column header in the tool.
-* **Conditional mandatory** (Bold and Italic font), these columns are mandatory in certain conditions and are represented with the tilde symbol (~) aside the field name in the tool.
-* **Non Mandatory** all the rest of the fields which have not special symbol in the header name.
+* **Mandatory** (Bold font) columns which are indicated with an asterisk symbol (*) in the column header.
+* **Conditional mandatory** (Bold and Italic font) columns are mandatory in certain conditions and which are indicated with a tilde symbol (~) in the column header.
+* **Non Mandatory** all the rest of the fields which have not special symbol in the column header.
+
 
 Here are listed all the columns for the BSE Sample Level Data:
-* Data check, in this field are printed different warning messages which guide the user during the record data insertion 
-* **_Sample/case assessment_**, this field is represents the final status of the sample, according to the testing protocol, after conducting all the necessary analytical tests. Choose one of the following options:
+* Data check, in this field different warning messages are shown which guide the user during the record submission 
+* **_Sample/case assessment_**, this field is represents the final status of the BSE case. Choose one of the following options:
   * C-BSE
   * L-type
   * H-type
   * Inconclusive case
   * Negative sample
 
-  If the final status of the sample is not yet available, the option to select is ‘Inconclusive’ until the final result is available. A report will not be considered final in the tool if there is ‘Inconclusive’ selected in this field in any of the entries in the ‘Samples’ form. It is the responsibility of the reporting country to update the final assessment in the corresponding report during the reporting period (until 30 March of following year) so as to avoid mismatch in the number of cases between years. Nevertheless, EFSA will periodically ask reporting countries to update reports containing inconclusive status
+  If the final status of the sample is not yet available, there is the option to select ‘Inconclusive’ until the final result is available. A report will not be considered final in the tool if there is ‘Inconclusive’ selected in this field in any of the entries in the ‘Samples’ form. It is the responsibility of the reporting country to update the final assessment in the corresponding report during the reporting period (until 30 March of following year) so as to avoid mismatch in the number of cases between years. Nevertheless, EFSA will periodically ask reporting countries to update reports containing inconclusive status
 
 * **Sample ID**, open text field in which it is possible to write the unique identification number for each sample assigned by the reporting country. If the Sample ID is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative ID numbers. It is responsibility of the reporting country to submit data which can be traced
 
