@@ -1,6 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-In order to prepare BSE data, countries need to produce (by querying their respective databases) the following aggregated figures:  
+In order to prepare BSE data, countries need to produce (by querying their respective databases) aggregated data for the following metrics:  
 * the number of _**negative tested animals**_;
 * the number of positive tested animals for which the type of TSE has been completely discriminated (_**positive cases**_);
 * the number of positive tested animals for which the type of TSE has not been completely discriminated (_**inconclusive cases**_);
