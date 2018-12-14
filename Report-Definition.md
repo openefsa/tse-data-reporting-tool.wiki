@@ -11,14 +11,14 @@ A report is a set of monitoring data (BSE,Scrapie,CWD,random genotyping) related
 MSs are requested to submit each monthly report as a separate dataset (i.e. a different XML data file). Each monthly report can contain all the monitoring data related to samples collected within a certain month.
 
 Different types of data are:
-* aggregated data on BSE, Scrapie and CWD;
-* individual sample level data;
-* analytical test results;
-* random genotyping data on sheep.
+* Aggregated data on BSE, Scrapie and CWD;
+* Individual sample level data;
+* Analytical test results;
+* Random genotyping data in sheep.
 
-Data shall be included in the monthly report related to the month in which the samples are collected even if the samples are tested at a later stage (in a different month). To avoid double reporting it is recommended to report only final results (waiting until all results of all analytical methods required are completed and known). For example, if a country has all results available at the end of April 2018 for the samples collected in February 2018, then the complete February report should be uploaded to DCF in April (once results are available).
+The monthly report contains the final results of those samples/animals related to the month in which the animals/samples are collected even if the testing is performed at a later stage (in a different month) to obtain the final results. To avoid double reporting it is recommended to report only final results (= waiting until all results of all analytical methods required are completed and known). For example, if a country has all results available at the end of April 2018 for the samples collected in February 2018, then the complete February report should be uploaded to DCF in April 2018.
 
-In addition a report shall include all TSE surveillance information, regardless the species of the animal. This means  there are no separate reports for BSE, Scrapie or CWD.
+In contrast with pdf-forms there are is no need to have separate monthly reports for the different TSEs (BSE, Scrapie, CWD): a monthly report can contain information of BSE and/or Scrapie and/or CWD. 
 
 <p align="right">
    <a href="Report-Management" align="right">Next</a>
