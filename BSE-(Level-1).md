@@ -21,7 +21,7 @@ Here are listed all the columns for the **BSE aggregated data**:
   * Water buffalo (Bubalus bubalis)
 
 * **_Husbandry system_**, the field, pre-populated with "Farmed". 
-* **_Age class_**, possible values are:
+* **_Age class_**, possible values are those according Regulation No. 999/2001:
   * <24 months
   * 24-35 months
   * 36-47 months
