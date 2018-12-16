@@ -9,13 +9,13 @@ Please note that there are 3 types of group of columns:
 * **Conditional mandatory** (Bold and Italic font), these columns are mandatory in certain conditions and are represented with the tilde symbol (~) aside the field name in the tool.
 * **Non Mandatory** all the rest of the fields which have not special symbol in the header name.
 
-Here are listed all the columns for random genotyping in Sample Level Data:
+**Here are listed only the columns that needs to be completed at level 2 (Sample Level Data):**
+
 * Data check, in this field are printed different warning messages which guide the user during the record data insertion 
 
 * **Sample ID**, open text field in which it is possible to write the unique identification number for each sample assigned by the reporting country. If the Sample ID is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative IDs. It is responsibility of the reporting country to submit data which can be traced
 
-* **Part**, this field is pre-populated with "Obex" and it represents the main anatomical area of the sample. Select one of the following options if need to change the default value:
-  * Blood
+* **Part**, this field is pre-populated with "blood". If needed, select one of the following options if need to change the default value:
   * Brain
   * Obex
   * Other head lymph node
@@ -29,29 +29,19 @@ Here are listed all the columns for random genotyping in Sample Level Data:
   * \>=18 months
   * Unknown
 
-* **_Animal ID_**, open text field in which it is possible to write the unique identification number for each animal assigned by the reporting country. However the reporting country should keep a mapping table of true and fake ID numbers. It is responsibility of the reporting country to submit data which can be traced.
-it is the unique number assigned to the animal by the reporting country. If the Animal ID is considered to be confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative IDs. It is responsibility of the reporting country to submit data which can be traced
 
-* Herd ID, open text field in which it is possible to write the unique identification number for each herd of origin of the animal assigned by the reporting country. If the field it is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of true and fake ID numbers. It is responsibility of the reporting country to submit data which can be traced
-
-* Holding ID,  is the unique number assigned to the holding of origin of the animal assigned by the reporting country. Note that there could be multiple Herd IDs within the same Holding ID. If the Holding ID is considered to be confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative IDs. It is responsibility of the reporting country to submit data which can be traced
-
-* Sampling Day, drop-down menu including numbers between 1 and 31 and the blank option
-
-* **_Sampling area_**, it is the area where the holding of origin is located.  The options available in the drop-down menu are those corresponding to the NUTS 2 level code. It is mandatory for all Positive and Inconclusive cases
-
-* **_Country of birth_**, drop-down menu includes all reporting countries and the blank option. It is mandatory for all Positive and Inconclusive cases
-
-* **_Year of birth_**, drop-down menu includes 105 values between 1995 and 2099. It is mandatory for all Positive and Inconclusive cases
-
-* **_Month of birth_**, drop-down menu includes 12 values between January and December. It is mandatory for all Positive and Inconclusive cases
-
-* Born in the flock, drop-down menu includes ‘Yes’ and ‘No’ and the blank option. If the animal was born in the holding referred to in Holding ID, click Yes
-
-* Breed, breed of the animal, if known
-
-* Comment, open text field to be used in case additional information about the case and not provided so far is (to be filled only if strictly necessary).
-
+For random genotyping the following fields can be provided but not mandatory:
+* **_Animal ID_**;
+* **_Herd ID_**;
+* **_Holding ID;
+* **_Sampling Day;
+* **_Sampling area_**;
+* **_Country of birth_**;
+* **_Year of birth_**;
+* **_Month of birth_**;
+* **_Born in the flock_**;
+* **_Breed_**;
+* **_Comment_**.
 
 <p align="right">
    <a href="Analytical-Test-Results-(Level-3)" align="right">Next</a>
