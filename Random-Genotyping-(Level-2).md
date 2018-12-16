@@ -33,8 +33,8 @@ Please note that there are 3 types of group of columns:
 For random genotyping the following fields can be provided but not mandatory:
 * **_Animal ID_**;
 * **_Herd ID_**;
-* **_Holding ID;
-* **_Sampling Day;
+* **_Holding ID_**;
+* **_Sampling Day_**;
 * **_Sampling area_**;
 * **_Country of birth_**;
 * **_Year of birth_**;
