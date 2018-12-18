@@ -37,6 +37,7 @@ Here are listed all the columns for the SCRAPIE aggregated data:
 * **Herd/Flock status**, editable (pre filled with "not infected"). Available options are:
   * infected
   * not infected
+
 * **_PSUId_**, not applicable for Scrapie
 * **_Negative_**, it refers to the total number of negative tested animals
 * **_Positive_**, it refers to the total number of animals considered as positive cases.
