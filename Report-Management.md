@@ -28,18 +28,19 @@ To open a report, select _**Open report**_ option from the _**File**_ drop-down 
 </p>
 
 
-The first form shown when you open a report is related to the [aggregated level data](Aggregated-Data-(Level-1)).
+The first form is shown when you open a report is related to the [aggregated level data](Aggregated-Data-(Level-1)).
 The buttons in the main [toolbar](Toolbar) are enabled and disabled automatically based on the report status.
 
 ## Close a report
 To close the opened report select _**Close report**_ from the _**File**_ menu.
 
 ## Copy data from another report
-The tool allows to copy the different combinations of a previous report. The opened report will be completely overwritten, by the imported data (this operation is normally executed at the beginning when a new report is created an opened).
+The tool allows copying the different combinations of a previous report. The opened report will be completely overwritten, by the imported data (this operation is normally executed at the beginning when a new report is created an opened).
 * Open the report in which you want to import aggregated data
 * Select _**Import aggregated data**_ from the _**File**_ menu
 * The tool will show the list of reports locally available
-* Select the report to be downloaded and click on **_Import_**
+* Select the report to be downloaded and click on **_Import_** 
+All fields from the imported report will be copied in the new one except the number of negative animals, positive cases, inconclusive cases and unsuitable samples which are set at 0. 
 
 ## Download a report from DCF
 The tool allows to download a previously created monthly report that has been uploaded on DCF and not stored locally (as an example this can be a monthly report that was uploaded by a colleague using a different PC or because the TSE reporting tool was installed on a new computer).
