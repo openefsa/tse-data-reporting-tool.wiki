@@ -47,7 +47,7 @@ A monthly report can be sent to DCF directly from the TSE data reporting tool, w
 </p>
 
 
-If continuing the action than another warning message appear which warn you about the data set in which your report will be sent, as shown below:
+If you press 'Yes', then another warning message will appear asking you for confirmation that you want to send the dataset to TSE.2018 collection:  
 
 
 <p align="center">
