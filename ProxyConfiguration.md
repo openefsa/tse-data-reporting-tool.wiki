@@ -19,7 +19,7 @@ The final configuration should appear as the following:
     <entry key="Proxy.Port">yourport</entry>
 
 ## Automatic Configuration
-It is also possible to set the _**Proxy.Mode**_ property to AUTO. In this case other settings will be ignored and the tool will try to identify proxy settings automatically.
+It is also possible to set the _**Proxy.Mode**_ property to AUTO. In this case, other settings will be ignored and the tool will try to identify proxy settings automatically.
 
 ## No proxy 
 If the _**Proxy.Mode**_ property is set to NO_PROXY then the tool will not use any proxy. This is the default setting, but if you reached this page of the help is probably because of some connection issues!!
