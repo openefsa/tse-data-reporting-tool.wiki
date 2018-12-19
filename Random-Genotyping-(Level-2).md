@@ -9,7 +9,7 @@ Please note that there are 3 types of group of columns:
 * **Conditional mandatory** (Bold and Italic font), these columns are mandatory in certain conditions and are represented with the tilde symbol (~) close to the field name in the tool.
 * **Non Mandatory** all the rest of the fields which have not special symbol in the header name.
 
-**Here are listed only the columns that needs to be completed at level 2 (Sample Level Data):**
+**The columns to be completed at level 2 (Sample Level Data) are listed below:**
 
 * Data check, in this field are printed different warning messages which guide the user during the record data insertion 
 
