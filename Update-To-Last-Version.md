@@ -11,7 +11,7 @@ If, instead, you already have the version 1.1.1, or even a more recent one, then
 
 _If you do not have any version of the tool already installed, or if you prefer to reinstall the application from scratch, please refer to the [installation](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Installation) help page in this wiki._
 
-## How to update my version of the TSE data submission tool?
+## How to update my version of the TSE data reporting tool?
 Select the appropriate version of the update for your operating system (if your system is running Windows 10 use the 64-bit version, if not, to check whether your computer is running a 32-bit OS or 64-bit, please read this [guide from Microsoft](https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64) - the tool is currently available only for Windows platforms.):
 
 * [launcher 32-bit](https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.1.1/launcher-win-32bit.zip)
@@ -25,7 +25,7 @@ The .zip file contains the _**launcher.exe**_ file which is the only file you ne
     <img src="images/launcherUpdateReplacement.png" alt="Image"/>
 </p>
 
-**Done!** The launcher application is now up to date and it will automatically download the latest versions of the TSE data submission tool. Double click the **launcher.exe** file just replaced to start working.
+**Done!** The launcher application is now up to date and it will automatically download the latest versions of the TSE data reporting tool. Double click the **launcher.exe** file just replaced to start working.
 
 
 <p align="right">
