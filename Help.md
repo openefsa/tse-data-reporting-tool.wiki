@@ -1,14 +1,14 @@
 ![Help logo](images/help.png)
 
-In each form of the tool, clicking on the icon it is possible to display an help explaining how to fill in needed data. The different pages of the help are also available in this wiki.
+In each form of the tool, by clicking on the 'question mark' icon it is possible to display a help explaining how to fill in needed data. The different pages of the help are also available in this wiki.
 
 ## Content of a monthly report
 
 Data shall be included in the report related to the month in which the samples are collected/sampled even if the samples are tested later. To avoid double reporting it is recommended to report only final results. 
 As an example: if a country has at the end of April 2016 all results available for the samples collected in February 2016 then these data need to be included in the February monthly report.
 
-If a case is referred to the EURL and the related sample (samples) is (are) sent to the EURL for further discriminatory testing, the case can already be included in the monthly report to EFSA without konwing the final result of the analyses performed by the EURL. In this case, the data provider is required to send to EFSA the evaluation performed at country level and, if it is not possible to assess the type of TSE, the case should be tagged as _**inconclusive**_. Once received the final results from the EURL, the country shall update the related monthly report. 
-For this reason, a monthly report cannot be considered in its final version until it contains one or more inconclusive cases. EFSA will periodically ask Member States to update reports containing inconclusive cases.
+If a case is referred to the EURL and the related sample (samples) is (are) sent to the EURL for further discriminatory testing, the case can already be included in the monthly report to EFSA without knowing the final result of the analyses performed by the EURL. In this case, the data provider is required to send to EFSA the evaluation performed at country level and, if it is not possible to assess the type of TSE, the case should be tagged as _**inconclusive**_. Once received the final results from the EURL, the country shall update the related monthly report. 
+For this reason, a monthly report cannot be considered in its final version until it contains one or more inconclusive cases. EFSA will periodically ask the Member States to update reports containing inconclusive cases.
 
 
 <p align="right">
