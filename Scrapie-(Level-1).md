@@ -38,7 +38,7 @@ Here are listed all the columns for the SCRAPIE aggregated data:
   * infected
   * not infected
 
-Please note that for Herd/Flock status 'not infected', each positive case must have the ** index case **field set to 'Yes' into the sample cases (Level 2). The opposite situation is valid for Herd/Flock status "infected" (Index case = No). 
+Please note that for Herd/Flock status 'not infected', each positive case must have the **index case** field set to 'Yes' into the sample cases (Level 2). The opposite situation is valid for Herd/Flock status "infected" (Index case = No). 
 
 * **_PSUId_**, not applicable for Scrapie
 * **_Negative_**, it refers to the total number of negative tested animals
