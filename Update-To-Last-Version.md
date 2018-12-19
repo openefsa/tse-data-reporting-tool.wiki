@@ -9,7 +9,7 @@ This procedure is required only if the version currently installed on your machi
 
 If, instead, you already have the version 1.1.1, or even a more recent one, then please ignore this documentation page.
 
-_If you do not have any version of the tool already installed, or if you prefer to re install the application from scratch, please refer to the [installation](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Installation) help page in this wiki._
+_If you do not have any version of the tool already installed, or if you prefer to reinstall the application from scratch, please refer to the [installation](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Installation) help page in this wiki._
 
 ## How to update my version of the TSE data submission tool?
 Select the appropriate version of the update for your operating system (if your system is running Windows 10 use the 64-bit version, if not, to check whether your computer is running a 32-bit OS or 64-bit, please read this [guide from Microsoft](https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64) - the tool is currently available only for Windows platforms.):
