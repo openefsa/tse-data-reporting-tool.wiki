@@ -4,7 +4,7 @@
     <img src="images/6-editing.svg" alt="Image"/>
 </p>
 
-Every time you open a report, the first form that appears on the screen is always the _**TSEs monitoring data (Aggregated Data - Level 1)**_. It is possible to edit a report only if its status is in _Draft_ as shown in the example below:
+Every time you open a report, the first form that appears on the screen is always the _**Aggregated Data (Level 1)**_. It is possible to edit a report only if its status is in _Draft_ as shown in the example below:
 
 
 <p align="center">
@@ -22,7 +22,7 @@ In case it is needed to edit a report which is in a different status click on th
 
 _Please note that editing a report already checked will allow you to modify its information by overwriting those already existing locally._
 
-_Please note that the **Edit** button its not clickable when the report is in one of the following status:_ 
+_Please note that the **Edit** button it is not clickable when the report is in one of the following status:_ 
 * _DRAFT_
 * _UPLOADED / SUBMISSION_SENT / REJECTION SENT_
 * _SUBMITTED_
