@@ -62,7 +62,8 @@ _Please note that it is not possible to change the report content until it is co
 As the DCF finishes processing the report (overnight period), an email will be delivered to the data provider showing the new dataset status. In case errors are present, an email addressed to zoonoses_support@efsa.europa.eu will be created automatically, showing the new dataset status and the list of discovered errors attached. 
 If the profile of the data provider is incomplete, the report cannot reach DCF and you will get also an error message asking to contact the zoonoses_support@efsa.europa.eu.
 
-_Please note that the TSE data reporting tool does not automatically update the status of the report on your local machine, therefore, once received the email **you should manually refresh its status._**
+_Please note that the TSE data reporting tool does not automatically update the status of the report on your local machine, therefore, once received the email **you should manually refresh its status._** 
+Furthermore, by clicking on the button **Display DCF report ** it will be possible to visualize the acknowledgement message from DCF.
 
 ### Submit Local Report
 The ![](images/submit-icon.png) _**Submit**_ button allows submitting a report into the EFSA data warehouse (DWH). In particular, this can be done only if the report to submit is in status _Valid_ or _Valid with warnings_. Note that the TSE data reporting tool does not automatically update the status of the report on your local machine, therefore, you must manually refresh its status if needed.
