@@ -14,7 +14,7 @@ The testing schemes are used in the TSE data reporting tool to create a predefin
 
 When the Data Provider fills in information within the TSE data reporting tool, she/he is required to carefully _**check all the records that are automatically created within the “analytical results” form**_ in order to ensure that the list reflects the _**real sequence of tests executed on the samples**_.
 
-In case the data provider is not fully aware about which tests were performed on the samples, it is her/his responsibility to contact the laboratory to obtain detailed information needed for reporting TSE data to EFSA.
+In case the data provider is not fully aware of which tests were performed on the samples, it is her/his responsibility to contact the laboratory to obtain detailed information needed for reporting TSE data to EFSA.
 
 The testing schemes were agreed with the EURL. To provide comments please contact zoonoses_support@efsa.europa.eu. 
 
