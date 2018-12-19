@@ -20,7 +20,7 @@ The first step after completing a report is to locally validate this report. It 
 
 By clicking the **Check** button an automatic data check is performed on the report's information. This allows the user to see if the report is correct or not. In the following are listed the possible messages:
 
-* If the validation its not correct, the following pop-up appears:
+* If the validation it is not correct, the following pop-up appears:
   <p align="center">
       <img src="images/CheckReport1.png" alt="Image"/>
   </p>
@@ -39,7 +39,7 @@ By clicking the **Check** button an automatic data check is performed on the rep
 _Please note that this action will disable the ![](images/send-icon.png) _**Send**_ button until the report will be validated again._
 
 ### Send Local Report
-A monthly report can be sent to DCF directly from the TSE data reporting tool, without using the DCF web interface.  To upload a report, just click on ![](images/send-icon.png) _**Send**_ button. This action will generate a new pop-up warning message as the one below:
+A monthly report can be sent to DCF directly from the TSE data reporting tool, without using the DCF web interface.  To upload a report, just click on ![](images/send-icon.png) _**Send**_ button. This action will generate a new pop-up warning message like the one below:
 
 
 <p align="center">
@@ -81,7 +81,7 @@ Namely, these actions are the following:
 * rejecting a report (the Reject command is sent to the DCF, but the status change is executed asynchronously)
 * submitting a report (the Submit command is sent to the DCF, but the status change is executed asynchronously).
 
-If any of these actions is performed, then it is needed to manually refresh the report status until the new status is retrieved, which is available only if the DCF finished to process the requested action.
+If any of these actions are performed, then it is needed to manually refresh the report status until the new status is retrieved, which is available only if the DCF finished to process the requested action.
 
 
 <p align="right">
