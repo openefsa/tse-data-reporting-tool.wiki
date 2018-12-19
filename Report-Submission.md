@@ -59,7 +59,8 @@ Once the report has been sent to DCF, its status becomes _"Uploaded"_. This stat
 
 _Please note that it is not possible to change the report content until it is completely processed._
 
-As the DCF finishes processing the report, an email will be created automatically addressed to zoonoses_support@efsa.europa.eu showing the new dataset status and the list of discovered errors attached (if present). If the profile of the data provider is incomplete, the report cannot reach DCF and you will get also an error message asking to contact the zoonoses_support@efsa.europa.eu.
+As the DCF finishes processing the report (overnight period), an email will be delivered to the data provider showing the new dataset status. In case errors are present, an email addressed to zoonoses_support@efsa.europa.eu will be created automatically, showing the new dataset status and the list of discovered errors attached. 
+If the profile of the data provider is incomplete, the report cannot reach DCF and you will get also an error message asking to contact the zoonoses_support@efsa.europa.eu.
 
 _Please note that the TSE data reporting tool does not automatically update the status of the report on your local machine, therefore, once received the email **you should manually refresh its status._**
 
