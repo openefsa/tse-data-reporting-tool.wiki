@@ -21,7 +21,7 @@ Here are listed all the columns for the TSE (Other species) aggregated data:
   * American Mink (as animal) Neovison vison
   * Tiger (as animal) Panthera tigris
   * Raccoons (as animal) Procyon lotor
-  * Antelopes (as animal) Bovidae (onlypart)
+  * Antelopes (as animal) Bovidae (only part)
   * Oryx antelopes (as animal) Oryx spp
   * Eland (as animal) Taurotragus oryx
 
@@ -66,7 +66,7 @@ Here are listed all the columns for the TSE (Other species) aggregated data:
 * **_Positive_**, it refers to the total number of animals considered as positive cases.
 * **_Inconclusive_**, it refers to the total number of animals considered as inconclusive cases.
 * Tested, automatically updated with the sum of the values entered in the fields "Negative", "Positive" and "Inconclusive"
-* **_Unsuitable_**, it refers to the total number of samples submitted for testing but which finally could not be tested (due to bad quality of samples) and hence it is not included into the sum calculation under the "Tested" column
+* **_Unsuitable_**, it refers to the total number of samples submitted for testing but which finally could not be tested (due to a low quality of samples) and hence it is not included into the sum calculation under the "Tested" column
 * **ProgID**, this field (not editable) is automatically generated and identifies a unique combination of previous variables.
 
 
