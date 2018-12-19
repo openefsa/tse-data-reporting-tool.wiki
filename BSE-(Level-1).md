@@ -14,7 +14,7 @@ Here are listed all the columns for the **BSE aggregated data**:
   * African buffalo (Syncerus caffer Sparrman)
   * American buffalo (Bison bison L.)
   * Buffalo (Bubalus spp. C.H. Smith)
-  * Cape buffalo (Syncerus caffer caffer) Sparrman)
+  * Cape buffalo (Syncerus caffer caffer Sparrman)
   * Cattle (Bos Taurus Bojanus)
   * European buffalo (Bison bonasus)
   * Hybrids of genera Bison, Bos, Poëphagus 
