@@ -35,7 +35,7 @@ Here are listed all the columns for the **BSE aggregated data**:
   * 132-143 months
   * 144-155 months
   * \>=156 months
-  * Unknown : **it is encouraged not to use unknown** If used, only maximum 5% of the submitted samples in the monthly report my have 'unknown' age class. 
+  * Unknown : **it is encouraged not to use unknown** If used, only maximum 5% of the submitted samples in the monthly report may have 'unknown' age class. 
 
 * **_Target group_**, available options are:
   * HS:  healthy slaughtered at abattoir and home killed for human consumption
@@ -54,7 +54,7 @@ Here are listed all the columns for the **BSE aggregated data**:
 * **_Positive_**, it refers to the total number of animals considered as positive cases.
 * **_Inconclusive_**, it refers to the total number of animals considered as inconclusive cases.
 * Tested, automatically updated with the sum of the values entered in the fields "Negative", "Positive" and "Inconclusive"
-* **_Unsuitable_**, it refers to the total number of samples submitted for testing but which finally could not be tested (due to bad quality of samples) and hence it is not included into the sum calculation under the "Tested" column
+* **_Unsuitable_**, it refers to the total number of samples submitted for testing but which finally could not be tested (due to the low quality of samples) and hence it is not included into the sum calculation under the "Tested" column
 * **ProgID**, this field (not editable) is automatically generated and identifies a unique combination of previous variables.
 
 
