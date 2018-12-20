@@ -6,7 +6,8 @@ The TSE data reporting tool is an open source Java client tool running on Window
 
 The tool allows countries to submit and edit their data and automatically upload them into the EFSA Data Collection Framework ([DCF](https://dcf.efsa.europa.eu/dcf-war/dc)) as XML data files.
 
-The documentation of the TSE reporting tool can be found here. This wiki will be opened in your default internet browser every time you open the TSE data reporting tool.
+All the documentation of the TSE reporting tool can be found in this wiki that will automatically open in your default internet browser every time you open the TSE data reporting tool.
+In addition, a manual for data reporting via XML file (for users not using the tool) is available at this [link](files/guidelines-TSE-data-collection.pdf "TSE Data Collection Guidelines").
 
 _Please note that, in order to be able to upload and submit the data to DCF, a data provider account is required._
 
