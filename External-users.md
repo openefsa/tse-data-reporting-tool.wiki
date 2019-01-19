@@ -28,7 +28,11 @@
 </p>
 
 
-5. Double click on the 'launcher.exe' file to start the installation. The launcher will automatically check on GitHub for the latest official release of the TSE data reporting tool and it will install it into your local folder, hence make sure to have an available internet connection before launching the application. The time needed for the installation can vary from less than a minute to around 5 minutes, depending the operating system and the internet connection. The program will automatically open at the end of the installation showing the 'Preferences' window as shown below: 
+5. Double click on the 'launcher.exe' file to start the installation. The launcher will automatically check on GitHub for the latest official release of the TSE data reporting tool and it will install it into your local folder, hence make sure to have an available internet connection before launching the application. The time needed for the installation can vary from less than a minute to around 5 minutes, depending the operating system and the internet connection. 
+
+6. In case the download is blocked due to a connection error, please modify the proxy configuration, as described [here](ProxyConfiguration).
+
+7. The program will automatically open at the end of the installation showing the 'Preferences' window as shown below: 
 
 
 <p align="center">
@@ -38,7 +42,7 @@
 
    If no errors are shown, then continue to the [First Configuration](First-Configuration) section.
 
-6. If the following error message appears after launching the application then the reason could be that you do not own
+8. If the following error message appears after launching the application then the reason could be that you do not own
 admin rights in the system. In this case please ask for support to IT colleagues in your organisation.
 
 
