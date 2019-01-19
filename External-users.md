@@ -30,7 +30,8 @@
 
 5. Double click on the 'launcher.exe' file to start the installation. The launcher will automatically check on GitHub for the latest official release of the TSE data reporting tool and it will install it into your local folder, hence make sure to have an available internet connection before launching the application. The time needed for the installation can vary from less than a minute to around 5 minutes, depending the operating system and the internet connection. 
 
-6. In case the download is blocked due to a connection error, please modify the proxy configuration, as described [here](ProxyConfiguration).
+6. In case the download is blocked due to a connection error, first of all check your internet connection. If you are able to use an internet browser such as Internet Explorer, Firefox or Chrome, but you get a connection error when you run the launcher, then please check the proxy configuration, as described [here](ProxyConfiguration). And then restart from step 5, clicking on 'launcher.exe'.
+
 
 7. The program will automatically open at the end of the installation showing the 'Preferences' window as shown below: 
 
@@ -50,8 +51,6 @@ admin rights in the system. In this case please ask for support to IT colleagues
     <img src="images/install4.png" alt="Image"/>
 </p>
 
-
-**_If a connection error occurs even when you are connected to internet_** (as an example you are able to use an internet browser such as Internet Explorer, Firefox or Chrome, but you get a connection error when you run the launcher), please modify the proxy configuration, as described [here](ProxyConfiguration).
 
 _Note that the application shall always be launched from the **_launcher.exe_** file in order to allow the system to check for updates._
 
