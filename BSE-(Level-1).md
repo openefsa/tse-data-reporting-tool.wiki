@@ -55,6 +55,8 @@ Here are listed all the columns for the **BSE aggregated data**:
 * **_Inconclusive_**, it refers to the total number of animals considered as inconclusive cases.
 * Tested, automatically updated with the sum of the values entered in the fields "Negative", "Positive" and "Inconclusive"
 * **_Unsuitable_**, it refers to the total number of samples submitted for testing but which finally could not be tested (due to the low quality of samples) and hence it is not included into the sum calculation under the "Tested" column
+* **_Allele 1_**, not applicable for BSE
+* **_Allele 2_**, not applicable for BSE
 * **ProgID**, this field (not editable) is automatically generated and identifies a unique combination of previous variables.
 
 
