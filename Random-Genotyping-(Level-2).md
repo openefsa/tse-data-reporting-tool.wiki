@@ -1,5 +1,7 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
+_Please note that with the version 1.2.4 of the TSE tool the Data provider will not be able to access to the Sample level since all the information needed for Random genotyping records are available in the Aggregated data level._
+
 When creating a new entry for "random genotyping", the Data check field automatically shows the message "Add samples info". 
 
 In order to complete Sample Level Data (Level 2) for random genotyping, countries need to provide the information required in this form.
