@@ -1,6 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-In order to complete the Analytical Test Results (Level 3) form, complete all the required fields for the specific record created in the [Sample Level Data](Sample-Level-Data-(Level-2)) (the _Data check_ column shows the _**Add tests details**_ message) and then right click on the record and select the _**Open analytical results form**_ option.
+In order to complete the Analytical Test Results (Level 3) form, complete all the required fields for the specific record created in the [Sample Level Data](Sample-Level-Data-(Level-2)) (the _Data check_ column shows the _**Add tests details**_ message) and then right click on the record and select the _**Open analytical results form**_ option (or, if running the TSE tool version 1.2.4 or greater, just double click on the record of interest).
 
 <p align="center">
     <img src="images/AutoInitResults.png" alt="Image"/>
