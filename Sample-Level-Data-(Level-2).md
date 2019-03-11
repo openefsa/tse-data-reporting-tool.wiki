@@ -9,6 +9,7 @@ If the ‘Positive’ and ‘Inconclusive’ fields are not zero, the **Data che
     <img src="images/AutoInitCases.png" alt="Image"/>
 </p>
 
+_**Please note that with the version 1.2.4 of the TSE tool it is possible to simple double click on a record for jumping on the Sample case level form.**_
 
 After pressing the **"Ok"** button the tool will immediately create a new window named "Samples". In the Samples form the TSE tool auto-generates row for each positive, inconclusive and random genotype sample.
 
