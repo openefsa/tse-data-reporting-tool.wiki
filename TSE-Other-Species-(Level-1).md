@@ -67,6 +67,8 @@ Here are listed all the columns for the TSE (Other species) aggregated data:
 * **_Inconclusive_**, it refers to the total number of animals considered as inconclusive cases.
 * Tested, automatically updated with the sum of the values entered in the fields "Negative", "Positive" and "Inconclusive"
 * **_Unsuitable_**, it refers to the total number of samples submitted for testing but which finally could not be tested (due to a low quality of samples) and hence it is not included into the sum calculation under the "Tested" column
+* **_Allele 1_**, not applicable for TSE (Other species)
+* **_Allele 2_**, not applicable for TSE (Other species)
 * **ProgID**, this field (not editable) is automatically generated and identifies a unique combination of previous variables.
 
 
