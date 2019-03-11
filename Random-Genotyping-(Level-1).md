@@ -22,7 +22,9 @@ When creating a new entry in Aggregated Data (level 1) for the "Random Genotypin
 * Allele 2, this field is editable and mandatory
 * ProgID, this field is automatically generated.
 
-Please note that if there is an entry for "random genotyping" already present in the form then the tool will not be able to create a new entry. If you try, the following message will appear:
+With the new version of the TSE tool (v.1.2.4 or greater) it is allowed to insert more than one single Random genotyping record. Please note that the tool will accept only RGT records which differs from each other on the Allele 1 and Allele 2 fields otherwise an error notifying duplicate records will be displayed when performing the validation of the report.  which are described with different alleles (in Allele 1 and Allele 2).
+
+In TSE tool (version lower then 1.2.4) if the Data provider tries to add more then one entry for "random genotyping" then the tool will not be able to create it showing the following warning message:
 
 <p align="center">
     <img src="images/randGeno.png" alt="Image"/>
