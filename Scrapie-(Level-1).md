@@ -46,6 +46,8 @@ Please note that for Herd/Flock status 'not infected', each positive case must h
 * **_Inconclusive_**, it refers to the total number of animals considered as inconclusive cases.
 * Tested, automatically updated with the sum of the values entered in the fields "Negative", "Positive" and "Inconclusive"
 * **_Unsuitable_**, it refers to the total number of samples submitted for testing but which finally could not be tested (due to bad quality of samples) and hence it is not included into the sum calculation under the "Tested" column
+* **_Allele 1_**, not applicable for Scrapie
+* **_Allele 2_**, not applicable for Scrapie
 * **ProgID**, this field (not editable) is automatically generated and identifies a unique combination of previous variables.
 
 
