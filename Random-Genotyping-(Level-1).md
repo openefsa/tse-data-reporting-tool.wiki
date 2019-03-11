@@ -24,7 +24,7 @@ When creating a new entry in Aggregated Data (level 1) for the "Random Genotypin
 
 With the new version of the TSE tool (v.1.2.4 or greater) it is allowed to insert more than one single Random genotyping record. Please note that the tool will accept only RGT records which differs from each other on the Allele 1 and Allele 2 fields. If this is not the case then the tool will notify the Data provider with an error message identifying the duplicate records for RGT.
 
-In TSE tool (version lower then 1.2.4) if the Data provider tries to add more then one entry for "random genotyping" then the tool will not be able to create it showing the following warning message:
+In TSE tool (version lower then 1.2.3 or lower) if the Data provider tries to add more then one entry for "random genotyping" then the tool will not be able to create it showing the following warning message:
 
 <p align="center">
     <img src="images/randGeno.png" alt="Image"/>
