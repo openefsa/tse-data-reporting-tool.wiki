@@ -30,6 +30,9 @@ For **CWD** (cervids), the following variables are also part of the context (_ac
 * _**Sex**_ of the animal;
 * _**PSU Id**_ (i.e. the identifier of the Primary Sampling Unit).
 
+For **RGT** (Random genotyping), both the _**Allele 1**_ and _**Allele 2**_ fields should be compiled since are considered part of the context (TSE version 1.2.4 or greater). The fields contains a facet which is used to describe the alleles tested in the ovine PRNP gene sheep.
+
+* _**Allele 1**_
 _The tool allows to configure in [preferences](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Preferences) if the context for CWD should take into account or not these additional (see variable _**CWD Extended context**_)_.
 
 <p align="right">
