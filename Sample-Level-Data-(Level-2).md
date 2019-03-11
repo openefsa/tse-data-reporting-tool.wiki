@@ -20,7 +20,7 @@ For CWD (cervids) the tool automatically creates 2 rows for each positive or inc
 
 In random genotyping, instead, a new entry is automatically generated when creating a new sample. In this case it is needed to add a new row by clicking on the **"Add sample"** option for each genotype result.
 
-_Please note that with the version 1.2.4 of the TSE tool the Data provider will not be able to access to the Sample level since all the information needed for Random genotyping records are available in the Aggregated data level._
+_**Please note that with the version 1.2.4 of the TSE tool the Data provider will not be able to access to the Sample level since all the information required for random genotyping records are available in the Aggregated data level.**_
 
 _Please note that it is possible to check the information related to the record selected into the Aggregated Data (Level 1) on the top-left corner of the window, as shown in the figure below:_
 
