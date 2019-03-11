@@ -52,6 +52,8 @@ Here are listed all the columns for the CWD aggregated data:
 * **_Inconclusive_**, it refers to the total number of animals considered as inconclusive cases.
 * Tested, automatically updated with the sum of the values entered in the fields "Negative", "Positive" and "Inconclusive"
 * **_Unsuitable_**, it refers to the total number of samples submitted for testing but which finally could not be tested (due to bad quality of samples) and hence it is not included into the sum calculation under the "Tested" column
+* **_Allele 1_**, not applicable for CWD
+* **_Allele 2_**, not applicable for CWD
 * **ProgID**, this field (not editable) is automatically generated and identifies a unique combination of previous variables.
 
 
