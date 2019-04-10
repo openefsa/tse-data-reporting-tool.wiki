@@ -45,6 +45,12 @@ Once all the fields are completed (at least the mandatory ones), the **_Data che
     <img src="images/preferences2.png" alt="Image" height="100" />
 </p>
 
+The diagnostic protocols are assumed not to vary that much within a country. For this reason, these values will be used as pre-filled values during the data entry, in order to speed up the creation of the reports. In any case, it is possible for the data provider to modify the selected test at any time. 
+
+The confirmatory testing fields are not mandatory since some reporting countries use the discriminatory testing both for the confirmation and for the typing of the case. If no default confirmatory test has been selected, the tool will assume that the country is adopting a testing scheme without a confirmatory test.
+
+The different testing schemes for BSE, scrapie and CWD are described later in at: Testing schemes.
+If you cannot find the desired analytical method in the corresponding lists, it is always possible to ask for an update of these lists by writing to the zoonoses support functional mailbox.
 
 <p align="right">
    <a href="Settings" align="right">Next</a>
@@ -53,9 +59,3 @@ Once all the fields are completed (at least the mandatory ones), the **_Data che
    <a href="First-Configuration">Previous</a>
 </p>
 
-The diagnostic protocols are assumed not to vary that much within a country. For this reason, these values will be used as pre-filled values during the data entry, in order to speed up the creation of the reports. In any case, it is possible for the data provider to modify the selected test at any time. 
-
-The confirmatory testing fields are not mandatory since some reporting countries use the discriminatory testing both for the confirmation and for the typing of the case. If no default confirmatory test has been selected, the tool will assume that the country is adopting a testing scheme without a confirmatory test.
-
-The different testing schemes for BSE, scrapie and CWD are described later in at: Testing schemes.
-If you cannot find the desired analytical method in the corresponding lists, it is always possible to ask for an update of these lists by writing to the zoonoses support functional mailbox.
