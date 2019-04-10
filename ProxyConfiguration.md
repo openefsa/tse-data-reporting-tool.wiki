@@ -22,10 +22,10 @@ The final configuration should appear as the following:
 It is also possible to set the _**Proxy.Mode**_ property to AUTO. In this case, other settings will be ignored and the tool will try to identify proxy settings automatically.
 
 ## No proxy 
-If the _**Proxy.Mode**_ property is set to NO_PROXY then the tool will not use any proxy. This is the default setting, but if you reached this page of the help is probably because of some connection issues!!
+If the _**Proxy.Mode**_ property is set to NO_PROXY then the tool will not use any proxy. This is the default setting, but if you reached this page of the help is probably because you have some connection issues.
 
 ## Changing proxy configuration after the first installation
-The very first time, it is necessary to configure the proxy by modifying the .xml file, in order to launch the tool correctly. However, once the application is launched, it is possible to configure the proxy also in the user interface. In particular, the proxy configuration can be accessed in the main menu by clicking the _**proxy configuration**_ button, as shown in the following image:
+It is necessary to configure the proxy the first time, by modifying the .xml file, in order to launch the tool correctly. However, once the application is launched, it is possible to configure the proxy also in the user interface. In particular, the proxy configuration can be accessed in the main menu by clicking the _**proxy configuration**_ button, as shown in the following image:
 
 
 <p align="center">
