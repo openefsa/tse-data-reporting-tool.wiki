@@ -1,8 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-For the correct functioning of the tool, it is required to configure the EFSA credentials to allow data upload to DCF.
-
-The "Missing mandatory fields" red label in the column _Data check_ will remain until not all the mandatory fields are filled.
+When the tool is open for the first time, it will automatically ask to fill the user settings. For the correct functioning of the tool, it is required to configure the EFSA credentials to allow data upload to DCF.
 
 <p align="center">
     <img src="images/settings.png" alt="Image"/>
@@ -21,8 +19,8 @@ Please note that it is possible to check if the password was typed correctly by 
     <img src="images/settings4.png" alt="Image"/>
 </p>
 
-
-Once completed the input, the _**Data check**_ field changes to _**OK**_.
+On the left part of the table, there is the ‘Data check’ column. This column will appear in all the levels and it will be used by the tool for showing warning messages which will guide the user during the process of data entering. When you open it for the first time, it will appear with the message ‘Missing mandatory fields’ (in red colour). 
+Once completed the input, the _**Data check**_ field changes to _**OK**_ (in green colour) and the process can be continued.
 
 
 <p align="center">
@@ -30,7 +28,7 @@ Once completed the input, the _**Data check**_ field changes to _**OK**_.
 </p>
 
 
-Please note that for being sure that the connection has been properly configured, it is suggested to click on the _**Test connection**_ button.
+Please note that in order to confirm that the connection has been properly configured, it is suggested to click on the _**Test connection**_ button.
 
 <p align="center">
     <img src="images/settings3.png" alt="Image"/>
@@ -73,7 +71,7 @@ After few minutes, you will receive a notification in your inbox like the one be
 
 A different message means that the test connection failed. In that case, please contact [Zoonoses Support](mailto:zoonoses_support@efsa.europa.eu?subject=Request%20to%20access%20to%20DCF%20for%20TSE%20data%20collection&body=Dear%20Zoonoses%20Support,%0D%0Acould%20you%20please%20give%20me%20access%20as%20data%20provider%20to%20the%20TSE%20data%20collection?%0D%0AName:%0D%0ASurname:%0D%0AEmail:%0D%0AOrganization:%0D%0AOrganization%20country:%0D%0AOrganization%20website:%0D%0A%0D%0ABest%20regards,) attaching also the acknowledgement file received with the notification e-mail.
 
-If the inserted credentials are not correct you will get one of the following error messages. In this case please check and retry.
+If the inserted credentials are not correct you will get one of the following error messages. In this is the case please check on 'OK' and retry.
 
 <p align="center">
     <img src="images/settingsWrongUsername.png" alt="Image" width="350" height="150"/>
