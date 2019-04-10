@@ -6,7 +6,7 @@
 </p>
 
 
-Once the tool has been correctly installed, it is essential to set up, at first run, the [preferences](Preferences) and [settings](Settings) forms.
+Once the tool has been correctly installed, it is essential to set up, at first run, the [settings](Settings) and [preferences](Preferences) forms.
 
 To ensure that the network proxy is correctly configured in order to allow the application to interface with the Data Collection Framework, follow the instruction provided by the section [Proxy Configuration](ProxyConfiguration).
 
