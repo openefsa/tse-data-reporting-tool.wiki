@@ -28,7 +28,7 @@ Aggregated figures shall be calculated by grouping individual results based on a
 
 For **RGT** (Random genotyping), both the _**Allele 1**_ and _**Allele 2**_ fields should be compiled since are considered part of the context (TSE version 1.2.4 or greater). The fields contain a facet which is used to describe the alleles tested in the ovine PRNP gene sheep.
 
-_Remember that the configuration of the data reporting requirements for CWD (CWD Extended context) is in the [preferences](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Preferences) page.  
+Remember that the configuration of the data reporting requirements for CWD (CWD Extended context) is in the [preferences](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Preferences) page.  
 
 <p align="right">
    <a href="BSE-Data" align="right">Next</a>
