@@ -17,9 +17,9 @@ When creating a new entry in Aggregated Data (level 1) for the "Random Genotypin
 * _**Positive~**_, pre-populated with "Not applicable"
 * _**Inconclusive~**_, pre-populated with "Not applicable"
 * _**Tested**_, editable 
-* Unsuitable, this field is pre-populated with "Not applicable"
+* _**Unsuitable**_, this field is pre-populated with "Not applicable"
 * _**Allele 1***_, editable (selecting from the drop-down menu)
-* *_*Allele 2***_, editable (selecting from the drop-down menu)
+* _**Allele 2***_, editable (selecting from the drop-down menu)
 * _**ProgID***_, not editable. It is automatically generated and identifies a unique combination of previous variables.
 
 With the new version of the TSE tool (v.1.2.4 or greater), it is allowed to insert more than one single Random genotyping record. Please note that the tool will accept only RGT records which differs from each other on the Allele 1 and Allele 2 fields. If this is not the case, the following message will appear:
