@@ -6,7 +6,7 @@ The fields for the monitoring of TSE (other species) in the aggregated data leve
 
 * _**Data check**_, not editable and contains error/warning messages which guide the user during the editing
 * _**Type***_, not editable and pre-populated with the "monitoring of TSE (other species)" option
-* **_Species*_**, it is possible to select one of the following options (please contact zoonoses_ support@efsa.europa.eu if you require other species to be included in the list):
+* _**Species***_, it is possible to select one of the following options (please contact zoonoses_ support@efsa.europa.eu if you require other species to be included in the list):
   * Squirrels (as animal) Sciuridae(family)
   * Cat (as animal) (_Felis catus_)
   * Cheetahs (as animal) (_Acinonyx jubatus_)
@@ -21,7 +21,7 @@ The fields for the monitoring of TSE (other species) in the aggregated data leve
   * Oryx antelopes (as animal) (_Oryx _spp)
   * Eland (as animal) (_Taurotragus oryx_)
 
-* **_Husbandry system*_**, pre-populated with "Farmed" but editable. The available options are:
+* _**Husbandry system***_, pre-populated with "Farmed" but editable. The available options are:
   * farmed/captive
   * semi-domesticated	
   * wild
