@@ -30,7 +30,7 @@ The fields for the monitoring of CWD in the aggregated data level are:
   * \>=12 months
   * Unknown
 
-* **_Target group~: _**, the available options are:
+* **_Target group~_**, the available options are:
   * SUS: clinical suspect animals
   * RK: road/predator killed – only applicable for wild animals 
   * FC: fallen/culled  
@@ -42,8 +42,8 @@ The fields for the monitoring of CWD in the aggregated data level are:
   * female
   * male  
 
-* **_First test type~: _**, editable but automatically populated with “**Screening**”
-* **_First test~: _**, editable but automatically populated with the test selected during the [Preferences](Preferences) set up as Screening test 
+* **_First test type~_**, editable but automatically populated with “**Screening**”
+* **_First test~_**, editable but automatically populated with the test selected during the [Preferences](Preferences) set up as Screening test 
 * **_Herd/Flock status_**,  prepopulated with "**Not applicable**"
 * **_PSUId~_**, mandatory for reporting countries that have selected in ‘CWD extended context*’ “YES” in the [Preferences](Preferences) set up. Not applicable for all other reporting countries.  
 * **_Negative~_**, total number of negative tested animals
