@@ -26,9 +26,9 @@ The table is the same for all the type of records, but in the following pages yo
 * [Monitoring of TSEs (other species)](TSE-Other-Species-(Level-1))
 
 Please note that there are 3 types of fields:
-•	**Mandatory **:  indicated with an asterisk symbol (*) in the field header.
-•	**Conditional mandatory **: mandatory under certain conditions. They are indicated with a tilde symbol (~) in the field header.
-•	**Non Mandatory**: all the rest of the fields which have not a special symbol in the header.
+* **Mandatory **:  indicated with an asterisk symbol (*) in the field header.
+* **Conditional mandatory **: mandatory under certain conditions. They are indicated with a tilde symbol (~) in the field header.
+* **Non Mandatory**: all the rest of the fields which have not a special symbol in the header.
 
 
 <p align="right">
