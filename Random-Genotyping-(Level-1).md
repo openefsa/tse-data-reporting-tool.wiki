@@ -2,7 +2,7 @@
 
 When creating a new entry in Aggregated Data (level 1) for the "Random Genotyping" type of submission, all the fields will be automatically pre-populated by the tools (not editable) except for the **Allele 1** and the **Allele 2** fields which are mandatory.
 
-* **Data check**, not editable and contain error/warning messages which guide the user during the editing
+* _**Data check**_, not editable and contain error/warning messages which guide the user during the editing
 * _**Type***_, not editable and is pre-populated with "random genotyping" 
 * _**Species***_ pre-populated with "Sheep (_Ovis aries_ L.)"
 * _**Husbandry system***_, pre-populated with "Farmed"
