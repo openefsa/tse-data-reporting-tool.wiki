@@ -11,8 +11,7 @@ Every time you open a report, the first form that appears on the screen is alway
     <img src="images/summInfo.png" alt="Image" height="500"/>
 </p>
 
-
-In case it is needed to edit a report which is in a different status click on the ![](images/edit-icon.png) _**Edit**_ button (situated in the [Toolbar](Toolbar) composite). This action will generate a new warning pop-up as the one below:
+If you want to modify data in a report you will need to click on the ![](images/edit-icon.png) _**Edit**_ button (situated in the [Toolbar](Toolbar) composite). This action will generate a new warning pop-up as the one below:
 
 
 <p align="center">
@@ -20,13 +19,20 @@ In case it is needed to edit a report which is in a different status click on th
 </p>
 
 
-_Please note that editing a report already checked will allow you to modify its information by overwriting those already existing locally._
+The **Edit** button is only active on the following status of a report: 
+* REJECTED EDITABLE
+* LOCALLY VALIDATED
+* VALID
 
-_Please note that the **Edit** button it is not clickable when the report is in one of the following status:_ 
-* _DRAFT_
-* _UPLOADED / SUBMISSION_SENT / REJECTION SENT_
-* _SUBMITTED_
-* _ACCEPTED_DWH._
+When you click on Edit, the status of the report will change to ‘DRAFT' and you will be able to amend the data as it was done when the report was created for the first time.
+
+The **Edit** button is not active when the report is in one of the following status: 
+* DRAFT
+* UPLOADED / SUBMISSION_SENT / REJECTION SENT
+* SUBMITTED
+* ACCEPTED_DWH
+
+Please note that editing a report after having clicked on **Check** will allow you to modify its content by overwriting the one already existing locally. Once you have sent the report to DCF, the Edit button will be active only when you have clicked on **Refresh**.
 
 <p align="right">
    <a href="AggregatedLevel" align="right">Next</a>
