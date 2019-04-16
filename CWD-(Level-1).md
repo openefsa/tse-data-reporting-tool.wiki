@@ -5,7 +5,7 @@ In order to complete Aggregated Data (level 1) for CWD (cervids), reporting coun
 The fields for the monitoring of CWD in the aggregated data level are:
  
 * **Data check**, not editable and contain error/warning messages which guide the user during the editing 
-* **_**Type*_****, not editable and is pre-populated with "monitoring of scrapie"
+* **_Type*_**, not editable and is pre-populated with "monitoring of scrapie"
 * **_Species*_**, it is possible to select one of the following options (please contact zoonoses_support@efsa.europa.eu if you require other species to be included in the list):
   * Deer (Species unspecified)
   * European moose (_Alces alces_)
