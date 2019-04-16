@@ -20,12 +20,12 @@ The fields for the monitoring of CWD in the aggregated data level are:
   * White-tailed deer (_Odocoileus virginianus_)
   * Wild forest reindeer (_Rangifer tarandus fennicus_)
 
-* **_Husbandry system_**, the available options are:
+* **_Husbandry system*_**, the available options are:
   * farmed/captive
   * semi-domesticated
   * wild
 
-* **_Age class_**, the available options are:
+* **_Age class~_**, the available options are:
   * <12 months
   * \>=12 months
   * Unknown
