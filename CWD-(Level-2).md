@@ -37,7 +37,7 @@ The syntax of the National case ID should be such that they cannot be confused w
 * **_Year of birth~_**, the available options include 105 values between 1995 and 2099. It is mandatory for all Positive and Inconclusive cases.
 * **_Month of birth_**, the available options include 12 values between January and December. It is mandatory for all Positive and Inconclusive cases.
 * **Born in the flock**, the available options are ‘Yes’ and ‘No’ and the blank option. If the animal was born in the holding referred to in Holding ID, click 'Yes'. This would only apply for Farmed/captive.
-* **Breed**, pen text field to report breed of the animal, if known. For cervids, it would refer to variety. 
+* **Breed**, open text field to report breed of the animal, if known. For cervids, it would refer to variety. 
 * **Comment**, open text field to be used in case additional information about the case and not provided so far needs to be reported (to be filled only if strictly necessary).
 
 <p align="right">
