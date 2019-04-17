@@ -32,7 +32,7 @@ The syntax of the National case ID should be such that they cannot be confused w
 
 * **Holding ID**, open text field to record the unique number of the holding of origin of the animal, assigned by the reporting country. Note that there could be multiple Herd IDs within the same Holding ID. If the Holding ID is considered to be confidential by the reporting country, an alternative ID can be provided. However, the reporting country should keep a mapping table of the real and the alternative ID numbers. It is responsibility of the reporting country to submit data which can be traced.
 
-*_**Sampling Day**_, the available options include numbers between 1 and 31 and the blank option.
+* _**Sampling Day**_, the available options include numbers between 1 and 31 and the blank option.
 * **_Sampling area~_**,~:  it is the area where the holding of origin is located. The options available in the drop-down menu are those corresponding to the NUTS 2 level codes of the reporting country. It is mandatory for all Positive and Inconclusive cases. 
 * **_Index case~_**, pre-populated with ‘Yes’. It is mandatory for all Positive and Inconclusive cases. It is assumed that index cases (Index case:'Yes') are reported from "Not infected" flocks (herd/flock status) while secondary cases (Index cases:'No') are reported from "Infected flocks".  
 * **_Country of birth~_**, the available options include all reporting countries and the blank option. It is mandatory for all Positive and Inconclusive cases.
