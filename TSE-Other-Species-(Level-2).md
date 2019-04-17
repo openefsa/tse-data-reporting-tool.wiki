@@ -1,29 +1,21 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-When creating a new entry for "TSE Other Species", the Data check field automatically shows the message "Add samples info". 
+In order to complete Sample Level Data (Level 2) for TSE (Other species), reporting countries need to populate a number of fields, as follows:
 
-In order to complete Sample Level Data (Level 2) for TSE Other Species, countries need to provide the information required in this form.
+* _**Data check**_, not editable and contain error/warning messages which guide the user during the data entry.
 
-Please note that there are 3 types of group of columns:
-* **Mandatory** (Bold font) columns which are represented with the asterisk symbol (*) aside each column header in the tool.
-* **Conditional mandatory** (Bold and Italic font), these columns are mandatory in certain conditions and are represented with the tilde symbol (~) aside the field name in the tool.
-* **Non Mandatory** all the rest of the fields which have not special symbol in the header name.
-
-Here are listed all the columns for TSE Other Species in Sample Level Data:
-* Data check, in this field are printed different warning messages which guide the user during the record data insertion 
-
-* **_Sample/case assessment_**, this field is represents the final status of the sample, according to the testing protocol, after conducting all the necessary analytical tests. Choose one of the following options:
-  * C-BSE
+* **_Sample/case assessment~_**, this field represents the final status of the TSE case, according to the testing protocol, after conducting all the necessary analytical tests. The available options are:
+  * C- BSE
   * L-BSE
-  * H_BSE
+  * H-BSE
   * Inconclusive case
   * Negative sample
 
-  If the final status of the sample is not yet available, the option to select is ‘Inconclusive’ until the final result is available. A report will not be considered final in the tool if there is ‘Inconclusive’ selected in this field in any of the entries in the ‘Samples’ form. It is the responsibility of the reporting country to update the final assessment in the corresponding report during the reporting period (until 30 March of following year) so as to avoid mismatch in the number of cases between years. Nevertheless, EFSA will periodically ask reporting countries to update reports containing inconclusive status
+ If the final status of the sample is not yet available, there is the option to select ‘Inconclusive’ until the final result is available. A report will not be considered final in the tool if there is ‘Inconclusive’ selected in this field in any of the entries in the “Sample data level” form. It is the responsibility of the reporting country to update the final assessment in the corresponding report during the reporting period (until 31 March of the following year) so as to avoid mismatch in the number of cases between years. Nevertheless, EFSA will periodically ask reporting countries to update reports containing inconclusive status of cases.
 
-* **Sample ID**, open text field in which it is possible to write the unique identification number for each sample assigned by the reporting country. If the Sample ID is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative IDs. It is responsibility of the reporting country to submit data which can be traced
+* _**Sample ID**_*, open text field in which it is possible to write the unique identification number for each sample assigned by the reporting country. If the Sample ID is considered as confidential by the reporting country, an alternative ID can be provided. However, the reporting country should keep a mapping table of the actual and alternative ID numbers. It is the responsibility of the reporting country to submit data which can always be traced.
 
-* **Part**, this field is pre-populated with "Brain" and it represents the main anatomical area of the sample. Select one of the following options if need to change the default value:
+* _**Part***_, pre-populated with "Brain" and represents the main anatomical area of the sample. The available options are:
   * Blood
   * Brain
   * Obex
@@ -31,32 +23,24 @@ Here are listed all the columns for TSE Other Species in Sample Level Data:
   * Retropharyngeal lymph node
   * Tonsil
 
+* **_National case ID~_**, open text field in which it is possible to write the unique identification number for each sample assigned by the reporting country. The field is mandatory for all Positive and Inconclusive cases and if it is considered as confidential by the reporting country, an alternative ID can be provided. However, the reporting country should keep a mapping table of the actual and alternative ID numbers. It is responsibility of the reporting country to submit data which can be traced. 
+The syntax of the National case ID should be such that they cannot be confused with cases from reporting countries. A proposed syntax is to include the ISO code for the reporting country followed by the type, year and the national identifier of the case. For example, the first case of TSE in Croatia in 2022 would be: HRTSE20180001 or HR/TSE/2018/0001. 
 
-* **_National case ID_**, open text field in which it is possible to write the unique identification number for each sample assigned by the reporting country. The field is mandatory for all Positive and Inconclusive cases and if it is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative IDs. It is responsibility of the reporting country to submit data which can be traced. 
+* **_Animal ID~_**, open text field in which it is possible to write the unique identification number for each animal assigned by the reporting country. The field is mandatory for all Positive and Inconclusive cases and if it is considered as confidential by the reporting country, an alternative ID can be provided. However, the reporting country should keep a mapping table of the real and the alternative ID numbers. It is responsibility of the reporting country to submit data which can be traced.
 
-* **_Animal ID_**, open text field in which it is possible to write the unique identification number for each animal assigned by the reporting country. The field is mandatory for all Positive and Inconclusive cases and if it is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of true and fake ID numbers. It is responsibility of the reporting country to submit data which can be traced.
+* _**Herd ID**_, open text field in which it is possible to write the unique identification number for each flock/herd of origin of the sheep/goat assigned by the reporting country. If the field it is considered as confidential by the reporting country, an alternative ID can be provided. However, the reporting country should keep a mapping table of the real and the alternative ID numbers. It is responsibility of the reporting country to submit data which can be traced.
 
-* Herd ID, open text field in which it is possible to write the unique identification number for each herd of origin of the animal assigned by the reporting country. If the field it is considered as confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of true and fake ID numbers. It is responsibility of the reporting country to submit data which can be traced
+* _**Holding ID**_, open text field to record the unique number of the holding of origin of the animal, assigned by the reporting country. Note that there could be multiple Herd IDs within the same Holding ID. If the Holding ID is considered to be confidential by the reporting country, an alternative ID can be provided. However, the reporting country should keep a mapping table of the real and the alternative ID numbers. It is responsibility of the reporting country to submit data which can be traced. 
 
-* Holding ID,  is the unique number assigned to the holding of origin of the animal assigned by the reporting country. Note that there could be multiple Herd IDs within the same Holding ID. If the Holding ID is considered to be confidential, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative IDs. It is responsibility of the reporting country to submit data which can be traced
-
-* Sampling Day, drop-down menu including numbers between 1 and 31 and the blank option
-
-* **_Sampling area_**, it is the area where the holding of origin is located.  The options available in the drop-down menu are those corresponding to the NUTS 2 level code. It is mandatory for all Positive and Inconclusive cases
-
-* **_Index case_**, pre-populated with "Yes". It is assumed all CWD cases in the wild are index cases. In farmed and semi-domesticated, the option could also be "No" if previous cases have been confirmed in the same herd/holding. It is mandatory for all Positive and Inconclusive cases
-
-* _Country of birth_, drop-down menu includes all reporting countries and the blank option. It is mandatory for all Positive and Inconclusive cases
-
-* **_Year of birth_**, drop-down menu includes 105 values between 1995 and 2099. It is mandatory for all Positive and Inconclusive cases
-
-* **_Month of birth_**, drop-down menu includes 12 values between January and December. It is mandatory for all Positive and Inconclusive cases
-
-* Born in the flock, drop-down menu includes ‘Yes’ and ‘No’ and the blank option. If the animal was born in the holding referred to in Holding ID, click Yes
-
-* Breed, breed of the animal, if known
-
-* Comment, open text field to be used in case additional information about the case and not provided so far is (to be filled only if strictly necessary).
+* _**Sampling Day**_, the available options include numbers between 1 and 31 and the blank option.
+* **_Sampling area~_**, it is the area where the holding of origin is located. The options available in the drop-down menu are those corresponding to the NUTS 2 level code. It is mandatory for all Positive and Inconclusive cases.
+* **_Index case~_**, pre-populated with "Yes". It is assumed all TSE cases in the wild are index cases. In farmed and semi-domesticated, the option could also be "No" if previous cases have been confirmed in the same herd/holding. It is mandatory for all Positive and Inconclusive cases.
+* **_Country of birth~_**, the available options include all reporting countries and the blank option. It is mandatory for all Positive and Inconclusive cases.
+* **_Year of birth~_**, the available options include 105 values between 1995 and 2099. It is mandatory for all Positive and Inconclusive cases.
+* **_Month of birth~_**, the available options include 12 values between January and December. It is mandatory for all Positive and Inconclusive cases.
+* **Born in the flock**, the available options are ‘Yes’ and ‘No’ and the blank option. If the animal was born in the holding referred to in Holding ID, click 'Yes'. This would only apply for Farmed/captive.
+* **Breed**, open text field to report breed of the animal, if known. 
+* **Comment**, open text field to be used in case additional information about the case and not provided so far needs to be reported (to be filled only if strictly necessary).
 
 
 <p align="right">
