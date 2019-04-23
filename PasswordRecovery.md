@@ -1,5 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
+If you have forgotten your password
 1. Access the following [link](https://iam.efsa.europa.eu/identity) and click on **_Forgot password?_**;
 
 ![Forgot Password?](images/forgot.png)
