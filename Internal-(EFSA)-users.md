@@ -1,6 +1,11 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-## Installation process for internal EFSA's users using an EFSA computer
+## For Windows 10 users
+Please note that if you are a user who has received the Windows 10 upgrade then, you can install the Catalogue browser directly from the Software Center.
+
+**Work in progress, the page is under development.**
+
+## For Windows 7 or lower
 1. Create a local folder to store the TSE data reporting tool into the _D:\PortableApps_ folder so to avoid issues with the antivirus. For example, you can create a _**D:\PortableApps\EFSA_TSE_tool**_ folder.
 
 
