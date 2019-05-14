@@ -24,6 +24,7 @@ If the final status of the sample is not yet available, there is the option to s
   * Tonsil
 
 * **_National case ID~_**, open text field in which it is possible to write the unique identification number for each sample assigned by the reporting country. The field is mandatory for all Positive and Inconclusive cases and if it is considered as confidential by the reporting country, an alternative ID can be provided. However, the reporting country should keep a mapping table of the actual and alternative ID numbers. It is responsibility of the reporting country to submit data which can be traced. 
+
 The syntax of the National case ID should be such that they cannot be confused with cases from reporting countries. A proposed syntax is to include the ISO code for the reporting country followed by the type, year and the national identifier of the case. For example, the first case of scrapie in Croatia in 2022 would be: HRSCR20180001 or HR/SCR/2018/0001
 
 * **_Animal ID~_**, open text field in which it is possible to write the unique identification number for each animal assigned by the reporting country. The field is mandatory for all Positive and Inconclusive cases and if it is considered as confidential by the reporting country, an alternative ID can be provided. However, the reporting country should keep a mapping table of the real and the alternative ID numbers. It is responsibility of the reporting country to submit data which can be traced.
