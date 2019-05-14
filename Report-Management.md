@@ -31,7 +31,7 @@ The first form is shown when you open a report is related to the [aggregated lev
 The buttons in the main [toolbar](Toolbar) are enabled and disabled automatically based on the report status.
 
 ## Close a report
-To close the opened report select _**Close report**_ from the _**File**_ menu.
+To close the opened report, select _**Close report**_ from the _**File**_ menu.
 
 ## Copy data from another report
 
