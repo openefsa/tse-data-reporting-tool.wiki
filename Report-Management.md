@@ -38,15 +38,16 @@ To close the opened report, select _**Close report**_ from the _**File**_ menu.
 In the page “Aggregated data” by clicking on **File** you will find several options:  import aggregated data, download report, export report and close application.
 In particular, “Import aggregated data’ is a functionality that allows you the replication of an existing report because the tool allows copying the structure of a previously populated report. 
 The opened report will be completely overwritten, by the imported data (this operation is normally executed at the beginning when a new report is created an opened):
-* Open the report in which you want to import aggregated data
+* Create a new report in which you want to import aggregated data and open it.
 * Select _**Import aggregated data**_ from the _**File**_ menu
 * The tool will show the list of reports locally available
-* Select the report to be copied and click on **_Import_** 
-All fields from the aggregated data level of the imported report will be copied in the new one except the number of negative animals, positive cases, inconclusive cases and unsuitable samples which are set at 0. 
+* Select the report whose data you want to copy in the new report and click on **_Import_**. 
+
+All fields from the aggregated data level of the imported report will be copied in the new report except the number of negative animals, positive cases, inconclusive cases and unsuitable samples which are set at 0. 
 It is possible also to delete records or change the target groups or age classes, according to the needs.
 
 ## Download a report from DCF
-The tool allows to download a previously created monthly report that has been uploaded on DCF and not stored locally (as an example this can be a monthly report that was uploaded by a colleague using a different PC or because the TSE reporting tool was installed on a new computer).
+The tool allows to download a previously created monthly report that has been uploaded to DCF and not stored locally (as an example this can be a monthly report that was uploaded by a colleague using a different PC or because the TSE reporting tool was installed on a new computer).
 * In case a report is opened, close it
 * Select _**Download report**_ from the _**File**_ menu
 * The tool will show the list of TSE data collections which are related to your account
