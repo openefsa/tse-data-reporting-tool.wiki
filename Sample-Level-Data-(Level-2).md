@@ -35,7 +35,6 @@ Please fill in all the required information for:
 * [BSE (Cattle)](BSE-(Level-2))
 * [SCRAPIE (sheep and goats)](SCRAPIE-(Level-2))
 * [CWD (cervids)](CWD-(Level-2))
-* [Random Genotyping (sheep)](Random-Genotyping-(Level-2))
 * [Monitoring of TSEs (other species)](TSE-Other-Species-(Level-2))
 
 
