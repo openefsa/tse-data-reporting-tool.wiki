@@ -2,7 +2,7 @@
 
 In order to prepare BSE data, reporting countries need to produce (by querying their respective databases) aggregated data for the following parameters:  
 * the number of _**negative animals**(Field name in the tool: Negative~)_;
-* the number of positive animals for which the BSE case type has been completely ascertained (_**Positive**_);
+* the number of positive animals for which the BSE case type has been completely ascertained (_**Positive~**_);
 * the number of positive animals for which the BSE case type has not been ascertained or is pending for discrimination (_**Inconclusive~**_);
 * the _**total number of tested animals**_ (which is the sum of previous figures)(Tested); 
 * the number of _**unsuitable samples**_ (i.e. samples which were considered not suitable for testing, and for this reason not concurring in defining the total number of tested animals)(Unsuitable~).
