@@ -1,6 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-In monitoring of CWD, two rows will be created for each positive or inconclusive sample with the field “Part*” prepopulated, based on the assumption that samples from both obex and the retropharyngeal lymph node have been collected and tested.
+In monitoring of CWD, two rows will be created for each positive or inconclusive sample with the field **Part*** prepopulated, based on the assumption that samples from both obex and the retropharyngeal lymph node have been collected and tested.
 In order to complete Sample Level Data (level 2) for CWD, reporting countries need to populate a number of fields, as follows: 
 * **Data check**, in this field different warning messages are shown which guide the user during the record submission
 * **_Sample/case assessment~_**, this field represents the final status of the CWD case, according to the testing protocol, after conducting all the necessary analytical tests. The available options are:
