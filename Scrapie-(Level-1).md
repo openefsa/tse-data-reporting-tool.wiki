@@ -32,6 +32,7 @@ The fields for the monitoring of SCRAPIE in the aggregated data level are:
 * **Herd/Flock status~**, editable but pre-populated with "Not infected". The available options are: 
   * infected
   * not infected
+
 Please note that cases reported in Herd/Flock status 'Not infected' should be reported as index cases (Index case = Yes) and cases reported in Herd/Flock status "infected" should be reported as non-index cases (Index case = No).
 
 * **_PSUId~_**, prepopulated with "not applicable"
