@@ -10,15 +10,15 @@ The fields for the monitoring of TSE (other species) in the aggregated data leve
   * Squirrels (as animal) Sciuridae(family)
   * Cat (as animal) (_Felis catus_)
   * Cheetahs (as animal) (_Acinonyx jubatus_)
-  * Foxes (as animal) (_Vulpes _spp)
+  * Foxes (as animal) (_Vulpes_ spp)
   * Leopard (as animal) (_Panthera pardus_)
   * Lion (as animal) (_Panthera leo_)
-  * Lynx (as animal) (_Lynx _spp)
+  * Lynx (as animal) (_Lynx_ spp)
   * American Mink (as animal) (_Neovison vison_)
   * Tiger (as animal) (_Panthera tigris_)
   * Raccoons (as animal) (_Procyon lotor_)
   * Antelopes (as animal) Bovidae (only part)
-  * Oryx antelopes (as animal) (_Oryx _spp)
+  * Oryx antelopes (as animal) (_Oryx_ spp)
   * Eland (as animal) (_Taurotragus oryx_)
 
 * _**Husbandry system***_, pre-populated with "Farmed" but editable. The available options are:
