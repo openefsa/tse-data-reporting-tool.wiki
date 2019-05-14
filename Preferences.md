@@ -38,7 +38,7 @@ _Please note that following fields are meant to store default values for analyti
 
 * **_Discriminatory CWD_**, select the discriminatory test more commonly used for CWD in the reporting country. If the country does not generally perform sample testing for CWD please simply pick one.
 
-Once all the fields are completed (at least the mandatory ones), the **_Data check_** column change its message to **_OK_** with the green colour. Continue the first configuration process by clicking the _**Save**_ button situated at the bottom of the window so to save the preferences.
+Once all the fields are completed (at least the mandatory ones), the **_Data check_** column change its message to **_OK_** with the green colour. Continue the first configuration process by clicking the _**Save**_ button situated at the bottom of the window to save the preferences.
 
 
 <p align="center">
