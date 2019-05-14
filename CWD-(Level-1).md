@@ -1,6 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-In order to complete Aggregated Data (level 1) for CWD (cervids), reporting countries need to populate the following columns and provide aggregated data calculated as specified in the CWD data preparation [page](https://github.com/openefsa/TSE-data-reporting-tool/wiki/CWD-Data).
+In order to complete Aggregated Data (level 1) for CWD (cervids), reporting countries need to populate the following fields with aggregated data as specified in the CWD data preparation [page](https://github.com/openefsa/TSE-data-reporting-tool/wiki/CWD-Data).
 
 The fields for the monitoring of CWD in the aggregated data level are:
  
