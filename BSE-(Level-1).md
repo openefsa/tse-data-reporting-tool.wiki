@@ -32,7 +32,7 @@ The fields for the monitoring of BSE in the aggregated data level are:
   * 144-155 months
   * \>=156 months
   * Unknown 
-It is encouraged not to use 'Unknown'. If used, only maximum 5% of the submitted samples in the monthly report may have 'unknown' age class. 
+* It is encouraged not to use 'Unknown'. If used, only maximum 5% of the submitted samples in the monthly report may have 'unknown' age class. 
 
 * **_Target group~_**, available options are:
   * HS:  healthy slaughtered at abattoir and home killed for human consumption
