@@ -3,7 +3,7 @@
 In order to complete Sample Level Data (Level 2) for SCRAPIE, reporting countries need to populate a number of fields, as follows:
 
 * _**Data check**_, not editable and contain error/warning messages which guide the user during the editing
-* **_Sample/case assessment_**, this field represents the final status of the scrapie case, according to the testing protocol, after conducting all the necessary analytical tests. The available options are:
+* **_Sample/case assessment~_**, this field represents the final status of the scrapie case, according to the testing protocol, after conducting all the necessary analytical tests. The available options are:
   * Atypical scrapie
   * BSE-not excluded (i.e. BSE-like)
   * CH1641-like
