@@ -1,6 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-In order to prepare Scrapie data, reporting countries need to produce (by querying their respective databases) the following aggregated figures:  
+In order to prepare scrapie data, reporting countries need to produce (by querying their respective databases) the following aggregated figures:  
 * the number of _**negative animals**_ (Field name in the tool: Negative~);
 * the number of positive animals for which the scrapie case type has been completely discriminated (_**Positive~**_);
 * the number of positive tested animals for which the scrapie case type has not been completely discriminated (_**Inconclusive~**_);
