@@ -6,7 +6,7 @@ The fields for the monitoring of BSE in the aggregated data level are:
 
 * **Data check**, not editable and contain error/warning messages which guide the user during the submission of the data
 * **Type***: not editable and is pre-populated with "monitoring of BSE"
-* **_Species*_**, automatically filled with "Cattle (_Bos taurus _Bojanus)". This field is editable and can be changed by choosing one of the following species (please contact zoonoses_support@efsa.europa.eu to require other species to be included in the list):
+* **_Species_***, automatically filled with "Cattle (_Bos taurus _Bojanus)". This field is editable and can be changed by choosing one of the following species (please contact zoonoses_support@efsa.europa.eu to require other species to be included in the list):
   * African buffalo (_Syncerus caffer_ Sparrman)
   * American buffalo (_Bison bison_ L.)
   * Buffalo (_Bubalus _spp. C.H. Smith)
