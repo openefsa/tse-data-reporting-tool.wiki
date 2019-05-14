@@ -16,7 +16,7 @@ The fields for the monitoring of BSE in the aggregated data level are:
   * Hybrids of genera Bison, Bos, Bubalus and Poëphagus 
   * Water buffalo (_Bubalus bubalis_)
 
-* **_Husbandry system_**, pre-populated with "Farmed". 
+* **_Husbandry system_***, pre-populated with "Farmed". 
 * **_Age class_**, the available options are those specified in Regulation (EU) 999/2001:
   * <24 months
   * 24-35 months
