@@ -5,7 +5,7 @@ In order to complete Aggregated Data (level 1) for Scrapie (sheep and goats), re
 The fields for the monitoring of SCRAPIE in the aggregated data level are:
 * **Data check**, not editable and contain error/warning messages which guide the user during the editing
 * **Type***, not editable and is pre-populated with "monitoring of scrapie"
-* **_Species*_**, editable and can be changed by choosing one of the following species:
+* **_Species_* **, editable and can be changed by choosing one of the following species:
   * Sheep (_Ovis aries_ L.)
   * Goat (_Capra aegragus hircus_ L. _Capra hircus_ L.)
 
