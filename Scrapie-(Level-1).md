@@ -9,7 +9,7 @@ The fields for the monitoring of SCRAPIE in the aggregated data level are:
   * Sheep (_Ovis aries_ L.)
   * Goat (_Capra aegragus hircus_ L. _Capra hircus_ L.)
 
-* **_Husbandry system*_**, pre-populated with "Farmed".
+* **_Husbandry system_***, pre-populated with "Farmed".
 * **_Age class~_**, the available options are: 
   * <18 months
   * 18-47 months
