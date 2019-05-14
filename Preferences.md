@@ -7,8 +7,8 @@
 
 There are 3 types of columns: 
 * mandatory (represented with an asterisk)*
-* non-mandatory (with no sign): they can be left blank
-* mandatory under specific condition, which are represented with the tilde: ~. 
+* non-mandatory (with no sign), they can be left blank
+* mandatory under specific condition (represented with the tilde)~. 
 
 In the preferences, there are only mandatory fields, which must be filled and non-mandatory fields that can be left empty
 
