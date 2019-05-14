@@ -12,9 +12,9 @@ In order to complete Sample Level Data (level 2) for BSE, reporting countries ne
 
   If the final status of the sample is not yet available, there is the option to select ‘Inconclusive’ until the final result is available. A report will not be considered final in the tool if there is ‘Inconclusive’ selected in this field in any of the entries in the ‘Samples level data’ form. It is the responsibility of the reporting country to update the final assessment in the corresponding report during the reporting period (until 31 March of the following year) to avoid mismatch in the number of cases between years. Nevertheless, EFSA will periodically ask reporting countries to update reports containing inconclusive status of cases.
 
-* **Sample ID**, open text field in which it is possible to write the unique identification number for each sample assigned by the reporting country. If the Sample ID is considered as confidential by the reporting countries, an alternative ID can be provided. However the reporting country should keep a mapping table of the actual and alternative ID numbers. It is the responsibility of the reporting country to submit data which can always be traced
+* **Sample ID***, open text field in which it is possible to write the unique identification number for each sample assigned by the reporting country. If the Sample ID is considered as confidential by the reporting countries, an alternative ID can be provided. However the reporting country should keep a mapping table of the actual and alternative ID numbers. It is the responsibility of the reporting country to submit data which can always be traced
 
-* **Part**, pre-populated with ‘Obex’ and it represents the main anatomical area of the sample. The available options are:
+* **Part***, pre-populated with ‘Obex’ and it represents the main anatomical area of the sample. The available options are:
   * Blood
   * Brain
   * Obex
