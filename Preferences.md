@@ -16,7 +16,7 @@ Please fill in all the required information (mandatory elements are in _**bold**
 
 * **_Country_**, select the reporting/sampling country
 
-* **_PSU id required_**, only the six Member States (Estonia, Finland, Latvia, Lithuania, Poland and Sweden) that conduct compulsory surveillance since 1 January 2018 must select ‘Yes’. All other reporting countries should choose ‘No’ instead. There are different mandatory fields for these two types of reporting countries. The most important being the primary sampling unit ID (PSUID) that is mandatory for countries in the CWD extended context.’ 
+* **_PSU id required_**, only the six Member States (Estonia, Finland, Latvia, Lithuania, Poland and Sweden) that conduct compulsory surveillance since 1 January 2018 must select ‘Yes’. All other reporting countries should choose ‘No’ instead. There are different mandatory fields for these two types of reporting countries. The most important being the primary sampling unit ID (PSUID) that is mandatory for countries in the CWD extended context. 
 
 _Please note that following fields are meant to store default values for analytical tests, but during the data editing these default values can be changed as needed._  
 
