@@ -53,7 +53,7 @@ The fields for the monitoring of BSE in the aggregated data level are:
 * **_Inconclusive~_**, the total number of animals considered as inconclusive cases or for which there are not final results yet. Remember not to submit the report until you have final results for all your cases.
 * **_Unsuitable_**, it refers to the total number of samples submitted for testing but which finally could not be tested (due to the low quality of samples) and hence it is not included into the sum calculation under the "Tested" column
 * **Tested**, automatically populated with the sum of the values entered in the fields "Negative~", "Positive~" and "Inconclusive~".
-* **Unsuitable **, the total number of samples submitted for testing but which finally could not be tested (due to the low quality of samples) and hence it is not included in the "Tested" field.
+* **Unsuitable~**, the total number of samples submitted for testing but which finally could not be tested (due to the low quality of samples) and hence it is not included in the "Tested" field.
 * **_Allele 1_**, prepopulated with "**Not applicable**"
 * **_Allele 2_**, prepopulated with "**Not applicable**"
 * **ProgID**, not editable. It is automatically generated and identifies a unique combination of previous variables.
