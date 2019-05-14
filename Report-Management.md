@@ -35,7 +35,7 @@ To close the opened report, select _**Close report**_ from the _**File**_ menu.
 
 ## Copy data from another report
 
-In the page “Aggregated data” by clicking on **File** you will find several options:  import aggregated data, download report and export report, close application.
+In the page “Aggregated data” by clicking on **File** you will find several options:  import aggregated data, download report, export report and close application.
 In particular, “Import aggregated data’ is a functionality that allows you the replication of an existing report because the tool allows copying the structure of a previously populated report. 
 The opened report will be completely overwritten, by the imported data (this operation is normally executed at the beginning when a new report is created an opened):
 * Open the report in which you want to import aggregated data
