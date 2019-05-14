@@ -49,7 +49,7 @@ The diagnostic protocols are assumed not to vary that much within a country. For
 
 The confirmatory testing fields are not mandatory since some reporting countries use the discriminatory testing both for the confirmation and for the typing of the case. If no default confirmatory test has been selected, the tool will assume that the country is adopting a testing scheme without a confirmatory test.
 
-The different testing schemes for BSE, scrapie and CWD are described later in at: Testing schemes.
+The different testing schemes for BSE, scrapie and CWD are described later in at: [Testing schemes](https://github.com/openefsa/TSE-data-reporting-tool/wiki/TSETestingSchemes).
 If you cannot find the desired analytical method in the corresponding lists, it is always possible to ask for an update of these lists by writing to the zoonoses support functional mailbox.
 
 <p align="right">
