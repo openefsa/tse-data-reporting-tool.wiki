@@ -9,7 +9,7 @@ The fields for the monitoring of BSE in the aggregated data level are:
 * **_Species_***, automatically filled with "Cattle (_Bos taurus _Bojanus)". This field is editable and can be changed by choosing one of the following species (please contact zoonoses_support@efsa.europa.eu to require other species to be included in the list):
   * African buffalo (_Syncerus caffer_ Sparrman)
   * American buffalo (_Bison bison_ L.)
-  * Buffalo (_Bubalus _spp. C.H. Smith)
+  * Buffalo (_Bubalus_ spp. C.H. Smith)
   * Cape buffalo (_Syncerus caffer caffer_ Sparrman)
   * Cattle (_Bos taurus_ Bojanus)
   * European buffalo (_Bison bonasus_)
