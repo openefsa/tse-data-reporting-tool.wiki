@@ -11,7 +11,7 @@ If the ‘Positive~’ and ‘Inconclusive~’ fields are not zero, the **Data c
 
 _**Please note that with the version 1.2.4 of the TSE tool it is possible to double click on a record to enter the Sample case level form.**_
 
-After pressing the **"Ok"** button the tool will immediately create a new window named "Sample level data". In this page, form the TSE tool auto-generates row for each positive and inconclusive sample. In the case of positive or inconclusive cases of CWD, the page creates two rows for each case, based on the assumption that for cervids at least 2 samples are taken for the same animal, one for each of the two types of samples: obex and retropharyngeal lymph node. For BSE, SCRAPIE and TSE (other species), the row in the field “Part*” appears pre-populated with “Obex”.
+After pressing the **"Ok"** button the tool will immediately create a new window named "Sample level data". In this page, form the TSE tool auto-generates row for each positive and inconclusive sample. In the case of positive or inconclusive cases of CWD, the page creates two rows for each case, based on the assumption that for cervids at least 2 samples are taken for the same animal, one for each of the two types of samples: obex and retropharyngeal lymph node. For BSE, SCRAPIE and TSE (other species), the row in the field “**Part***” appears pre-populated with “Obex”.
 
 _Please note that it is needed to repeat this operation for each row containing at least 1 positive or inconclusive case. The tool automatically fill the "Sample level data" form in order to streamline the completion of the report._
 
