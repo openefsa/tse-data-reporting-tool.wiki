@@ -17,7 +17,7 @@ The fields for the monitoring of BSE in the aggregated data level are:
   * Water buffalo (_Bubalus bubalis_)
 
 * **_Husbandry system_***, pre-populated with "Farmed". 
-* **_Age class_**, the available options are those specified in Regulation (EU) 999/2001:
+* **_Age class_~**, the available options are those specified in Regulation (EU) 999/2001:
   * <24 months
   * 24-35 months
   * 36-47 months
