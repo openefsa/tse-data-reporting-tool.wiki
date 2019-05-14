@@ -32,10 +32,10 @@ In order to complete “Analytical Test results” data (level 3) reporting coun
 * **Res ID***, the _result ID_ of the specific record and is automatically assigned by the tool. Please note that this field is editable. It shall contain the unique ID assigned to the test at country level (if available)
 
 * **Test type***, it is the type of the test conducted. The available options are:
- * Screening
- * Confirmatory
- * Discriminatory
- * Molecular characterization/genotyping 
+   * Screening
+   * Confirmatory
+   * Discriminatory
+   * Molecular characterization/genotyping 
 
 * **Test***, prepopulated with the test selected in the Preferences for the combination of Test type and Submission type.
 
