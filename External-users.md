@@ -1,7 +1,7 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
 ## Installation process for external EFSA's users
-1. Create a local folder to store the TSE data reporting tool. As an example, you can create in your _C:\_ driver the folder _**EFSA TSE Tool**_.
+1. Create a local folder to store the TSE data reporting tool. As an example, you can create in your C:\ driver the folder _**EFSA TSE Tool**_.
 
 
 <p align="center">
