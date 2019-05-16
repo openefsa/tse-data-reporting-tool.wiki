@@ -5,7 +5,7 @@
 </p>
 
 Once the data in [Analytical Test Results](Analytical-Test-Results-(Level-3)) (Level 3) form have been filled, the entry can be considered as completed and saved.
-By closing the forms of [Analytical Test Results](Analytical-Test-Results-(Level-3)) and Sample Level Data (Level 2), you go back to [Aggregated Data](Aggregated-Data-(Level-1)) (Level 1) where you can to enter additional data by adding new rows or proceed with next steps.
+By closing the forms of [Analytical Test Results](Analytical-Test-Results-(Level-3)) and [Sample Level Data]((Sample-Level-data-(Level 2)), you go back to [Aggregated Data](Aggregated-Data-(Level-1)) (Level 1) where you can to enter additional data by adding new rows or proceed with next steps.
 
 Once all the entries are correct ("OK" green message appears in the "Data check" column), you can proceed with the validation and submission of the report.
 
