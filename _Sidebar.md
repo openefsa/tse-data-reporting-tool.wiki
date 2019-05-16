@@ -30,6 +30,7 @@
 * [Report Submission](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Report-Submission)
 * [DWH and Validation](https://github.com/openefsa/TSE-data-reporting-tool/wiki/DWH-and-Validation)
 * [Data Amendment](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Amendment)
+* [Flowchart - Summary](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Flowchart---Data-reporting-process)
 * [Help](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Help)
   * [Toolbar](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Toolbar)
   * [Password Recovery](https://github.com/openefsa/TSE-data-reporting-tool/wiki/PasswordRecovery)
