@@ -1,6 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-Once a monthly report has been created (check the [Report Management](Report-Management) section for further information) the report is ready to be populated it with records at level 1 (aggregated data). Adding records is done first by selecting one of the five types of submissions from the drop-down menu, situated just aside the label _**"Add data related to"**:
+Once a monthly report has been created (check the [Report Management](Report-Management) section for further information) the report is ready to be populated it with records at level 1 (aggregated data). Adding records is done first by selecting one of the five types of submissions from the drop-down menu, situated just aside the label **"Add data related to"**:
 
 * monitoring of BSE;
 * monitoring of SCRAPIE;
