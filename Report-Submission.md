@@ -28,7 +28,7 @@ When clicking OK, the default internet browser will be opened showing the errors
       <img src="images/CheckReportErrors.png" alt="Image"/>
   </p>
 
-* If the validation has been successful, the following pop-up message will appear, and the report status will be changed to _"Locally validated"_. Once the report has the status “Locally validated”, the buttons “Edit” and “Send” become active.
+* If the validation has been successful, the following pop-up message will appear, and the report status will be changed to _"Locally validated"_. Once the report has the status “Locally validated”, the buttons **“Edit”** and **“Send”** become active.
 
   <p align="center">
       <img src="images/CheckReportOk.png" alt="Image"/>
