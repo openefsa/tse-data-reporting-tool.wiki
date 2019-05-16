@@ -11,7 +11,7 @@ _Please note that it is suggested to use Google Chrome as a browser for better c
 
 At this point, the process of data submission by reporting countries is concluded. EFSA Scientific officers will perform further validation and in case of any issue, they will contact data providers, as it has been done in the previous years.
 
-If the data visualised in Microstrategy need to be replaced, the data provider has to communicate by sending an e-mail to zoonoses_support@efsa.europa.eu the Dataset ID of the reports to be rejected. EFSA will reject the reports whose data need to be modified to allow the Data Providers to proceed with the new submission.  
+If the data visualised in Microstrategy need to be replaced, the data provider has to communicate IT TO EFSA by sending an e-mail to zoonoses_support@efsa.europa.eu INCLUDING the Dataset ID of the reports to be rejected. EFSA will reject the reports SO THAT the Data Providers CAN proceed with the new submission.  
 
 Once the scientific validation is over, the data provider will be asked to accept the validation report in Microstrategy by clicking the “**Confirm**” button, which is available only for the reporting officer and can be found in the validation folder in Microstrategy. This will trigger the consolidation of the data into the DWH.
 
