@@ -6,7 +6,7 @@ In order to complete the Analytical Test Results (Level 3) form, it is necessary
     <img src="images/AutoInitResults.png" alt="Image"/>
 </p>
 
-The tool automatically creates a row for each diagnostic test which might have been executed, according to the [testing schemes](TSETestingSchemes) and the Preferences set up.
+The tool automatically creates a row for each diagnostic test which might have been executed, according to the [testing schemes](TSETestingSchemes) and the [Preferences](Preferences) set up.
 
 <p align="center">
     <img src="images/AutoInitResults2.png" alt="Image"/>
