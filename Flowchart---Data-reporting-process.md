@@ -1,0 +1,1 @@
+The flowchart summarizes the data reporting process. 
