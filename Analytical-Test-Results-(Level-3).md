@@ -39,16 +39,54 @@ In order to complete “Analytical Test results” data (level 3) reporting coun
 
 * **Test***, prepopulated with the test selected in the Preferences for the combination of Test type and Submission type.
 
-* _Test Result_, it is the result of the test
+* _Test Result_~, the final result of the test. The available options are:
+  * positive
+  * negative
+  * not applicable 
 
-* **Year of analysis**, it is the year of execution of the test
+* **Year of analysis***, it is the year of execution of the test
 
-* **Portion**, it is the part (of the animal/sample) tested
+* **_Allele 1_~**: the four polymorphisms at codons 136, 146, 154 and 171 of the PRNP gene that compose half of the genotype. **Genotype reporting is mandatory for all scrapie cases (sheep and goats).** The available options are: 
+  * AXRR 
+  * ALRR 
+  * AFRR 
+  * AXRQ 
+  * AFRQ 
+  * ALRQ 
+  * AXRH 
+  * AFRH 
+  * ALRH 
+  * AXHQ 
+  * AFHQ 
+  * ALHQ 
+  * VXRQ 
+  * VLRQ 
+  * VFRQ 
+  * ZZZZ  
 
-* _Allele 1_ and _Allele 2_, define the final genotype of the animal. Different options are available (e.g. AFRR, ALRR, etc). **Genotype reporting is mandatory for all scrapie cases (sheep and goats).**
-"ZZZZ" should be used in case the genotype could not be determined.
+The option "ZZZZ" should be used in case the genotype could not be determined or was different from the available options. 
 
-Once completed close the form.
+* **_Allele 2_~**: the four polymorphisms at codons 136, 146, 154 and 171 of the PRNP gene that compose half of the genotype. **Genotype reporting is mandatory for all scrapie cases (sheep and goats).** The available options are: 
+  * AXRR 
+  * ALRR 
+  * AFRR 
+  * AXRQ 
+  * AFRQ 
+  * ALRQ 
+  * AXRH 
+  * AFRH 
+  * ALRH 
+  * AXHQ 
+  * AFHQ 
+  * ALHQ 
+  * VXRQ 
+  * VLRQ 
+  * VFRQ 
+  * ZZZZ  
+
+The option "ZZZZ" should be used in case the genotype could not be determined or was different from the available options. 
+
+Once completed close the form and go back to "**Aggregated data**" form. 
 
 
 <p align="right">
