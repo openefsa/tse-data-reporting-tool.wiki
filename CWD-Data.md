@@ -1,7 +1,7 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
 In order to prepare CWD data, reporting countries need to produce (by querying their respective databases) the following aggregated figures:  
-* the number of _**negative animals** (Field name in the tool: Negative~);
+* the number of **negative animals** (Field name in the tool: Negative~);
 * the number of **positive animals** for which the type of TSE has been completely ascertained (_**Positive~**_);
 * the number of positive animals for which the type of TSE has not been completely ascertained or is pending for discrimination (**Inconclusive~**);
 * the _**total number of tested animals**_ (which is the sum of previous figures)(**Tested**); 
