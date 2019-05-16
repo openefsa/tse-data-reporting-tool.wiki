@@ -10,11 +10,11 @@ In order to complete Sample Level Data (level 2) for BSE, reporting countries ne
   * Inconclusive case
   * Negative sample
 
-  If the final status of the sample is not yet available, there is the option to select ‘Inconclusive’ until the final result is available. A report will not be considered final in the tool if there is ‘Inconclusive’ selected in this field in any of the entries in the ‘Samples level data’ form. It is the responsibility of the reporting country to update the final assessment in the corresponding report during the reporting period (until 31 March of the following year) to avoid mismatch in the number of cases between years. Nevertheless, EFSA will periodically ask reporting countries to update reports containing inconclusive status of cases.
+  If the final status of the sample is not yet available, there is the option to select ‘Inconclusive’ until the final result is available. A report will not be considered final in the tool if there is ‘Inconclusive’ selected in this field in any of the entries in the ‘Samples level data’ form. It is the responsibility of the reporting country to update the final assessment in the corresponding report during the reporting period (until 31 March of the following year) to avoid mismatch in the number of cases between years. _Nevertheless, EFSA will periodically ask reporting countries to update reports containing inconclusive status of cases._
 
-* **Sample ID**, open text field in which it is possible to write the unique identification number for each sample assigned by the reporting country. If the Sample ID is considered as confidential by the reporting countries, an alternative ID can be provided. However the reporting country should keep a mapping table of the actual and alternative ID numbers. It is the responsibility of the reporting country to submit data which can always be traced
+* **Sample ID***, open text field in which it is possible to write the unique identification number for each sample assigned by the reporting country. If the Sample ID is considered as confidential by the reporting countries, an alternative ID can be provided. However the reporting country should keep a mapping table of the actual and alternative ID numbers. It is the responsibility of the reporting country to submit data which can always be traced
 
-* **Part**, pre-populated with ‘Obex’ and it represents the main anatomical area of the sample. The available options are:
+* **Part***, pre-populated with ‘Obex’ and it represents the main anatomical area of the sample. The available options are:
   * Blood
   * Brain
   * Obex
@@ -23,6 +23,7 @@ In order to complete Sample Level Data (level 2) for BSE, reporting countries ne
   * Tonsil
 
 * **_National case ID~_**, open text field in which it is possible to write the unique identification number for each sample assigned by the reporting country. The field is mandatory for all Positive and Inconclusive cases and if it is considered as confidential by reporting country, an alternative ID can be provided. However the reporting country should keep a mapping table of the actual and the alternative ID numbers. It is responsibility of the reporting country to submit data which can be traced. 
+
 The syntax of the National case ID should be such that they cannot be confused with cases from reporting countries. A proposed syntax is to include the ISO code for the reporting country followed by the type, year and the national identifier of the case. For example, the first case of BSE in Croatia in 2022 would be: HRBSE20180001 or HR/BSE/2018/0001.
 
 * **_Animal ID~:_**, open text field in which it is possible to write the unique identification number for each animal assigned by the reporting country. The field is mandatory for all Positive and Inconclusive cases and if it is considered as confidential by the reporting country, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative ID numbers. It is responsibility of the reporting country to submit data which can be traced
@@ -30,7 +31,7 @@ The syntax of the National case ID should be such that they cannot be confused w
 * _**Herd ID**_, open text field in which it is possible to write the unique identification number for each herd of origin of the animal assigned by the reporting country. If the field it is considered as confidential by the reporting country, an alternative ID can be provided. However, the reporting country should keep a mapping table of the real and the alternative ID numbers. It is responsibility of the reporting country to submit data which can be traced
 
 * **_Holding ID_**, open text field to record the unique number of holding of origin of the animal, assigned by the reporting country. Note that there could be multiple Herd IDs within the same Holding ID. If the Holding ID is considered to be confidential by the reporting country, an alternative ID can be provided. However the reporting country should keep a mapping table of the real and the alternative ID numbers. It is responsibility of the reporting country to submit data which can be traced.
-* Sampling Day, the available options include numbers between 1 and 31 and the blank option.
+* **Sampling Day**, the available options include numbers between 1 and 31 and the blank option.
 * **_Sampling area~_**, it is the area where the holding of origin is located.  The options available in the drop-down menu are those corresponding to the NUTS 2 level code of the reporting country. It is mandatory for all Positive and Inconclusive cases.
 * **_Index case~_**, prepopulated with ‘Yes’. It is assumed all BSE cases are index cases since there are no currently multiple cases reported in the same holding and there are no restrictions and enhanced surveillance to be applied during a time period on cattle holdings with BSE cases. It is mandatory for all Positive and Inconclusive cases.
 * **_Country of birth~_**, the available options include all reporting countries and the blank option. It is mandatory for all Positive and Inconclusive cases.

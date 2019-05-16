@@ -5,7 +5,7 @@
 </p>
 
 Once the data in [Analytical Test Results](Analytical-Test-Results-(Level-3)) (Level 3) form have been filled, the entry can be considered as completed and saved.
-By closing the forms of [Analytical Test Results](Analytical-Test-Results-(Level-3)) and Sample Level Data (Level 2), you go back to [Aggregated Data](Aggregated-Data-(Level-1)) (Level 1) where you can to enter additional data by adding new rows or proceed with next steps.
+By closing the forms of [Analytical Test Results](Analytical-Test-Results-(Level-3)) and [Sample Level Data](Sample-Level-Data-(Level-2)), you go back to [Aggregated Data](Aggregated-Data-(Level-1)) (Level 1) where you can to enter additional data by adding new rows or proceed with next steps.
 
 Once all the entries are correct ("OK" green message appears in the "Data check" column), you can proceed with the validation and submission of the report.
 
@@ -13,7 +13,7 @@ There is always the possibility to delete one or more entries (in case of errors
 
 It is possible to modify or add new content to the report _Draft_. If the report is in a different status **(Rejected editable, Locally validated, Valid)**, in order to modify it, it is necessary to click on the **Edit** button ![](images/edit-icon.png) which is situated in the [Toolbar](Toolbar) (check [Report Editing](Report-Editing) section for further information.
 
-Please note that this action will disable the **Send ** button until the report will be locally validated again.
+Please note that this action will disable the **Send** button until the report will be locally validated again.
 
 ### Validate a Local Report
 The first step after completing a report is to locally validate it. It is only possible to send the report to DCF if the Status is 'locally validated'. In order to do so, click the ![](images/checkReport-icon.png) _**Check**_ button while the report status is _Draft_.
@@ -28,7 +28,7 @@ When clicking OK, the default internet browser will be opened showing the errors
       <img src="images/CheckReportErrors.png" alt="Image"/>
   </p>
 
-* If the validation has been successful, the following pop-up message will appear, and the report status will be changed to _"Locally validated"_. Once the report has the status “Locally validated”, the buttons “Edit” and “Send” become active.
+* If the validation has been successful, the following pop-up message will appear, and the report status will be changed to _"Locally validated"_. Once the report has the status “Locally validated”, the buttons **“Edit”** and **“Send”** become active.
 
   <p align="center">
       <img src="images/CheckReportOk.png" alt="Image"/>

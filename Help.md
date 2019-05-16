@@ -1,6 +1,6 @@
 ![Help logo](images/help.png)
 
-In each form of the tool, **“question mark” **icon gives immediate access to an explanation of how to fill data. The different pages of the help are also available in this Wiki manual.
+In each form of the tool, **question mark** icon gives immediate access to an explanation of how to fill data. The different pages of the help are also available in this Wiki manual.
 
 ## Content of a monthly report
 

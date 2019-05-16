@@ -1,11 +1,11 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
 In order to prepare CWD data, reporting countries need to produce (by querying their respective databases) the following aggregated figures:  
-* the number of _**negative animals** (Field name in the tool: Negative~);
-* the number of positive animals for which the type of TSE has been completely ascertained (_**Positive**_);
-* the number of positive animals for which the type of TSE has not been completely ascertained or is pending for discrimination (Inconclusive~);
-* the _**total number of tested animals**_ (which is the sum of previous figures)(Tested); 
-* the number of _**unsuitable samples**_ (i.e. samples which were considered not suitable for testing, and for this reason not concurring in defining the total number of tested animals)(Unsuitable~).
+* the number of **negative animals** (Field name in the tool: Negative~);
+* the number of **positive animals** for which the type of TSE has been completely ascertained (_**Positive~**_);
+* the number of positive animals for which the type of TSE has not been completely ascertained or is pending for discrimination (**Inconclusive~**);
+* the _**total number of tested animals**_ (which is the sum of previous figures)(**Tested**); 
+* the number of _**unsuitable samples**_ (i.e. samples which were considered not suitable for testing, and for this reason not concurring in defining the total number of tested animals)(**Unsuitable~**).
 
 In order to aggregate the data as such, the reporting countries need to "group by" tested animals according to the following fields (see also the [context definition](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)): Country, Sampling year, Sampling month, Species, Age class, Target group, First test type, First test, Husbandry system and, if applicable, also Sex and Primary Sampling Unit (PSUId).
 

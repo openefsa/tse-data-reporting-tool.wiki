@@ -1,7 +1,7 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
 ## Installation process for external EFSA's users
-1. Create a local folder to store the TSE data reporting tool. As an example, you can create in your _C:_ driver the folder _**EFSA TSE Tool**_.
+1. Create a local folder to store the TSE data reporting tool. As an example, you can create in your C:\ driver the folder _**EFSA TSE Tool**_.
 
 
 <p align="center">
@@ -13,7 +13,7 @@
    * [TSE 32bit](https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.2.7/EFSA-TSE-data-submission-tool-installer-win-32bit.zip)
    * [TSE 64bit](https://github.com/openefsa/TSE-data-reporting-tool/releases/download/1.2.7/EFSA-TSE-data-submission-tool-installer-win-64bit.zip)
 
-3. The download should automatically start. Once the download is completed, extract all the content of the zip file into the previous created _**'C:\EFSA TSE tool_** folder (using any tool able to handle .zip files such as WinZip, [7-Zip](http://www.7-zip.org/download.html) or WinRAR). The file extraction will create a sub-folder named _**'EFSA-TSE-data-submission-tool-installer-win-32bit'**_ (or _**'EFSA-TSE-data-submission-tool-installer-win-64bit'**_ depending on the downloaded version).
+3. The download should automatically start. Once the download is completed, extract all the content of the zip file into the previous created **_'C:\EFSA TSE tool_** folder (using any tool able to handle .zip files such as WinZip, [7-Zip](http://www.7-zip.org/download.html) or WinRAR). The file extraction will create a sub-folder named _**'EFSA-TSE-data-submission-tool-installer-win-32bit'**_ (or _**'EFSA-TSE-data-submission-tool-installer-win-64bit'**_ depending on the downloaded version).
 
    **_Pay attention to the name of the folder which must not contain spaces that can compromise the correct behaviour of the tool._**
 
@@ -28,7 +28,7 @@
 </p>
 
 
-5. Double click on the 'launcher.exe' file to start the installation. The launcher will automatically check on GitHub for the latest official release of the TSE data reporting tool and will install it into your local folder. Hence make sure you have an available internet connection before launching the application. The time needed for the installation can vary from less than a minute to around 5 minutes, depending on the operating system and the internet connection. 
+5. Double click on the 'launcher.exe' file to start the installation. The launcher will automatically check on GitHub for the latest official release of the TSE data reporting tool and will install it into your local folder. Make sure you have an available internet connection before launching the application. The time needed for the installation can vary from less than a minute to around 5 minutes, depending on the operating system and the internet connection. 
 
 6. The program will automatically open at the end of the installation. If, instead, you experience a connection issue and the download is blocked, first of all check your internet connection. If you are able to use an internet browser such as Internet Explorer, Firefox or Chrome, but you get a connection error when you run the launcher, the issue might be caused by the proxy configuration in your network. In this case please check the proxy configuration, as described [here](ProxyConfiguration). After the proxy configuration is done, restart from step 5 by clicking on 'launcher.exe'.
 
