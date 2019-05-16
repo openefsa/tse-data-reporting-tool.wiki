@@ -13,7 +13,7 @@ There is always the possibility to delete one or more entries (in case of errors
 
 It is possible to modify or add new content to the report _Draft_. If the report is in a different status **(Rejected editable, Locally validated, Valid)**, in order to modify it, it is necessary to click on the **Edit** button ![](images/edit-icon.png) which is situated in the [Toolbar](Toolbar) (check [Report Editing](Report-Editing) section for further information.
 
-Please note that this action will disable the **Send ** button until the report will be locally validated again.
+Please note that this action will disable the **Send** button until the report will be locally validated again.
 
 ### Validate a Local Report
 The first step after completing a report is to locally validate it. It is only possible to send the report to DCF if the Status is 'locally validated'. In order to do so, click the ![](images/checkReport-icon.png) _**Check**_ button while the report status is _Draft_.
