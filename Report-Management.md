@@ -50,6 +50,10 @@ The opened report will be completely overwritten, by the imported data (this ope
 All fields from the aggregated data level of the imported report will be copied in the new report except the number of negative animals, positive cases, inconclusive cases and unsuitable samples which are set at 0. 
 It is possible also to delete records or change the target groups or age classes, according to the needs.
 
+<p align="center">
+    <img src="images/import_report.png" alt="Image"/>
+</p>
+
 ## Download a report from DCF
 The tool allows to download a previously created monthly report that has been uploaded to DCF and not stored locally (as an example this can be a monthly report that was uploaded by a colleague using a different PC or because the TSE reporting tool was installed on a new computer).
 * In case a report is opened, close it
