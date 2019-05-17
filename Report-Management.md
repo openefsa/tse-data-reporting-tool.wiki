@@ -16,6 +16,10 @@ _Please note that the tool will now automatically check if the report already ex
 
 In case there is already a report created for a specific month, the application will raise a warning and saying that there is already a monthly report. **For this reason, a monthly report can only be created once**.
 
+<p align="center">
+    <img src="images/warn304.png" alt="Image"/>
+</p>
+
 _When a new report is created, it is _**NOT**_ automatically opened._
 
 ## Open a report
