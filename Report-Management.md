@@ -34,9 +34,6 @@ To open a report, select _**Open report**_ option from the _**File**_ drop-down 
 The first form is shown when you open a report is related to the [aggregated level data](Aggregated-Data-(Level-1)).
 The buttons in the main [toolbar](Toolbar) are enabled and disabled automatically based on the report status.
 
-## Close a report
-To close the opened report, select _**Close report**_ from the _**File**_ menu.
-
 ## Copy data from another report
 
 In the page “Aggregated data” by clicking on **File** you will find several options:  import aggregated data, download report, export report and close application.
@@ -69,6 +66,12 @@ _Please note that if a copy of the selected report is already stored in your PC,
 _Please note that if the selected report cannot be downloaded from the DCF then the tool generates automatically an error message on the screen and an email will be sent automatically to zoonoses_support@efsa.europa.eu._
 
 _Please note that when a report is downloaded, it is _**NOT**_ automatically opened. You will have to open as when you create a new one._
+
+## Export report
+This function allows to export a report in an '.xml' file. _Please note that this option is enabled only and only if the specific report to be exported is currently opened into the tool and it has the status '**Locally validated**'._
+
+## Close a report
+To close the opened report, select _**Close report**_ from the _**File**_ menu.
 
 <p align="right">
    <a href="Data-Preparation" align="right">Next</a>
