@@ -4,7 +4,7 @@
     <img src="images/6-editing.svg" alt="Image"/>
 </p>
 
-Every time you open a report, the first form that appears on the screen is always the _**Aggregated Data (Level 1)**_. It is possible to edit a report only if its status is in _Draft_ as shown in the example below:
+Every time you open a report, the first form that appears on the screen is the _**Aggregated Data (Level 1)**_. It is possible to edit a report only if its status is in _Draft_ as shown in the example below:
 
 
 <p align="center">
@@ -19,20 +19,20 @@ If you want to modify data in a report you will need to click on the ![](images/
 </p>
 
 
-The **Edit** button is only active on the following status of a report: 
+The **Edit** button is only active after you have clicked on **Check** and with the following statuses of a report: 
 * REJECTED EDITABLE
 * LOCALLY VALIDATED
-* VALID
+* VALID / VALID WITH WARNING
 
-When you click on Edit, the status of the report will change to ‘DRAFT' and you will be able to amend the data as it was done when the report was created for the first time.
+When you click on **Edit**, the status of the report will change to ‘DRAFT' and you will be able to modify the reported data.
 
-The **Edit** button is not active when the report is in one of the following status: 
+The **Edit** button is not active when the report is in one of the following statuses: 
 * DRAFT
 * UPLOADED / SUBMISSION_SENT / REJECTION SENT
 * SUBMITTED
 * ACCEPTED_DWH
 
-Please note that editing a report after having clicked on **Check** will allow you to modify its content by overwriting the one already existing locally. Once you have sent the report to DCF, the Edit button will be active only when you have clicked on **Refresh**.
+Please note that editing a report after having clicked on **Check** will allow you to modify its content by overwriting the one already existing locally. Once you have sent the report to the DCF, the **Edit** button will become active only after you have clicked on **Refresh**.
 
 <p align="right">
    <a href="AggregatedLevel" align="right">Next</a>
