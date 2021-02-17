@@ -36,8 +36,8 @@ Since v2.0.0, if the final status of the sample is not yet available, there is t
 * **_Sampling area~_**: the area where the holding of origin is located. The options available in the drop-down menu are those corresponding to the NUTS 2 level areas of the reporting country. It is mandatory for all Positive and Inconclusive/Pending cases.
 * **_Index case~_**: prepopulated with "Yes". It is assumed all BSE cases are index cases since there are no currently multiple cases reported in the same holding and there are no restrictions and enhanced surveillance to be applied on cattle holdings with BSE cases. It is mandatory for all Positive and Inconclusive/Pending cases.
 * **_Country of birth~_**: the available options include all reporting countries and the blank option. Since TSE tool version 2.0.0, the options "European Union", "Non European Union", "Unknown" are also available. It is mandatory for all Positive and Inconclusive/Pending cases.
-* **_Year of birth_**: the available options include values between 1995 and 2030. It is mandatory for all Positive and Inconclusive/Pending cases.
-* **_Month of birth_**: the available options include 12 values between January and December. It is mandatory for all Positive and Inconclusive/Pending cases.
+* **_Year of birth~_**: the available options include values between 1995 and 2030. It is mandatory for all Positive and Inconclusive/Pending cases.
+* **_Month of birth~_**: the available options include 12 values between January and December. It is mandatory for all Positive and Inconclusive/Pending cases.
 * _**Born in the flock**_: the available options include "Yes" and "No" and the blank option. If the animal was born in the herd referred to in Herd ID, select "Yes"
 * _**Breed**_: open text field to report the breed of the animal, if known
 * _**Comment**_, open text field to be used in case additional information about the case and not provided so far needs to be reported (to be filled only if strictly necessary).
