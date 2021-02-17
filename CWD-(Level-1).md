@@ -4,9 +4,9 @@ In order to complete Aggregated Data (level 1) for CWD (cervids), reporting coun
 
 The fields for the monitoring of CWD in the aggregated data level are:
  
-* **Data check**, not editable and contain error/warning messages which guide the user during the editing 
-* _**Type***_, not editable and is pre-populated with "monitoring of scrapie"
-* _**Species***_, it is possible to select one of the following options (please contact zoonoses_support@efsa.europa.eu if you require other species to be included in the list):
+* _**Data check**_: not editable, contains error/warning messages which guide the user during the editing 
+* _**Type***_: not editable, pre-populated with "monitoring of scrapie"
+* _**Species***_: the available options are listed below (please contact zoonoses_support@efsa.europa.eu if you would like to request the inclusion of additional species in the list):
   * Deer (Species unspecified)
   * European moose (_Alces alces_)
   * Fallow deer (_Dama dama_ L.)
@@ -20,40 +20,42 @@ The fields for the monitoring of CWD in the aggregated data level are:
   * White-tailed deer (_Odocoileus virginianus_)
   * Wild forest reindeer (_Rangifer tarandus fennicus_)
 
-* _**Husbandry system***_, the available options are:
+   **If you have information about the deer species, please avoid using the generic term “Deer (Species unspecified)”.**
+
+* _**Husbandry system***_: the available options are:
   * farmed/captive
   * semi-domesticated
   * wild
 
-* **_Age class~_**, the available options are:
+* **_Age class~_**: the available options are:
   * <12 months
   * \>=12 months
   * Unknown
 
-* **_Target group~_**, the available options are:
+* **_Target group~_**: the available options are:
   * SUS: clinical suspect animals
   * RK: road/predator killed – only applicable for wild animals 
   * FC: fallen/culled  
   * HSNHC: hunted/slaughtered not fit for human consumption 
   * HSNC: hunted/slaughtered fit for human consumption
 
-* **Sex***, available options are:
+* _**Sex***_: available options are:
   * mixed females and males 
-  * female
-  * male  
+  * females
+  * males
 
-* **_First test type~_**, editable but automatically populated with “**Screening**”
-* **_First test~_**, editable but automatically populated with the test selected during the [Preferences](Preferences) set up as Screening test 
-* **_Herd/Flock status_**,  prepopulated with "**Not applicable**"
-* **_PSUId~_**, mandatory for reporting countries that have selected in ‘CWD extended context*’ “YES” in the [Preferences](Preferences) set up. Not applicable for all other reporting countries.  
-* **_Negative~_**, total number of negative tested animals
-* **_Positive~_**, total number of animals confirmed positive.
-* **_Inconclusive~_**, the total number of animals considered as inconclusive cases or for which there are not final results yet. Remember not to submit the report until you have final results for all your cases.
-* **Tested**, automatically populated with the sum of the values entered in the fields "Negative", "Positive" and "Inconclusive"
-* **_Unsuitable~_**, it refers to the total number of samples submitted for testing but which finally could not be tested (due to low quality of samples) and hence it is not included in the "Tested" field.
-* **_Allele 1_**, prepopulated with "**Not applicable**"
-* **_Allele 2_**, prepopulated with "**Not applicable**"
-* **ProgID**, not editable. It is automatically generated and identifies a unique combination of previous variables.
+* **_First test type~_**: editable but automatically populated with “**Screening**”
+* **_First test~_**: editable but automatically populated with the test selected during the [Preferences](Preferences) set up as Screening CWD 
+* **_Herd/Flock status_**:  prepopulated with "**Not applicable**"
+* **_PSUId~_**: mandatory for reporting countries that have selected "Yes" in "PSU id required*" in the [Preferences](Preferences) set up. Not applicable for all other reporting countries. If you don't have this information, select "No" in "PSU id required*" in the [Preferences](Preferences) set up and the field will be automatically pre-filled with "Not applicable".
+* **_Negative~_**: total number of negative tested animals
+* **_Positive~_**: total number of animals confirmed positive.
+* **_Inconclusive~_**: the total number of animals considered as inconclusive cases or for which final results are still pending. In order to avoid/minimise the latter, it is highly recommended to submit the report with final results for all your cases.
+* _**Tested~**_: automatically populated with the sum of the values entered in the fields _**Negative**_, _**Positive**_ and _**Inconclusive**_
+* **_Unsuitable~_**: the total number of animals for which samples were submitted for testing but could not be tested (due to low quality of samples), hence not added to the total in the _**Tested**_ field.
+* **_Allele 1~_**: prepopulated with "**Not applicable**"
+* **_Allele 2~_**: prepopulated with "**Not applicable**"
+* _**ProgID***_: not editable. It is automatically generated and identifies a unique combination of previous variables.
 
 
 <p align="right">
