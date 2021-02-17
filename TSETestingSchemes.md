@@ -8,51 +8,33 @@ The different schemes cover:
 * Scrapie in small ruminants (sheep and goats);
 * Chronic Wasting Disease (CWD) in cervids.
 
-Different testing schemes are provided based on the consideration that in some countries CONFIRMATORY test is not always used (i.e. DISCRIMINATORY test is performed directly after RAPID/SCREENING test in case initial reactors were detected).
-
 The testing schemes are used in the TSE data reporting tool to create a predefined list of tests which have been possibly performed on samples in order to detect and type TSE cases. 
 
 When the data provider fills in information within the TSE data reporting tool in the Preferences form, it is required to carefully _**check all the records that are automatically created within the “analytical results” form**_ in order to ensure that the list reflects the _**real sequence of tests executed on the samples**_.
 
 In case the data provider is not fully aware of which tests were performed on the samples, it is her/his responsibility to contact the laboratory to obtain detailed information needed for reporting TSE data to EFSA.
 
-The testing schemes were agreed with the EURL. To provide comments please contact zoonoses_support@efsa.europa.eu. 
+The testing schemes were provided by the EURL. To provide comments please contact zoonoses_support@efsa.europa.eu. 
 
-## Bovines (with confirmatory testing)
+## Bovines
 <p align="center">
     <img src="images/BSE_testProtocol.png" alt="Image"/>
 </p>
 
-## Bovines (without confirmatory testing)
-<p align="center">
-    <img src="images/BSE_nonTestProtocol.png" alt="Image"/>
-</p>
-
-## Small ruminants (with confirmatory testing)
+## Small ruminants (index cases)
 <p align="center">
     <img src="images/Scrapie_testProtocol.png" alt="Image"/>
 </p>
 
-## Small ruminants (without confirmatory testing)
+## Small ruminants (non-index cases)
 <p align="center">
     <img src="images/Scrapie_nonTestProtocol.png" alt="Image"/>
 </p>
 
-## Cervids (with confirmatory testing)
+## Cervids
 <p align="center">
     <img src="images/Cervids_testProtocol.png" alt="Image"/>
 </p>
-
-## Cervids (without confirmatory testing)
-<p align="center">
-    <img src="images/Cervids_nonTestProtocol.png" alt="Image"/>
-</p>
-
-## Cervids (overall evaluation of the 2 samples)
-<p align="center">
-    <img src="images/CWDevaluation.png" alt="Image"/>
-</p>
-
 
 <p align="right">
    <a href="FAQ">Next</a>
