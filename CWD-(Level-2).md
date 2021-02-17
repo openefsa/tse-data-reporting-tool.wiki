@@ -34,9 +34,9 @@ In order to complete Sample Level Data (level 2) for CWD, reporting countries ne
 * _**Sampling Day**_: the available options include numbers between 1 and 31 and the blank option
 * **_Sampling area~_**: it is the area where the holding of origin is located. The options available in the drop-down menu are those corresponding to the NUTS 2 level areas of the reporting country. It is mandatory for all Positive and Inconclusive/Pending cases.
 * **_Index case~_**: pre-populated with "Yes". It is assumed that all CWD cases in wild animals are index cases. In farmed/captive and semi-domesticated animals, the option could also be "No" if previous cases have been confirmed in the same herd/holding. It is mandatory for all Positive and Inconclusive cases.
-* **_Country of birth~_**: the available options include all reporting countries and the blank option. Since TSE tool version 2.0.0, the options "European Union", "Non European Union", "Unknown" are also available. It is mandatory for all Positive and Inconclusive/Pending cases.
-* **_Year of birth~_**: the available options include values between 1995 and 2030. It is mandatory for all Positive and Inconclusive/Pending cases.
-* **_Month of birth_**: the available options include 12 values between January and December. It is mandatory for all Positive and Inconclusive/Pending cases.
+* **_Country of birth~_**: the available options include all reporting countries and the blank option. Since TSE tool version 2.0.0, the options "European Union", "Non European Union", "Unknown" are also available. It is mandatory for all Positive and Inconclusive/Pending cases that are not wild animals.
+* **_Year of birth~_**: the available options include values between 1995 and 2030. It is mandatory for all Positive and Inconclusive/Pending cases that are not wild animals.
+* **_Month of birth_**: the available options include 12 values between January and December. It is mandatory for all Positive and Inconclusive/Pending cases that are not wild animals.
 * _**Born in the flock**_: the available options are "Yes" and "No" and the blank option. If the animal was born in the herd referred to in Herd ID, select "Yes". It only applies to Farmed/captive and semi-domesticated cervids.
 * _**Breed**_: open text field to report breed of the animal, if known. For cervids, it would refer to variety. 
 * _**Comment**_: open text field to be used in case additional information about the case and not provided so far needs to be reported (to be filled only if strictly necessary).
