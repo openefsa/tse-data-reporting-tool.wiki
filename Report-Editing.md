@@ -35,7 +35,7 @@ The **Edit** button is not active when the report is in one of the following sta
 Please note that editing a report after having clicked on **Check** will allow you to modify its content by overwriting the one already existing locally. Once you have sent the report to the DCF, the **Edit** button will become active only after you have clicked on **Refresh**.
 
 <p align="right">
-   <a href="AggregatedLevel (Level 1)" align="right">Next</a>
+   <a href="Aggregated Data (Level 1)" align="right">Next</a>
 </p>
 <p align="right">
    <a href="Data-Preparation">Previous</a>
