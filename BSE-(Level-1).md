@@ -4,9 +4,9 @@ In order to complete the Aggregated Data (level 1) for BSE, reporting countries 
 
 The fields for the monitoring of BSE in the aggregated data level are:
 
-* **Data check**, not editable and contain error/warning messages which guide the user during the submission of the data
-* **Type***: not editable and is pre-populated with "monitoring of BSE"
-* **_Species_***, automatically filled with "Cattle (_Bos taurus _Bojanus)". This field is editable and can be changed by choosing one of the following species (please contact zoonoses_support@efsa.europa.eu to require other species to be included in the list):
+* _**Data check**_: not editable, contains error/warning messages which guide the user during the submission of the data
+* _**Type***_: not editable, pre-populated with "monitoring of BSE"
+* **_Species_***: automatically filled with "Cattle (_Bos taurus_ Bojanus)". This field is editable and can be changed by choosing one of the following:
   * African buffalo (_Syncerus caffer_ Sparrman)
   * American buffalo (_Bison bison_ L.)
   * Buffalo (_Bubalus_ spp. C.H. Smith)
@@ -16,8 +16,8 @@ The fields for the monitoring of BSE in the aggregated data level are:
   * Hybrids of genera Bison, Bos, Bubalus and Poëphagus 
   * Water buffalo (_Bubalus bubalis_)
 
-* **_Husbandry system_***, pre-populated with "Farmed". 
-* **_Age class_~**, the available options are those specified in Regulation (EU) 999/2001:
+* **_Husbandry system_***: pre-populated with "Farmed". 
+* **_Age class_~**: the available options are those specified in Regulation (EU) 999/2001:
   * <24 months
   * 24-35 months
   * 36-47 months
@@ -33,9 +33,9 @@ The fields for the monitoring of BSE in the aggregated data level are:
   * \>=156 months
   * Unknown 
 
- It is encouraged not to use 'Unknown'. If used, only maximum 5% of the submitted samples in the monthly report may have 'unknown' age class. 
+Using 'Unknown' is discouraged. If used and, as a reference, the number of bovine samples submitted in a monthly report with 'Unknown' age class should not exceed 5% of the total number of bovine samples in the report. 
 
-* **_Target group~_**, available options are:
+* **_Target group~_**: available options are:
   * HS:  healthy slaughtered at abattoir and home killed for human consumption
   * FS:  fallen stock
   * EM:  eradication measures
@@ -43,20 +43,19 @@ The fields for the monitoring of BSE in the aggregated data level are:
   * ES:  emergency slaughter
   * SUS: clinical suspect animals
 
-* **Sex**: pre-populated with "Mixed females and males"
-* **_First test type~_**, editable but automatically populated with "**Screening**"
-* **_First test~_**, editable but automatically populated with the test selected during the [Preferences](Preferences) set up as Screening test
-* **_Herd/Flock status~_**, prepopulated with "**Not applicable**"
-* **_PSUId~_**, prepopulated with "**Not applicable**"
-* **_Negative~_**, the total number of negative tested animals
-* **_Positive~_**, the total number of animals confirmed positive
-* **_Inconclusive~_**, the total number of animals considered as inconclusive cases or for which there are not final results yet. Remember not to submit the report until you have final results for all your cases.
-* **_Unsuitable_**, it refers to the total number of samples submitted for testing but which finally could not be tested (due to the low quality of samples) and hence it is not included into the sum calculation under the "Tested" column
-* **Tested**, automatically populated with the sum of the values entered in the fields "Negative~", "Positive~" and "Inconclusive~".
-* **Unsuitable~**, the total number of samples submitted for testing but which finally could not be tested (due to the low quality of samples) and hence it is not included in the "Tested" field.
-* **_Allele 1_**, prepopulated with "**Not applicable**"
-* **_Allele 2_**, prepopulated with "**Not applicable**"
-* **ProgID**, not editable. It is automatically generated and identifies a unique combination of previous variables.
+* _**Sex***_: pre-populated with "Mixed females and males"
+* **_First test type~_**: editable but automatically populated with "**Screening**"
+* **_First test~_**: editable but automatically populated with the test selected during the [Preferences](Preferences) set up as Screening BSE
+* **_Herd/Flock status~_**: prepopulated with "**Not applicable**"
+* **_PSUId~_**: prepopulated with "**Not applicable**"
+* **_Negative~_**: the total number of negative tested animals
+* **_Positive~_**: the total number of animals confirmed positive
+* **_Inconclusive~_**: the total number of animals considered as inconclusive cases or for which final results are still pending. In order to avoid/minimise the latter, it is highly recommended to submit the report with final results for all your cases.
+* _**Tested~**_: automatically populated with the sum of the values entered in the fields _**Negative~**_, _**Positive~**_ and _**Inconclusive~**_.
+* _**Unsuitable~**_: the total number of samples submitted for testing but not tested (due to the low quality of samples), hence not added to the total in the _**Tested**_ field.
+* **_Allele 1~_**: prepopulated with "**Not applicable**"
+* **_Allele 2~_**: prepopulated with "**Not applicable**"
+* _**ProgID***_: not editable. It is automatically generated and identifies a unique combination of previous variables.
 
 
 <p align="right">
