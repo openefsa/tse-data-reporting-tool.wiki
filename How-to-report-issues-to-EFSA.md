@@ -1,10 +1,10 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-If you encounter a problem while using the TSE data reporting tool, you can report it to EFSA in _**two different ways**_.
-Please report the issue _**directly in GitHub or via e-mail**_.
+If you encounter a problem while using the TSE data reporting tool, you can report it to EFSA in _**two** different ways_:
+either directly in _**GitHub**_ or via _**e-mail**_.
 
 ## Reporting issues in GitHub
-If the issue is a bug of the application (e.g. the application crashed, or something wrong happened) please report directly in the GitHub where the Wiki manual and the source code of the tool are hosted. In fact, in this way, the developers of the application will be immediately notified of the problem and they will try to solve it as soon as possible.
+If the issue is a bug of the application (e.g. the application crashed) please report directly in GitHub where the Wiki manual and the source code of the tool are hosted. In this way, the developers of the application will be immediately notified of the problem and they will try to solve it as soon as possible.
 
 It is possible to report issues in GitHub simply by clicking [here](https://github.com/openefsa/TSE-data-reporting-tool/issues/new). Please note that _**you need a GitHub account to report an issue**_. If you do not have a GitHub account, the previous link will open the signup page to first create your account.
 
@@ -14,7 +14,7 @@ Note that it is also possible to attach screenshots.
 When you have finished, press the button _**Submit new issue**_.
 
 ## Reporting issues by e-mail
-If instead, you have experienced issues which are not actually bugs of the application (e.g. you have not found a specific value you need in some pick-lists or if you had issues in using your DCF account).
+If instead, you experience issues which are not bugs of the application (e.g. you don’t find a specific value you need in a drop-down menu or you have issues with your DCF account), you can contact us via email to zoonoses_support@efsa.europa.eu.
  
 Several errors are already captured directly by the TSE data reporting tool, which will open your default e-mail client application (e.g. Outlook) for sending an e-mail to EFSA. The template of the e-mail already includes the application version and automatically attaches the related log. It is possible to edit the e-mail if you want.
 
