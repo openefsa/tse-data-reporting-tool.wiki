@@ -1,6 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-In order to complete the Analytical Test Results (Level 3) form, it is necessary all the required fields in the [Sample Level Data](Sample-Level-Data-(Level-2)) form populated. If that is the case, the _Data check_ field shows the message _**Add tests details**_) and then right click on the selected record and click the option _**Open analytical results form**_ (or, if running the TSE tool version 1.2.4 or greater, just double click on the record of interest).
+In order to complete the Analytical Test Results (Level 3) form, it is necessary that all the required fields in the [Sample Level Data](Sample-Level-Data-(Level-2)) form are populated. If that is the case, the _Data check_ field shows the message _**Add tests details**_). To open the form, right click on the selected record and click the option _**Open analytical results form**_. If running the TSE tool version 1.2.4 or greater, just double click on the record of interest.
 
 <p align="center">
     <img src="images/AutoInitResults.png" alt="Image"/>
@@ -12,7 +12,7 @@ The tool automatically creates a row for each diagnostic test which might have b
     <img src="images/AutoInitResults2.png" alt="Image"/>
 </p>
 
-The user is warned to carefully _**check predefined results to ensure that the list reflects the real sequence of tests executed on the samples**_.
+The user is warned to _**carefully check predefined results to ensure that the list reflects the real sequence of tests executed on the samples**_.
 
 On the top of the form, the tool shows the information related to the sample.
 
@@ -20,33 +20,36 @@ On the top of the form, the tool shows the information related to the sample.
     <img src="images/Results.png" alt="Image"/>
 </p>
 
-The user can delete records by selecting them and by right-clicking on the selected test and choose the option _**Delete records**_.
-To add new records click on the _**New row**_ button.
+The user can delete records by right-clicking on them and choosing the option _**Delete records**_.
 
-It is possible also to add rows (diagnostic tests) for samples which have been assessed as _Negative_.
+To add new records, click on the _**New row**_ button.
 
-_Please note that if it is not possible to find the desired specific value/s in the drop-down lists contact zoonoses_support@efsa.europa.eu._
+It is also possible to add rows (diagnostic tests) for samples which have been assessed as _Negative_.
 
 In order to complete “Analytical Test results” data (level 3) reporting countries need to populate a number of fields, as follows:
 
-* **Res ID***, the _result ID_ of the specific record and is automatically assigned by the tool. Please note that this field is editable. It shall contain the unique ID assigned to the test at country level (if available)
+* _**Res ID***_: the _result ID_ of the specific record is automatically assigned by the tool. Please note that this field is editable. It shall contain the unique ID assigned to the test at country level (if available)
 
-* **Test type***, it is the type of the test conducted. The available options are:
+* _**Test type***_: the type of the test conducted. The available options are:
    * Screening
    * Confirmatory
-   * Discriminatory
-   * Molecular characterization/genotyping 
+   * Discriminatory (applicable only to BSE and scrapie since TSE tool version 2.0.0)
+   * Isolate characterisation (added since TSE tool version 2.0.0, applicable only to CWD)
+   * Molecular characterisation/genotyping (applicable only to sheep/goats)
 
-* **Test***, prepopulated with the test selected in the Preferences for the combination of Test type and Submission type.
+* _**Test***_: prepopulated with the test selected in the Preferences for the combination of Test type and Submission type, but editable in case a different test has been used (drop-down menu).
 
-* _Test Result_~, the final result of the test. The available options are:
+* **_Test Result_~**, the final result of the test. The available options are:
   * positive
   * negative
-  * not applicable 
 
-* **Year of analysis***, it is the year of execution of the test
+* _**Year of analysis***_: the year of execution of the test
 
-* **_Allele 1_~**: the four polymorphisms at codons 136, 146, 154 and 171 of the PRNP gene that compose half of the genotype. **Genotype reporting is mandatory for all scrapie cases (sheep and goats).** The available options are: 
+* **_Allele 1_~**: the polymorphisms at codons 136, 146, 154 and 171 of the _PRNP_ gene for sheep and (since TSE tool version 2.0.0) at codons 146 and 222 of the _PRNP_ gene for goats that compose half of the genotype. 
+
+  **Genotype reporting is mandatory for all scrapie cases (sheep and goats) since the 2021 TSE data collection.** 
+
+  The available options for sheep are: 
   * AXRR 
   * ALRR 
   * AFRR 
@@ -64,29 +67,30 @@ In order to complete “Analytical Test results” data (level 3) reporting coun
   * VFRQ 
   * ZZZZ  
 
-The option "ZZZZ" should be used in case the genotype could not be determined or was different from the available options. 
+  The option "ZZZZ" should be used in case the genotype could not be determined or was different from the available options. 
 
-* **_Allele 2_~**: the four polymorphisms at codons 136, 146, 154 and 171 of the PRNP gene that compose half of the genotype. **Genotype reporting is mandatory for all scrapie cases (sheep and goats).** The available options are: 
-  * AXRR 
-  * ALRR 
-  * AFRR 
-  * AXRQ 
-  * AFRQ 
-  * ALRQ 
-  * AXRH 
-  * AFRH 
-  * ALRH 
-  * AXHQ 
-  * AFHQ 
-  * ALHQ 
-  * VXRQ 
-  * VLRQ 
-  * VFRQ 
-  * ZZZZ  
+  The available options for goats are:
+  * NK
+  * SK
+  * DK
+  * NQ
+  * SQ
+  * DQ
+  * ZK
+  * ZQ
+  * NZ
+  * SZ
+  * DZ
+  * ZZ
+  
+  The options ZK, ZQ, NZ, SZ, DZ should be used when one of the two codons could not be determined. The option ZZ should be used in case the genotype could not be determined or was different from the available options.
 
-The option "ZZZZ" should be used in case the genotype could not be determined or was different from the available options. 
+* **_Allele 2_~**: the polymorphisms at codons 136, 146, 154 and 171 of the _PRNP_ gene for sheep and (since TSE tool version 2.0.0) at codons 146 and 222 of the _PRNP_ gene for goats that compose half of the genotype. The available options are the same as in Allele 1~,
 
-Once completed close the form and go back to "**Aggregated data**" form. 
+  **Genotype reporting is mandatory for all scrapie cases (sheep and goats) since the 2021 TSE data collection.** 
+
+
+Once completed, close the "**Analytical test results**" form and go back to "**Aggregated data**" form. 
 
 
 <p align="right">
