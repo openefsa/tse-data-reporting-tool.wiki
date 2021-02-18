@@ -21,28 +21,28 @@ The ![](images/checkReport-icon.png) _**Check**_ button is active when the repor
 
 _Please note that the validation of the TSE data reporting tool is NOT a replacement of the validation that DCF will conduct by applying certain business rules. For this reason, it is possible that a locally-validated report still can contain errors detected by EFSA's DCF._ 
 
-More information about this can be found in the section Report submission.
+More information about this can be found in the section [Report Submission](Report-Submission).
 
 ### Send a Local Report
 
 By clicking on the ![](images/send-icon.png) _**Send**_ button, you can upload a _**Locally validated**_ report to the DCF through the TSE reporting tool. Only reports that have been sent to the DCF are visible to EFSA.
 
-More information about this can be found in the section Report Submission.
+More information about this can be found in the section [Report Submission](Report-Submission).
 
 ### Submit a Local Report
 The ![](images/submit-icon.png) _**Submit**_ button allows you to submit to the EFSA data warehouse (DWH) reports in status _**Valid**_ or _**Valid with warnings**_. Submitted reports can be visualised in MicroStrategy the day after you click the _**Submit**_ button.
 
-More information about this can be found in the section Report Submission.
+More information about this can be found in the section [Report Submission](Report-Submission).
 
 ### Amend Report
 The ![](images/amend-icon.png) _**Amend**_ button is only supposed to be used in the exceptional case that the data provider needs to correct data which were already in status _**Accepted DWH**_. Every time a report is amended, the tool creates a new revision and automatically inserts in DCF the amended records only.
 
-More information about this can be found in the section Data Amendment.
+More information about this can be found in the section [Data Amendment](Data-Amendment).
 
 ## Refresh the Report Status
 The ![](images/refresh-icon.png) _**Refresh status**_ button allows the data provider to update the status of the report opened in the TSE data reporting tool. This action is required since the TSE tool does not automatically check the report status in DCF. Thus it is needed after an action that involves a change in the report status is performed (e.g. sending a report, submitting a report).
 
-More information about this can be found in the section Report Submission.
+More information about this can be found in the section [Report Submission](Report-Submission).
 
 ### Display DCF Report
 The ![](images/displayAck-icon.png) _**Display DCF Report**_ button allows you to check if the online report is the same version as the one stored locally. There is a number of warning messages that may appear after clicking on this button:
