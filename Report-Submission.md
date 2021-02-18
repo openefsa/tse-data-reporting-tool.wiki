@@ -79,7 +79,9 @@ Furthermore, by clicking the button _**Display DCF report**_ it will be possible
 ***
 
 ### Submit Local Report
-Once the report has been sent and validated by DCF, the report can be submitted to the EFSA data warehouse (DWH), only if its status is _**Valid**_ or _**Valid with warnings**_. The ![](images/submit-icon.png) _**Submit**_ button allows you to submit a report to DWH. Note that the TSE data reporting tool does not automatically update the status of the report on your local machine, therefore, you must manually refresh its status (see section above).
+Once the report has been sent and validated by DCF, the report can be submitted to the EFSA data warehouse (DWH), only if its status is _**Valid**_ or _**Valid with warnings**_. The ![](images/submit-icon.png) _**Submit**_ button allows you to submit a report to DWH.  Submitted reports can be visualised in MicroStrategy the day after you click the _**Submit**_ button. 
+
+Note that the TSE data reporting tool does not automatically update the status of the report on your local machine, therefore, you must manually refresh its status (see section above).
 
 ### Refresh Report Status
 The purpose of clicking on ![](images/refresh-icon.png) _**Refresh status**_ button is: a) to update the status of the report opened in the TSE data reporting tool; and b) to synchronize the status of the report stored in your local machine with the status of the report in the DCF. 
