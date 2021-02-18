@@ -21,7 +21,7 @@ The ![](images/checkReport-icon.png) _**Check**_ button is active when the repor
 
 _Please note that the validation of the TSE data reporting tool is NOT a replacement of the validation that DCF will conduct by applying certain business rules. For this reason, it is possible that a locally-validated report still can contain errors detected by EFSA's DCF._ 
 
-More information about this can be found in the section Report Submission.
+More information about this can be found in the section Report submission.
 
 ### Send a Local Report
 
