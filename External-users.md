@@ -10,8 +10,8 @@
 
 
 2. Download the installer by selecting the appropriate version for your operating system. Check whether your computer is running a 32-bit OS or 64-bit by following the [guide from Microsoft](https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64):
-   * [TSE 32bit](https://github.com/openefsa/external-installer/releases/download/1.1/EFSA-TSE-data-submission-tool-installer-win-32bit.zip)
-   * [TSE 64bit](https://github.com/openefsa/external-installer/releases/download/1.1/EFSA-TSE-data-submission-tool-installer-win-64bit.zip)
+   * [TSE 32bit](https://github.com/openefsa/tse-reporting-tool/releases/download/2.0.0/EFSA-TSE-data-submission-tool-installer-win-32bit.zip)
+   * [TSE 64bit](https://github.com/openefsa/tse-reporting-tool/releases/download/2.0.0/EFSA-TSE-data-submission-tool-installer-win-64bit.zip)
 
 3. The download should automatically start. Once the download is completed, extract all the content of the zip file into the previous created **_'C:\EFSA TSE tool_** folder (using any tool able to handle .zip files such as WinZip, [7-Zip](http://www.7-zip.org/download.html) or WinRAR). The file extraction will create a sub-folder named _**'EFSA-TSE-data-submission-tool-installer-win-32bit'**_ or _**'EFSA-TSE-data-submission-tool-installer-win-64bit'**_, depending on the downloaded version.
 
@@ -24,8 +24,8 @@
 
 4. Open the extracted folder and check that it contains:
 
-   * 2 folders named _**config**_ and _**jre1.8.0.152**_ (_**jre1.8.0.111**_ if you installed the 64-bit version)
-   * 1 executable file _**launcher**_ (or _**launcher.exe**_).
+   * 2 folders named _**config**_ and _**jre1.8.0.221_x86**_ (_**jre1.8.0.221**_ if you installed the 64-bit version)
+   * 1 executable file _**TSE.exe**_).
 
 
 <p align="center">
