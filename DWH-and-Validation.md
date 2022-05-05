@@ -4,7 +4,7 @@
     <img src="images/8-warehousing.svg" alt="Image"/>
 </p>
 
-Once a report has been **submitted** to DWH,  data providers can check the content of their reports in DWH by running the validation reports made accessible via MicroStrategy at the following link: [https://dwh.efsa.europa.eu/](https://dwh.efsa.europa.eu/bi/asp/Main.aspx).
+Once a report has been **submitted** to DWH,  data providers can check the content of their reports in DWH by running the validation reports made accessible via MicroStrategy at the following link: [MicroStrategy](https://dwh.efsa.europa.eu:443/MicroStrategy/servlet/mstrWeb?evt=2001&src=mstrWeb.shared.fbb.fb.2001&folderID=7FDFD5844092558E98E4F5A7E26FDF24&Server=PROD-MIC-A002&Project=EFSA%20Data%20Analysis%20Library%20-%20SSD2&Port=0&share=1).
 It is advisable that data providers check the submitted data to make sure they are consistent with the data in their national databases.
 
 _Please note that it is suggested to use Google Chrome as a browser for better compatibility._
