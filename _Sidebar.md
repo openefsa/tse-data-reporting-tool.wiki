@@ -3,6 +3,7 @@
 * [Disclaimer](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Disclaimer)
 * [Tool Installation](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Tool-Installation)
   * [External users](https://github.com/openefsa/TSE-data-reporting-tool/wiki/External-users)
+    * NEW!! - [Update of TSE installer](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Update-of-TSE)
   * [Internal (EFSA) users](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Internal-(EFSA)-users)
 * [First Configuration](https://github.com/openefsa/TSE-data-reporting-tool/wiki/First-Configuration)
   * [Preferences](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Preferences)
