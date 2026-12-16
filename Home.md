@@ -1,3 +1,22 @@
+![Alert](https://raw.githubusercontent.com/wiki/openefsa/catalogue-browser/images/capture.png)
+
+
+![-](https://raw.githubusercontent.com/wiki/openefsa/tse-reporting-tool/images/capture2.png)
+
+Dear Network Members,
+ 
+We would like to inform you that, as part of precautionary cybersecurity measures, the ***EFSA Data Collection Framework (DCF)*** will be temporarily unavailable from ***24 December to 3 January (inclusive)***.
+ 
+As a consequence, tools and services relying on DCF, including the ***TSE Reporting Tool*** and ***Catalogue Browser***, will also be unavailable during this period.
+ 
+Normal service is expected to resume on ***4 January***.
+ 
+We apologise for any inconvenience this may cause and thank you for your understanding and cooperation.
+ 
+Kind regards,
+
+![-](https://raw.githubusercontent.com/wiki/openefsa/tse-reporting-tool/images/capture2.png)
+
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
 # Manual for the reporting of surveillance data on Transmissible Spongiform Encephalopathies (TSE) using the EFSA TSE Data Reporting Tool
